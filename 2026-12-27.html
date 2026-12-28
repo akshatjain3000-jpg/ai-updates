@@ -30,15 +30,14 @@ a { color: inherit; }
   background: rgba(16,16,20,.92);
   border: 1px solid var(--line);
   border-radius: 28px;
-  overflow: hidden;
+  overflow: visible;
   box-shadow: 0 30px 80px rgba(0,0,0,.45);
 }
 .topbar {
   position: sticky; top: 0; z-index: 8;
   display: flex; align-items: center; justify-content: space-between;
   padding: 14px 16px 12px;
-  background: rgba(16,16,20,.86);
-  backdrop-filter: blur(16px);
+  background: #101014;
   border-bottom: 1px solid var(--line);
 }
 .brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; }
@@ -72,22 +71,20 @@ a { color: inherit; }
 .hero { padding: 8px 16px 16px; }
 .hero.hidden, .filters.hidden { display: none; }
 .narrator {
-  display: flex; align-items: center; gap: 10px;
-  margin: 4px 14px 12px; padding: 10px 12px;
-  border: 1px solid var(--line); border-radius: 18px;
-  background: rgba(255,255,255,.04);
+  position: sticky; top: 59px; z-index: 7;
+  display: flex; gap: 8px;
+  margin: 0; padding: 10px 14px 12px;
+  border-bottom: 1px solid var(--line);
+  background: #101014;
 }
-.narrator .girl { width: 54px; height: 54px; flex: 0 0 auto; }
-.narrator-copy { flex: 1; min-width: 0; }
-.narrator-copy b { display: block; font-size: 14px; }
-.narrator-copy span { display: block; color: var(--muted); font-size: 12px; line-height: 1.35; }
-.narrator-actions { display: flex; flex-direction: column; gap: 6px; }
-.narrator-actions button {
-  border: 0; border-radius: 999px; padding: 7px 11px; font-size: 12px; font-weight: 700; cursor: pointer;
+.narrator button {
+  flex: 1; border: 0; border-radius: 999px; padding: 10px 8px;
+  font-size: 13px; font-weight: 700; cursor: pointer;
 }
-.narrator-actions .listen { background: linear-gradient(90deg, #f9ce34, #ff2d78); color: #111; }
-.narrator-actions .listen-hi { background: #fff; color: #111; }
-.narrator-actions .stop { background: rgba(255,255,255,.08); color: #fff; }
+.narrator .listen { background: linear-gradient(90deg, #f9ce34, #ff2d78); color: #111; }
+.narrator .listen-hi { background: #fff; color: #111; }
+.narrator .stop { background: rgba(255,255,255,.08); color: #fff; }
+.post { scroll-margin-top: 236px; scroll-margin-bottom: 24px; }
 .post.speaking { outline: 2px solid #ff2d78; outline-offset: -2px; }
 .kicker-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .chip {
@@ -153,8 +150,9 @@ a { color: inherit; }
 .source.extra { padding-top: 0; margin-top: -10px; }
 .footer { padding: 18px 16px 28px; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .bottom {
-  position: sticky; bottom: 0; display: flex; justify-content: space-around;
-  padding: 12px 8px 14px; background: rgba(16,16,20,.92); border-top: 1px solid var(--line);
+  position: relative; z-index: 1;
+  display: flex; justify-content: space-around;
+  padding: 12px 8px 14px; background: #101014; border-top: 1px solid var(--line);
   color: var(--muted); font-size: 11px;
 }
 .bottom b { display: block; color: #fff; font-size: 12px; }
@@ -170,6 +168,11 @@ a { color: inherit; }
         <div class="brand">AI <span>Updates</span></div>
         <div class="datechip">Sunday, 27 December 2026<br>Yesterday’s briefing</div>
       </header>
+      <section class="narrator">
+        <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
+        <button class="listen" id="listen" type="button">English</button>
+        <button class="stop" id="stop-listen" type="button">Stop</button>
+      </section>
       <nav class="stories"><button class="story active" data-handle="All" type="button">
               <div class="ring"><div class="face" style="background:#ff2d78;color:#fff">AI</div></div>
               <small>All</small>
@@ -222,26 +225,6 @@ a { color: inherit; }
               <div class="ring"><div class="face" style="background:#cbd5e1;color:#111">US</div></div>
               <small>US Policy</small>
             </button></nav>
-      <section class="narrator">
-        <svg class="girl" viewBox="0 0 80 80" aria-hidden="true">
-  <circle cx="40" cy="40" r="38" fill="#2a1630"/>
-  <circle cx="40" cy="34" r="16" fill="#f3c7a6"/>
-  <path d="M22 30c2-16 34-16 36 0v8c-8-10-28-10-36 0z" fill="#1f1224"/>
-  <path d="M24 46c4 14 28 14 32 0v16H24z" fill="#ff2d78"/>
-  <circle cx="34" cy="34" r="1.6" fill="#2a1630"/>
-  <circle cx="46" cy="34" r="1.6" fill="#2a1630"/>
-  <path d="M36 40c2 2 6 2 8 0" fill="none" stroke="#c47b63" stroke-width="1.4" stroke-linecap="round"/>
-</svg>
-        <div class="narrator-copy">
-          <b>Neha reads the news</b>
-          <span id="narrator-status">Tap Listen. I will read yesterday’s updates, or switch to Hindi.</span>
-        </div>
-        <div class="narrator-actions">
-          <button class="listen" id="listen" type="button">Listen</button>
-          <button class="listen-hi" id="listen-hi" type="button">हिन्दी</button>
-          <button class="stop" id="stop-listen" type="button">Stop</button>
-        </div>
-      </section>
       <section class="hero">
         <div class="kicker-row">
           <span class="chip">Daily drop</span>
@@ -693,13 +676,16 @@ a { color: inherit; }
     const posts = document.querySelectorAll('.post');
     const hero = document.querySelector('.hero');
     const filters = document.querySelector('.filters');
-    const statusEl = document.getElementById('narrator-status');
     const player = document.getElementById('player');
     let category = 'All';
     let handle = 'All';
     let queue = [];
     let playing = false;
     let lang = 'en';
+    let session = 0;
+    let clip = 0;
+    let activeFinish = null;
+    let activeSpeech = null;
 
     function applyFilters() {
       posts.forEach(post => {
@@ -744,22 +730,33 @@ a { color: inherit; }
         });
     }
 
-    function setStatus(text) {
-      if (statusEl) statusEl.textContent = text;
-    }
-
     function markSpeaking(id) {
       posts.forEach(post => post.classList.toggle('speaking', post.id === id));
     }
 
-    function stopListening() {
-      playing = false;
-      queue = [];
+    function haltPlayback() {
+      clip += 1;
+      if (activeFinish) {
+        const finish = activeFinish;
+        activeFinish = null;
+        finish('aborted');
+      }
+      if (activeSpeech) {
+        const finish = activeSpeech;
+        activeSpeech = null;
+        finish();
+      }
       player.pause();
       player.removeAttribute('src');
       window.speechSynthesis?.cancel();
+    }
+
+    function stopListening() {
+      playing = false;
+      session += 1;
+      queue = [];
+      haltPlayback();
       markSpeaking('');
-      setStatus('Tap Listen. I will read yesterday’s updates, or switch to Hindi.');
     }
 
     function femaleVoice(wantHi) {
@@ -770,87 +767,107 @@ a { color: inherit; }
         || null;
     }
 
-    function speakFallback(text, wantHi) {
+    function speakFallback(text, wantHi, token) {
       return new Promise(resolve => {
-        if (!window.speechSynthesis || !text) {
+        if (!window.speechSynthesis || !text || token !== session) {
           resolve();
           return;
         }
+        const myClip = clip;
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          if (activeSpeech === finish) activeSpeech = null;
+          resolve();
+        };
+        activeSpeech = finish;
+        window.speechSynthesis.cancel();
         const utter = new SpeechSynthesisUtterance(text);
         utter.rate = 1;
         utter.pitch = 1.05;
         const voice = femaleVoice(wantHi);
         if (voice) utter.voice = voice;
         utter.lang = wantHi ? 'hi-IN' : 'en-IN';
-        utter.onend = resolve;
-        utter.onerror = resolve;
+        utter.onend = () => { if (myClip === clip) finish(); };
+        utter.onerror = () => { if (myClip === clip) finish(); };
         window.speechSynthesis.speak(utter);
       });
     }
 
-    function playFile(src) {
+    function playFile(src, token) {
       return new Promise(resolve => {
-        if (!src) {
+        if (!src || token !== session) {
           resolve(false);
           return;
         }
+        if (activeFinish) {
+          const previous = activeFinish;
+          activeFinish = null;
+          previous('aborted');
+        }
+        clip += 1;
+        const myClip = clip;
+        let settled = false;
+        let started = false;
+        const finish = (result) => {
+          if (settled) return;
+          settled = true;
+          if (activeFinish === finish) activeFinish = null;
+          player.removeEventListener('ended', onDone);
+          player.removeEventListener('error', onError);
+          resolve(result);
+        };
         const onDone = () => {
-          player.removeEventListener('ended', onDone);
-          player.removeEventListener('error', onFail);
-          resolve(true);
+          if (myClip === clip) finish(true);
         };
-        const onFail = () => {
-          player.removeEventListener('ended', onDone);
-          player.removeEventListener('error', onFail);
-          resolve(false);
+        const onError = () => {
+          if (myClip !== clip) return;
+          player.pause();
+          finish(started ? true : false);
         };
+        activeFinish = finish;
         player.addEventListener('ended', onDone);
-        player.addEventListener('error', onFail);
+        player.addEventListener('error', onError);
         player.src = src;
-        player.play().catch(onFail);
+        player.play().then(() => {
+          if (myClip === clip) started = true;
+        }).catch(() => {
+          if (myClip === clip) finish(false);
+        });
       });
     }
 
-    async function playNext() {
-      if (!playing) return;
+    async function playNext(token) {
+      if (!playing || token !== session) return;
       const item = queue.shift();
       if (!item) {
         stopListening();
-        setStatus('That is the full update. Tap Listen to hear it again.');
         return;
       }
+      player.pause();
+      window.speechSynthesis?.cancel();
       markSpeaking(item.id || '');
-      if (item.id) document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      setStatus(item.label);
+      if (item.id) document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
       const wantHi = lang === 'hi';
       const src = wantHi ? item.audio_hi : item.audio;
-      const played = await playFile(src);
+      const played = await playFile(src, token);
+      if (!playing || token !== session || played === 'aborted') return;
       if (!played) {
-        await speakFallback(wantHi ? (item.text_hi || item.text) : item.text, wantHi);
+        player.pause();
+        player.removeAttribute('src');
+        await speakFallback(wantHi ? (item.text_hi || item.text) : item.text, wantHi, token);
       }
-      if (playing) playNext();
+      if (playing && token === session) playNext(token);
     }
 
     function startListening(wantHi) {
       stopListening();
       lang = wantHi ? 'hi' : 'en';
       playing = true;
-      const storiesToRead = visibleStories();
-      const intro = {
-        id: '',
-        label: wantHi ? 'Neha Hindi mein padh rahi hain.' : 'Neha is reading yesterday’s updates.',
-        text: NARRATION.intro || 'Here are yesterday’s AI updates.',
-        text_hi: NARRATION.intro_hi || 'कल की एआई खबरें सुनिए।',
-        audio: NARRATION.intro_audio || '',
-        audio_hi: NARRATION.intro_audio_hi || ''
-      };
-      queue = [intro, ...storiesToRead.map((story, index) => ({
-        ...story,
-        label: wantHi
-          ? `Hindi ${index + 1} / ${storiesToRead.length}`
-          : `Reading ${index + 1} / ${storiesToRead.length}`
-      }))];
-      playNext();
+      const token = session;
+      queue = visibleStories();
+      playNext(token);
     }
 
     document.getElementById('listen')?.addEventListener('click', () => startListening(false));
