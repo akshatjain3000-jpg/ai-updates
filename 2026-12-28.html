@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Updates · Monday, 28 December 2026</title>
+  <style>
+:root {
+  --bg: #07070a;
+  --panel: #101014;
+  --card: #14141a;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --line: rgba(255,255,255,.08);
+  --pink: #ff2d78;
+  --gold: #f9ce34;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background:
+  radial-gradient(1200px 500px at 50% -10%, rgba(255,45,120,.18), transparent 55%),
+  radial-gradient(800px 400px at 100% 20%, rgba(98,40,215,.16), transparent 50%),
+  var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Avenir Next", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+a { color: inherit; }
+.shell { max-width: 1180px; margin: 0 auto; padding: 24px 16px 96px; }
+.phone {
+  max-width: 470px; margin: 0 auto; min-height: 100vh;
+  background: rgba(16,16,20,.92);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: visible;
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+}
+.topbar {
+  position: sticky; top: 0; z-index: 8;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px 12px;
+  background: #101014;
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; }
+.brand span {
+  background: linear-gradient(90deg, #f9ce34, #ff2d78, #7c3aed);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.datechip { font-size: 11px; color: var(--muted); text-align: right; }
+.stories {
+  display: flex; gap: 14px; overflow-x: auto; padding: 16px 14px 12px;
+  scrollbar-width: none;
+}
+.stories::-webkit-scrollbar { display: none; }
+.story {
+  width: 72px; text-align: center; flex: 0 0 auto; text-decoration: none;
+  border: 0; background: transparent; color: inherit; padding: 0; cursor: pointer;
+}
+.story.active .ring { box-shadow: 0 0 0 2px #fff; }
+.ring {
+  width: 66px; height: 66px; border-radius: 50%;
+  padding: 3px; margin: 0 auto 7px;
+  background: linear-gradient(45deg, #f9ce34, #ff2d78, #6228d7);
+}
+.ring .face {
+  width: 100%; height: 100%; border-radius: 50%;
+  display: grid; place-items: center;
+  color: #fff; font-weight: 800; font-size: 13px;
+  border: 3px solid #101014;
+}
+.story small { display: block; font-size: 11px; color: #d4d4d8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero { padding: 8px 16px 16px; }
+.hero.hidden, .filters.hidden { display: none; }
+.narrator {
+  position: sticky; top: 59px; z-index: 7;
+  display: flex; gap: 8px;
+  margin: 0; padding: 10px 14px 12px;
+  border-bottom: 1px solid var(--line);
+  background: #101014;
+}
+.narrator button {
+  flex: 1; border: 0; border-radius: 999px; padding: 10px 8px;
+  font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.narrator .listen { background: linear-gradient(90deg, #f9ce34, #ff2d78); color: #111; }
+.narrator .listen-hi { background: #fff; color: #111; }
+.narrator .stop { background: rgba(255,255,255,.08); color: #fff; }
+.post { scroll-margin-top: 236px; scroll-margin-bottom: 24px; }
+.post.speaking { outline: 2px solid #ff2d78; outline-offset: -2px; }
+.kicker-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.chip {
+  font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 5px 9px; border-radius: 999px; border: 1px solid var(--line);
+  color: #f4f4f5; background: rgba(255,255,255,.04);
+}
+.hero h1 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.03em; }
+.hero p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.stat { background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 14px; padding: 10px; }
+.stat b { display: block; font-size: 18px; }
+.stat span { color: var(--muted); font-size: 11px; }
+.filters { display: flex; gap: 8px; overflow-x: auto; padding: 0 14px 14px; scrollbar-width: none; }
+.filters::-webkit-scrollbar { display: none; }
+.filter {
+  border: 1px solid var(--line); background: transparent; color: #e4e4e7;
+  border-radius: 999px; padding: 7px 12px; font-size: 12px; cursor: pointer; white-space: nowrap;
+}
+.filter.active { background: #fff; color: #111; border-color: #fff; }
+.post { border-top: 1px solid var(--line); }
+.post-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+.avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center; color: #111; font-weight: 800; font-size: 12px;
+}
+.who { flex: 1; }
+.who b { display: block; font-size: 14px; }
+.who span { color: var(--muted); font-size: 12px; }
+.pill { font-size: 11px; padding: 4px 8px; border-radius: 999px; background: rgba(255,255,255,.06); color: #e4e4e7; }
+.media {
+  min-height: 280px; padding: 28px 20px 22px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  color: white; position: relative; overflow: hidden;
+}
+.media:before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.18), transparent 28%),
+    linear-gradient(180deg, transparent 20%, rgba(0,0,0,.55));
+}
+.media > * { position: relative; z-index: 1; }
+.media .tag { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .88; }
+.media h2 { margin: 8px 0 0; font-size: 28px; line-height: 1.12; letter-spacing: -.04em; }
+.actions { display: flex; align-items: center; gap: 14px; padding: 12px 14px 0; }
+.icon-btn {
+  width: 28px; height: 28px; border: 0; background: transparent; color: #fff; cursor: pointer; padding: 0;
+}
+.icon-btn svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.icon-btn.liked svg { fill: #ff2d78; stroke: #ff2d78; }
+.spacer { flex: 1; }
+.meta { padding: 8px 14px 0; font-size: 14px; font-weight: 700; }
+.caption { padding: 8px 14px; font-size: 14px; line-height: 1.5; color: #e4e4e7; }
+.caption b { margin-right: 6px; color: #fff; }
+.impact {
+  margin: 0 14px 12px; padding: 12px 12px 10px; border-radius: 16px;
+  background: rgba(255,255,255,.04); border: 1px solid var(--line); font-size: 13px; line-height: 1.5;
+}
+.impact strong { display: block; margin-bottom: 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #f9a8d4; }
+.meter { height: 6px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; margin-bottom: 8px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #f9ce34, #ff2d78); }
+.source { display: block; padding: 0 14px 16px; font-size: 13px; color: #93c5fd; text-decoration: none; }
+.source.extra { padding-top: 0; margin-top: -10px; }
+.footer { padding: 18px 16px 28px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.bottom {
+  position: relative; z-index: 1;
+  display: flex; justify-content: space-around;
+  padding: 12px 8px 14px; background: #101014; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 11px;
+}
+.bottom b { display: block; color: #fff; font-size: 12px; }
+@media (min-width: 900px) {
+  .phone { margin-top: 8px; }
+}
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="phone">
+      <header class="topbar">
+        <div class="brand">AI <span>Updates</span></div>
+        <div class="datechip">Monday, 28 December 2026<br>Yesterday’s briefing</div>
+      </header>
+      <section class="narrator">
+        <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
+        <button class="listen" id="listen" type="button">English</button>
+        <button class="stop" id="stop-listen" type="button">Stop</button>
+      </section>
+      <nav class="stories"><button class="story active" data-handle="All" type="button">
+              <div class="ring"><div class="face" style="background:#ff2d78;color:#fff">AI</div></div>
+              <small>All</small>
+            </button><button class="story" data-handle="aiupdates" type="button">
+              <div class="ring"><div class="face" style="background:#e1306c;color:#fff">AI</div></div>
+              <small>AI Industry</small>
+            </button><button class="story" data-handle="anthropic" type="button">
+              <div class="ring"><div class="face" style="background:#d97757;color:#fff">AN</div></div>
+              <small>Anthropic</small>
+            </button><button class="story" data-handle="nvidia" type="button">
+              <div class="ring"><div class="face" style="background:#76b900;color:#fff">NV</div></div>
+              <small>NVIDIA</small>
+            </button><button class="story" data-handle="openai" type="button">
+              <div class="ring"><div class="face" style="background:#10a37f;color:#fff">OA</div></div>
+              <small>OpenAI</small>
+            </button><button class="story" data-handle="mistralai" type="button">
+              <div class="ring"><div class="face" style="background:#fa520f;color:#fff">MI</div></div>
+              <small>Mistral</small>
+            </button></nav>
+      <section class="hero">
+        <div class="kicker-row">
+          <span class="chip">Daily drop</span>
+          <span class="chip">32 stories</span>
+          <span class="chip">Impact first</span>
+        </div>
+        <h1>Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool</h1>
+        <p>Yesterday’s AI briefing: Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool Anthropic Removes a Module Accused of Being &#x27;Spyware&#x27; From Claude Desktop AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027 Did US Tax Breaks Help Subsidize Nvidia Chips That Ended Up in China?</p>
+        <div class="stats">
+          <div class="stat"><b>32</b><span>Updates</span></div>
+          <div class="stat"><b>8</b><span>Lab stories</span></div>
+          <div class="stat"><b>5</b><span>Accounts</span></div>
+        </div>
+      </section>
+      <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Safety">Safety</button><button class="filter" data-filter="Models">Models</button><button class="filter" data-filter="Tools">Tools</button><button class="filter" data-filter="Hardware">Hardware</button><button class="filter" data-filter="Industry">Industry</button><button class="filter" data-filter="Policy">Policy</button><button class="filter" data-filter="Research">Research</button></div>
+      <article class="post" id="florida-healthcare-system-battles-cyberattack-po" data-category="Safety" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool    Breitbart</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOb21zN3pDalVHMUlGWFk4VDNlTjZYZEY0ZlRCdTlWcjZiUTBmTFNJQkhfZS1IVkxacnBtQi1QeXgySzl5bXZodmI3TnNoeXNUMHFtMkNQYm1oc0J3X095RUMzM1ctM3lzbUpYZFZRal9jZEYwWmhITlBjRE02Z1cxTE9uVTBLVFB4MTVCbDFRVXFmdldZTVEwYXE1WTd6NGhUY2FNcGRVT0xGTk9BZDFwR2RSX29VLWFVS0NLdjZGcEVyT2pfQnNz?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="anthropic-removes-a-module-accused-of-being-spyw" data-category="Models" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic Removes a Module Accused of Being &#x27;Spyware&#x27; From Claude Desktop</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Anthropic Removes a Module Accused of Being &#x27;Spyware&#x27; From Claude Desktop    Gizmodo</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2M5RE5ZblhrS0FHekRLYjhvUEo5TlV1WUpsamMwT01OU21GaDFjd21PeHVvYkJsd1hGdkpTSWgycnJzLW1oSGd3aUludEtJLWxxWm5KbFU0VlI0WUdVN1A4WmN4VXItTzBOWG9HUHk1OW5ZWmxhSERMTExNdWw0TmJJM3V6cTREckZ5enotRzVnc2JWckpzLVlsMkNtR0pRUmR1d1hB?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="ai-reached-new-heights-last-year-here-are-4-expe" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027    The Conversation</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMixAFBVV95cUxQZC01Zzdrd1ZVVWdXeWhKcHJTYVRLdy1NMTcxTThpb2dZWGFtZHlFUUp6SGZKODVFR1h5aS1FR1V6bnlLQ2wxQ1A4RTNabF80RnlxNnU2dlNhQUJ2QktoWFpVdG41WjJFNzItOTd6WVlGSTBQSWdGVWR5Yy03WW5fZjJYeHhVUFlvaksyOW13TklTYUZWbXVZVWhia2FGdGg4Yzd4NWEwWXQ0TjNxbDVGeEk4WTBRVE1pTmVYVUVBM2c0SGpz?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="did-us-tax-breaks-help-subsidize-nvidia-chips-th" data-category="Hardware" data-handle="nvidia">
+              <div class="post-head">
+                <div class="avatar" style="background:#76b900;color:#fff">NV</div>
+                <div class="who"><b>NVIDIA</b><span>@nvidia · 2026-12-28</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #76b900, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Did US Tax Breaks Help Subsidize Nvidia Chips That Ended Up in China?</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>nvidia</b>Did US Tax Breaks Help Subsidize Nvidia Chips That Ended Up in China?    Coinpaper</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjBhTjRyNDZkQ0pMQ0xNbEVVQV82UDdqQkZSTU5TTXFKNFBIRUpFQ1QzVm0wRTRtNmp4aEJCNEZXYWRuOHZrNlhDa2xlZS1jSDk2UWN2eGpfR1pzMWNWUmtvVEszYXVXNTFsQmZpX2d3M3MwTU1qZzFHeGxhb1ZRQWlnYjdIRXNkeTVGdU52Y1VGTDlSazlWdFppaTk?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="donald-trump-says-he-won-t-sign-or-veto-new-ai-c" data-category="Hardware" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will p</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority    Tom&#x27;s Hardware</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMi2gJBVV95cUxPU1NZVGxfQk9uM250SG9BSnMzOEtYRU9EbmpGVXlXVWlQQVZMX0FWWGljRko4TUx0U0Etc29pdm1MdjFCYnRNSmZQU05mUDBBWngzaUNUODAtZTRWMDlnLWxpZGxpSDE5LVpwdVJ6SkNNTXBEYzVhNkd6QUlwMzBiSlZxdUFnSHFyalBuYWVzMUk5Q0NHUUl2MDk0cHdHb09nOWo0YVZGTmdEZTRUaEtCSV9sT1NTZm54UFhCbm5MdE82RVo2UWYyN0ZaMzJleW1wWkk0NlJkTFlpODFSelMwVDN6dFRwWEFMc0VFMEFjcWppV21rZWppNFc2bVU5akNVWWZOdDgtOG83TFBnM0NhWGYwMUd0Y2xnckxlWktvZU1fNmRWcWRyQXBBS1Z3QWZaSkFXMVBma1JzZ1VhejByYnh5RnhXQWxORDR4OXQ0UVlrZEkxcFhobFNR?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="singapore-prosecutors-charge-megaspeed-over-alle" data-category="Industry" data-handle="nvidia">
+              <div class="post-head">
+                <div class="avatar" style="background:#76b900;color:#fff">NV</div>
+                <div class="who"><b>NVIDIA</b><span>@nvidia · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #76b900, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Singapore Prosecutors Charge Megaspeed Over Alleged Transfer Of 576 Nvidia Servers: 261 outlets compared</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>nvidia</b>Singapore Prosecutors Charge Megaspeed Over Alleged Transfer Of 576 Nvidia Servers: 261 outlets compared    NewsCord</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from NVIDIA can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkhWdnBhT3haVVBsZUZqUzhGeXc0NXdlT1ZyLXBEbHpBME01WWF3OTEzOHJBdjlvOUg3RmVPREQycWF2MTkxa3BJaWs3NFhZWEJEV0VhcDY3V1A5d1NvUkc5LTFwVTZ4VE5hYW1ndHJ0TjFBZ29VR080dXM0bHVsbWVXbXZtdWtidjl3LVh1anZ5VjZVZWlISHUyLUZQNGhNdEEtZVNhTkZVUjhuS0l4ZWVZXzJFOWhVblJVS3BMeXhxTmU0ZWs1bDhFR0YyZmxoQUpfTEd0OHFxRTlvUkFUbDVkMThFV1hMMVE?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="can-ai-deny-your-medical-care-new-ga-law-require" data-category="Policy" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Policy</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Can AI deny your medical care? New Ga. law requires human review</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Can AI deny your medical care? New Ga. law requires human review    WRDW</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0oxbTlHZzRjY3l3ekhSWk1ITV9HcHlCemRmWHZzYTcwYUdTb0Njdmo1Q2lEZnpxV3RkaFBRdllyeHJUMFFnMzFHeDNEZEhYWUxzVW1IZmg2N01UamxRTUU2eF9odW9JSWFxZUlRZnhnRUhEWjZ3YmlHRjFwOGdaNUpfd1NJMUUxSERRa3gtY0FWSUtPeURabU1vVdIBrwFBVV95cUxOb3lBYzJHSC0wV0hOdHhRWTNvdU1QamdYSHdWeFphODRWd2psUUNuWTRsMUIwdU5fQW1qN3NTcEZYMkpsdWR1WVdMMTBaVHRoV1VGckk2em12c3N3T09LekRmWFRzVTJ5dnFDMGlUb3lsTTJsMS1fdjFSek5zWkd0bEczeXMwcjFSa3hKc094R3pXZmI0WTNPN0x2a0ZFMXJ1d1QwM0xYYjNyUVlJSk9V?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="aws-details-its-codex-powered-openai-agents-free" data-category="Tools" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AWS details its Codex-powered OpenAI agents, free during preview</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>AWS details its Codex-powered OpenAI agents, free during preview    The Next Web</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxONXVGZF8zSURDcGJLOVlGVXNjV1BQWUN2UXA4cF9RbHBIY2xyQnRadHRjZV85N09sZ2t4NVNhWUxpcHVCWU5fZHJxR0JwcG9lRklwaldncVlwSlpCdmM1aFlZTHo2YmNzS01iUm1mYUR6OTcyVVQtcURzZjhSbnhHMw?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="michigan-technological-university-updates-policy" data-category="Policy" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Policy</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Michigan Technological University updates policy for generative AI in research</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Michigan Technological University updates policy for generative AI in research    The Keweenaw Report</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iSHhPcllGaVp5NjlfVmNwMWxzaXdPY2R4VnNxNEJUNWY5YmpKbFJtb2RZZmlSY2RZSXlmc3I3QXRqb2xZc2ZhYXUtRF9FSmF2N1B5WlBROGc?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="north-korea-s-hackers-used-american-ai-to-steal" data-category="Safety" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto    WSJ</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3hOdmxSVHF6T053clNvbVRVT3VNTmNaRlBLWkx1ZkIxOWN1WkphVUtzSVF1WGhrMVMydEFwckhmb0NLMlRJTktQZUdvTmhRejBzendRcnRQWGh2amM5RTR1VTd1c2MtYTZ2NlhQLTBSeGdYRjAyRW40TVZPOUpWQmNDVU83aXdqMjlFVGJnZVdxMEJ1ZXpLN0VTVFMteWZIWldkOU9DbktUNWFTWFIyU24xREFoVlZT?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="from-pivot-to-production-how-singapore-s-vsl-glo" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>From Pivot to Production: How Singapore’s VSL Global Is Building Enterprise-Grade AI Video Localization</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>From Pivot to Production: How Singapore’s VSL Global Is Building Enterprise-Grade AI Video Localization    AsiaTechDaily</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOTjF2dHRqZDBMMUw1a2Z3ZWdnZHdULVhPNlVmazdVUktGTnE4VjYyZDduXy1UVG1uXy00ZGRIeU84UEVGa2tzZnFPb1I3Tlp1LXBrQjQ0WTBpS3pUdzlfZ2RjOWxaQ1hCYWl2MXhURFNQYThoRDFEWk9WdWU2OWZJdS1WblZJZWd4QmN4ZWxNVUZOeEJRUF9lMG1Gc1NwZDZ1QWtIVVQ4NllocHpLTzVwY2RSalZ3OHViZkN2UUtBWUJDOGJ0LUE?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="3-chatgpt-rank-factors-14m-spam-risk-designrush" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>3 ChatGPT Rank Factors, $14M SPAM Risk: DesignRush SEO Roundup</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>3 ChatGPT Rank Factors, $14M SPAM Risk: DesignRush SEO Roundup    DesignRush</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXljTzdzcWplU2p3dlFYd2RnZHlqM2pXVFpwcy1iaEF1UUxQMlhHREtTZTVJMGRkc3dRMDcxN1dPMjZoMUl0d0Y3LV95NkFlTTFNeW96RkgxcnhkMld0TXVvNUt4ZHVuVkhuRGpJNDQxRWU3MDNlS3FGN0FlRkp4aDltYmdiWmlWRUZsUFAtN1dFVkltbklWLTJYREt5ZlRmbmc?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="anthropic-engineer-says-claude-ai-should-be-allo" data-category="Models" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic Engineer Says Claude AI &quot;Should Be Allowed to Kill&quot; in Certain Circumstances</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Anthropic Engineer Says Claude AI &quot;Should Be Allowed to Kill&quot; in Certain Circumstances    Gadget Review</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNeEg1T0V1QTlocXVRb2dyQlZiMkoySDEzTUNyeW05ZXhNa0phRkh5dEhTWm5sazFxb3pLbTdpMFBZSjNDV1ZvQ2hfaWtpajh2WkhHNDFXRkpsRnBHUVFEcERYc043Y0w4Mlc0aEF3bUNLYlA3VC1EX213c3ZhMkwzZkRsSnp2VUVtRkFubmhKeHdJVUVDWTVtU2JnNFpudHctc1VtMV90QVhfdG9wT25FYUtKVQ?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="who-will-matter-in-2027-and-why-anthropic-and-op" data-category="Industry" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Who will matter in 2027 and why Anthropic and OpenAI may not make the list</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>Who will matter in 2027 and why Anthropic and OpenAI may not make the list    Yahoo Finance</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOelpVM2FsZDZ1aXAxUTQxYzdLd0ktcm5NdHJ1aVMtc0N3aGpqVDRDMWcyNUQ1SkFPV05ydlFqUHk4VG5VdklfNC14V1EwenRyUnlvdnVGdnJhTmZ4TXE2cE12b0RVZmR2SmVTcGt5cDg3N1BBOHowaHFGV2pCaHZpNlRiNThlWl9GQm0zM2FKczJ6WnFjVEVyTzRxcElqcVl6bzBKT2lGLW11MHJfWmxUVkVDZVQ3OU1Ta3BWR3BB?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="happyoyster-1-5-and-seed-world-steer-ai-worlds" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>HappyOyster 1.5 and Seed-World steer AI worlds</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>HappyOyster 1.5 and Seed-World steer AI worlds    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVVPeEhkc05hUGx1cHpOdTI1YXF1NEthZ0stMkVuQ2EzTWNwZGI1R1Y1UldSd3lmeGp0SzJoRXdpcHpISUVJcm12d0lJNEJMUnl5VjZiRHdPekoxR2o5TWt1QnNQSmxfMWhvQi1xVTVKdGZkbzNLVFJzVHlvSkdONFJfLTJOdGpMZURieFBn?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="canva-s-new-dream-lab-adds-ai-video-and-audio" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Canva&#x27;s new Dream Lab adds AI video and audio</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Canva&#x27;s new Dream Lab adds AI video and audio    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMidEFVX3lxTE1lck9tQWhEeU5VZGtMeDFtY3ZXWU14d1NPWklzZ3Y1V0NkdWpQYkxLdDIybEo3ZmJMMnIzSm1CSnJGMDdqVEUtcUE1Tnd1cS05MnEwVkh0TWFHS0toMURYNzd2X1gxd055b3dqaGM5ai1GTnZ2?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="openai-reportedly-targets-2027-ipo-after-missing" data-category="Research" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Research</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets    Coinpaper</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPSF94RUJDZXJtU19hTU9xVVVzRlNNX0Rvck9QM3dmTUhycWRHZnJhQ3JmRElvN2ludkY4X0RfWWdLZS1Ib2VaTFM5b2pxR3Y2bnRCT2c0bVAyYlh2OWZ5d3o3UmhORUw3TF9pamJ6TEIxdVJDbDNsY3VfeGlJY19td2EyeFljYUlZSG16dk9WOUlKcDFIcWdtaWNpX1NJQmZvcDhv?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="bad-news-for-oracle-openai-must-go-public-next-y" data-category="Industry" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target    TIKR.com</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTHpIWXllcmd6cEVmMHhhSEFWLXZpUkxpR3IyMmdfQ3pDLTJwWGozYTk3R0tyM09uSC05N1JKUEt6bk54WndONlpXejlpZU9TcXVZclNrS1B3Z3V2WU4wVlNWSExlZVVveUFPOWxQNEsydVFvLW1VbTdIUUc0Y3RLeE91VUhTTWFmcDNXY09TN29tUmxqakNHTXpaRnRELTBqeDlVaUplWXl6UEZXWnI2Q2dTWFdhWnA1dGw2ZWYzcU9LekNXZ3h0LXEzUWNIanZoWHBjczNVX0JhbHF6SVdIQURGcHdLanU0WlJiRnNxSHBHQ3lr?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="aws-details-openai-agent-preview-that-keeps-task" data-category="Tools" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AWS details OpenAI agent preview that keeps task context for days</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>AWS details OpenAI agent preview that keeps task context for days    Superpower Daily</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPemZ2al90eWlsRWU1MWw4dThqTUlWNmxsZ0QzTkx2Yno2Vi0zYVV4QU1rdmtfU0lXUTVoQ0tBbGp0Q29FWWVBU2ppR3M0c1VGX2ZpMUdiVHk0dGFTUDg2Xzc5QTloRUJsWFAwNVQyS2hDUjlGYlpud3pOX0JoUnRiSkFRbTczYUlHa0tfdXJBaXlJOXRFWW9tV1pxWXNnSXZQ?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="is-ai-saving-teachers-time-here-s-how-k-12-distr" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell    EdTech Magazine</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMipwFBVV95cUxPajFRb1pfQktjUnlfVk5WNzNsMHc0clRfejdPUDJIM25OaWRWSElOYXo2eGRqejlYOHRDLUptQjVwRjlmYUhvX3hmVzM2TnlBV2EzU3dhOXh2ekVLSUdrZkV5TXJfYlRpWlF2OVhZOG4zd2Zzak1nQ284RnloaXFEYmxTaFdlWUJFdVNaUU4wT2xXWDNSOUp0YzJTQmJlWnJJZllFdGpZMA?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="ai-tool-updates-dec-28-secret-scanning-llama-cpp" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AI tool updates, Dec 28: secret scanning, llama.cpp</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>AI tool updates, Dec 28: secret scanning, llama.cpp    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMingFBVV95cUxNbk5pdldmWndEcFRhaFNyZFR3SDlJVVhhMklkWTduWThBQmloYXRaOUJKVE1ZbHNpVFRzTnlheFpCY0hRTmNXaDR3eXZjeF9qTnNPa1N3M2pnUWNkVmlDRGY2YmRqRHpRcmpJOERFVlVUWElWQ1hoVU8zU0tWQjVhZ3dMTFQydjVkVG55SWhHR2JaNTBQUklTTUJHVE9aZw?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="give-your-whole-team-gpt-claude-and-gemini-with" data-category="Models" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Give your whole team GPT, Claude, and Gemini with 1min AI for life at $65 ($540 value)</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Give your whole team GPT, Claude, and Gemini with 1min AI for life at $65 ($540 value)    9to5Toys</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9yS2s0eDEta1lYc3NrVHBMVjI4X0oxZ3Z5NTNBWTFxbVpZN09xcmtZTjRMYVBDemlzRHNCWUowYlhla0gtdnJMU3VLT200NWt1Smt6Z0JpOEpoX1NrNVFNUnVYTi1zUQ?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="sanders-presses-altman-on-doomsday-preparations" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Sanders Presses Altman on Doomsday Preparations as AI Risk Anxiety Grips Silicon Valley</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>Sanders Presses Altman on Doomsday Preparations as AI Risk Anxiety Grips Silicon Valley    BigGo Finance</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5NVmF1M3hweXRhZWNaYkNUM1Z3U1NtdWpkVDFRWmFvcVJhQTJOUW9yVTgwTmJTQndTdm1lSW1jTnVjRXFLM21ITkpCT1VEOV9qaUgtUDNHRHJSMmFsS2ZVRDcxb3NnbWxkM1NRUlU2Xy1qM2dPNnc?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="china-s-first-ai-law-draft-reaches-lawmakers" data-category="Policy" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Policy</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>China&#x27;s first AI law draft reaches lawmakers</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>China&#x27;s first AI law draft reaches lawmakers    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWjdzb0ZaSXJORjNRMWVBZElYYWRDRGtBV1lKSDFIUFBnMTdvVWFfRGo2WC1WSDVOWHNvT0pOLVR2SUdqb0hiZFQ5UkxyNWpseURkWEZ0RTN3ZlpGTDVfdzJwNXdoOXkzMnBNUEVFMnZmZVk?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="anthropic-just-got-caught-doing-the-1-thing-no-c" data-category="Industry" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do    Inc.com</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmpHRnBndG9aUjNGMTJEQlZWS1p3QWhEOXg5OXlHSVJYelJRdzRyWFhVbmdNWm1VYkJudVp6dWkwNXFyRVhCcGJWWnVmRGVQeW5rdHhSbGFkbnNYSHJmeVZJZmtmRUhjMWtyTi1WT2lHei1zek55YTh2aWt2cWd2emwwY2hZNDFROV9nRW9NTHZWM3dVeFRxRmYxUmJrOGVHc3V0MlVZY1NWZHZsNlE?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="openai-anthropic-face-ai-safety-allegations-in-u" data-category="Safety" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2026-12-28</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>OpenAI, Anthropic face AI safety allegations in US court filings</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>openai</b>OpenAI, Anthropic face AI safety allegations in US court filings    The News International</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0pPZkNmS2FLN1YtS3Q5QnlXZEVJb3d4b2ZZVkdtaDZkTjVBbnVXdXRRSDV1N2s2U1EtazBybm1nNGx5MG9pN3dTZXcxYllGYmVmVDZzN29peEtxZmxYSzZFUjNTeU04d2x6VXhBREo0THJKVEw2czZ2MFVwN05YNXpweFZuaktBZTd0VGt1NVI3S2ZoSFI3Mm1rVmZhTlQxQl9rQnprVHPSAaQBQVVfeXFMT0E5X1dnLTJzcDI2THNpSW9DR2JENC1MYXFSNnhIaGFadDFxaGpqZndDdzRvMm11Z0tVMWpOYUdyWjRNNUF2aHY5RGZaVUlISkx4U0xzYzhfX1ZsaXlSYUNiQzFCQW5VdzRKcWZPMWpJV3FxQXExdmFfckY2M1FlTG02d3JJTnVMdlpsYUswUzZDMUU5NkVkTzVldFZrVmJLMy1ya3Y?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="when-artificial-intelligence-meets-cancer-what-i" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>When Artificial Intelligence Meets Cancer: What It Means for Survivors</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>When Artificial Intelligence Meets Cancer: What It Means for Survivors    Cure Today</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlmUktEVko5ejJRUlg5dnlWcy1mZ1k2ZUZlSDViT3dkWDh1UjYtdnpUMTFyLTROaTVXTEcyWHlfTFhJQmdJb2xXSW1PT0JrMVBmNWpESEVuQTBtYWhxSF81cGs1dzFNZlBHanQ3UXJnR0twOEdDQ2h4dEVmQzRqT0RkTmg4WFBBNFBNVjZFcVVuN1RzMXNSNFZ5M2xxTEJ3NVE?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="anthropic-hid-a-device-inspection-tool-in-claude" data-category="Tools" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic Hid a Device-Inspection Tool in Claude Desktop</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Anthropic Hid a Device-Inspection Tool in Claude Desktop    Yahoo Tech</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQdzY0YTgyWFVfdEptMWZQdEpOemQ1MG9uM25hWklFRGlfVXV3cVJHaFJ4d2ZyNUR2QmNHVjN0dkNsY3IwR3Q0MkVDWFNsZlp6UlBKdmNpNUh1Wjc5Z01HTUdBMnN2MDZnMndqRXhDdEFvb2pYZFkycW9RX1c3X1BaczdhLU5ZQkNCZVpPX1RtSGw5TWRXRFRHVg?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="mistral-confirms-vibe-sandbox-security-incident" data-category="Tools" data-handle="mistralai">
+              <div class="post-head">
+                <div class="avatar" style="background:#fa520f;color:#fff">MI</div>
+                <div class="who"><b>Mistral</b><span>@mistralai · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #fa520f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Mistral confirms Vibe sandbox security incident</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>mistralai</b>Mistral confirms Vibe sandbox security incident    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Mistral can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMickFVX3lxTE0wc0daVG1GZTl4QkhIczBROExvUGxCcVctbG9mcHVMSG5pM1kyY2pEcG9qM0NfQkJpdEplVDNNU2EwVkFhU3pWaUxFTnNtQzc4cjN2NFBNcTd6ajJvRjl2djlBYUhMOERndDB0SXlyUkY3Zw?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="it-s-absolutely-disgraceful-that-sam-altman-is-a" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>It&#x27;s Absolutely Disgraceful That Sam Altman Is a Doomsday Prepper at the Same Time That He&#x27;s Building AI He Says Threatens Humankind</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>It&#x27;s Absolutely Disgraceful That Sam Altman Is a Doomsday Prepper at the Same Time That He&#x27;s Building AI He Says Threatens Humankind    Futurism</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQMjhIMWxHR0FiZEVJODJFNi1mSXFVa0ZfZ0N5Q2EydGpWcWl6TXlSRVNlS0NtN3lPRHhHRHYydVd4YmhIbjRXR3hMT3Nhd0NJWnVhbzlVQ2d3SDUyTmlDRnZDTjRFZkladzF0ajFlanVtblYycGtnTGR4V0F4WndncTl2OWRZVjdNd2tLc1lR?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="ai-will-be-put-to-good-use-provided-that-indivi" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2026-12-28</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>“AI will be put to good use, provided that individuals, and not states, retain control over it” Vadim Asadov (Interview)</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>aiupdates</b>“AI will be put to good use, provided that individuals, and not states, retain control over it” Vadim Asadov (Interview)    European Scientist</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSm9pWk5xWkg5QW1Jd1pERi15RjJuNC1tRmtoTWtDUWFpaVhWT2RlS3J2bFloUk8xSTNnZ3dDU0NaZU9OQXBtYXdYbG1rSEtMZ1U5X04xZGN2UVRoMmxTUHJSNGVScENUM29mWWVWNkZCa0phaHNCekNqZnhWYjJsczlMSzEtYm5OOUFwSjdjaFNERmFvNzhPT3ZnSlFncGhzc2hXdVB0bnpjX1NBVjdRS3VvMWVraEFqRDRUWlVGbDF2Sy0xUGp1ajZCS3dDY2toakVHWGVtUmdra1FGSlZPM2Z0V0ptcHFiREZiM1FlNUx0Zw?oc=5">Source: news.google.com</a>
+              
+            </article><article class="post" id="anthropic-turns-off-hidden-claude-desktop-check" data-category="Tools" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2026-12-28</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic turns off hidden Claude Desktop check</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="Like"><svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg></button>
+                <button class="icon-btn" aria-label="Comment"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg></button>
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="meta">— likes · — comments</div>
+              <div class="caption"><b>anthropic</b>Anthropic turns off hidden Claude Desktop check    OpenTools</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWFWeXFfeDJDN192WnVCMVpVemc2cWtFQl94R0hFLUNzRFZGYl9Cek1Kc0xqcVBDN0g4dEduNWJtYW55elQ2UUVyTGVjLVV1V1lnR0NfVUR1enJOaGwta1Y4cXhnYjFqTFVlckpPUUpRakJTMFZXbVBtdmZGTGhqZQ?oc=5">Source: news.google.com</a>
+              
+            </article>
+      <footer class="footer">
+        Daily briefing of AI enhancements from the previous day. Company-disclosed scores stay unverified until independent tests land.
+        Open a source link on any card for the original report.
+      </footer>
+      <nav class="bottom">
+        <div><b>Feed</b>Today</div>
+        <div><b>Labs</b>Models</div>
+        <div><b>Impact</b>Why it matters</div>
+      </nav>
+    </div>
+  </div>
+  <audio id="player" preload="none"></audio>
+  <script>
+    const NARRATION = {"date": "2026-12-28", "name": "Neha", "voice": "en-IN-NeerjaNeural", "voice_hi": "hi-IN-SwaraNeural", "stories": [{"id": "florida-healthcare-system-battles-cyberattack-po", "handle": "aiupdates", "category": "Safety", "text": "AI Industry. Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool Florida Healthcare System Battles Cyberattack Powered by China’s ‘Artex’ AI Hacking Tool Breitbart Why it matters. AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.", "text_hi": "AI इंडस्ट्री। फ़्लोरिडा की हेल्थकेयर सिस्टम चीन के ‘Artex’ AI हैकिंग टूल की मदद से किए गए साइबर हमले का मुकाबला कर रही है फ़्लोरिडा की हेल्थकेयर सिस्टम चीन के ‘Artex’ AI हैकिंग टूल की मदद से किए गए साइबर हमले का मुकाबला कर रही है Breitbart यह क्यों मायने रखता है। AI इंडस्ट्री के यूज़र्स और सिक्योरिटी टीमों को जोखिम की जाँच करनी चाहिए और अगर उन्होंने प्रभावित प्रोडक्ट का इस्तेमाल किया है, तो उन्हें अपने क्रेडेंशियल बदलते रहना चाहिए।", "audio": "audio/2026-12-28/florida-healthcare-system-battles-cyberattack-po.mp3", "audio_hi": "audio/2026-12-28/florida-healthcare-system-battles-cyberattack-po-hi.mp3"}, {"id": "anthropic-removes-a-module-accused-of-being-spyw", "handle": "anthropic", "category": "Models", "text": "Anthropic. Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Anthropic Removes a Module Accused of Being 'Spyware' From Claude Desktop Gizmodo Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. Anthropic ने 'स्पाइवेयर' होने का आरोप झेल रहे एक मॉड्यूल को Claude डेस्कटॉप से हटा दिया Anthropic ने 'स्पाइवेयर' होने का आरोप झेल रहे एक मॉड्यूल को Claude डेस्कटॉप से हटा दिया Gizmodo यह क्यों मायने रखता है। Anthropic की इस नई पहल से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/anthropic-removes-a-module-accused-of-being-spyw.mp3", "audio_hi": "audio/2026-12-28/anthropic-removes-a-module-accused-of-being-spyw-hi.mp3"}, {"id": "ai-reached-new-heights-last-year-here-are-4-expe", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027 AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027 The Conversation Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। AI ने पिछले साल नई ऊँचाइयाँ छुईं। यहाँ 2027 में होने वाली घटनाओं के बारे में विशेषज्ञों की 4 भविष्यवाणियाँ दी गई हैं। पिछले साल AI ने नई ऊँचाइयाँ छुईं। यहाँ 2027 में होने वाली घटनाओं के बारे में विशेषज्ञों की 4 भविष्यवाणियाँ दी गई हैं The Conversation यह क्यों मायने रखता है। AI इंडस्ट्री की इस तरक्की की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/ai-reached-new-heights-last-year-here-are-4-expe.mp3", "audio_hi": "audio/2026-12-28/ai-reached-new-heights-last-year-here-are-4-expe-hi.mp3"}, {"id": "did-us-tax-breaks-help-subsidize-nvidia-chips-th", "handle": "nvidia", "category": "Hardware", "text": "NVIDIA. Did US Tax Breaks Help Subsidize Nvidia Chips That Ended Up in China? Did US Tax Breaks Help Subsidize Nvidia Chips That Ended Up in China? Coinpaper Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.", "text_hi": "NVIDIA. क्या अमेरिकी टैक्स छूटों ने Nvidia चिप्स को सब्सिडी देने में मदद की, जो आखिरकार चीन में पहुँच गईं? क्या अमेरिकी टैक्स छूटों ने उन Nvidia चिप्स को सब्सिडी देने में मदद की, जो आखिरकार चीन में पहुँच गईं? Coinpaper यह क्यों मायने रखता है। हार्डवेयर की सप्लाई और लागत में तेज़ी से बदलाव आ सकता है। AI कंप्यूटिंग के खरीदारों को उपलब्धता और कीमतों पर नज़र रखनी चाहिए।", "audio": "audio/2026-12-28/did-us-tax-breaks-help-subsidize-nvidia-chips-th.mp3", "audio_hi": "audio/2026-12-28/did-us-tax-breaks-help-subsidize-nvidia-chips-th-hi.mp3"}, {"id": "donald-trump-says-he-won-t-sign-or-veto-new-ai-c", "handle": "aiupdates", "category": "Hardware", "text": "AI Industry. Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will p Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway — bundled AI legislation will pass in 2027 with veto-proof majority Tom's Hardware Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.", "text_hi": "AI इंडस्ट्री। डोनाल्ड ट्रम्प का कहना है कि वे चीन पर AI चिप्स से जुड़ी नई पाबंदियों पर न तो हस्ताक्षर करेंगे और न ही वीटो करेंगे, लेकिन फिर भी यह कानून बनने जा रहा है — AI से जुड़े कई कानूनों का एक साथ पारित किया जाने वाला पैकेज पारित हो जाएगा। डोनाल्ड ट्रम्प का कहना है कि वे चीन पर AI चिप्स से जुड़ी नई पाबंदियों पर न तो हस्ताक्षर करेंगे और न ही वीटो करेंगे, लेकिन फिर भी यह कानून बनने जा रहा है — AI से जुड़े कई कानूनों का एक साथ पारित किया जाने वाला पैकेज 2027 में वीटो-प्रूफ़ बहुमत के साथ पारित हो जाएगा। Tom's Hardware यह क्यों मायने रखता है। हार्डवेयर की सप्लाई और लागत में तेज़ी से बदलाव आ सकता है। AI कंप्यूटिंग के खरीदारों को उपलब्धता पर नज़र रखनी चाहिए।", "audio": "audio/2026-12-28/donald-trump-says-he-won-t-sign-or-veto-new-ai-c.mp3", "audio_hi": "audio/2026-12-28/donald-trump-says-he-won-t-sign-or-veto-new-ai-c-hi.mp3"}, {"id": "singapore-prosecutors-charge-megaspeed-over-alle", "handle": "nvidia", "category": "Industry", "text": "NVIDIA. Singapore Prosecutors Charge Megaspeed Over Alleged Transfer Of 576 Nvidia Servers: 261 outlets compared Singapore Prosecutors Charge Megaspeed Over Alleged Transfer Of 576 Nvidia Servers: 261 outlets compared NewsCord Why it matters. This development from NVIDIA can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "NVIDIA. सिंगापुर के अभियोजकों ने 576 Nvidia सर्वर के कथित ट्रांसफ़र के मामले में Megaspeed पर आरोप लगाए हैं: 261 आउटलेट का तुलनात्मक अध्ययन सिंगापुर के अभियोजकों ने 576 Nvidia सर्वर के कथित ट्रांसफ़र के मामले में Megaspeed पर आरोप लगाए हैं: 261 आउटलेट का तुलनात्मक अध्ययन NewsCord यह क्यों मायने रखता है। NVIDIA की इस घटनाक्रम की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/singapore-prosecutors-charge-megaspeed-over-alle.mp3", "audio_hi": "audio/2026-12-28/singapore-prosecutors-charge-megaspeed-over-alle-hi.mp3"}, {"id": "can-ai-deny-your-medical-care-new-ga-law-require", "handle": "aiupdates", "category": "Policy", "text": "AI Industry. Can AI deny your medical care? New Ga. law requires human review Can AI deny your medical care? New Ga. law requires human review WRDW Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.", "text_hi": "AI इंडस्ट्री। क्या AI आपकी चिकित्सा सेवा से इनकार कर सकता है? जॉर्जिया के नए कानून के तहत इंसानी समीक्षा ज़रूरी है क्या AI आपकी चिकित्सा सेवा से इनकार कर सकता है? जॉर्जिया के नए कानून के तहत इंसानी समीक्षा ज़रूरी है WRDW यह क्यों मायने रखता है। नीति में होने वाले बदलावों से यह तय हो सकता है कि कौन-से मॉडल, चिप या क्षेत्र उपलब्ध रहेंगे। अनुपालन और ऐक्सेस जोखिम के लिए योजना बनाएँ।", "audio": "audio/2026-12-28/can-ai-deny-your-medical-care-new-ga-law-require.mp3", "audio_hi": "audio/2026-12-28/can-ai-deny-your-medical-care-new-ga-law-require-hi.mp3"}, {"id": "aws-details-its-codex-powered-openai-agents-free", "handle": "openai", "category": "Tools", "text": "OpenAI. AWS details its Codex-powered OpenAI agents, free during preview AWS details its Codex-powered OpenAI agents, free during preview The Next Web Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. AWS ने अपने कोडेक्स-संचालित OpenAI एजेंट्स के बारे में जानकारी दी है, जो प्रीव्यू के दौरान मुफ़्त उपलब्ध होंगे AWS ने अपने कोडेक्स-संचालित OpenAI एजेंट्स के बारे में जानकारी दी है, जो प्रीव्यू के दौरान मुफ़्त उपलब्ध होंगे The Next Web यह क्यों मायने रखता है। OpenAI की इस डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/aws-details-its-codex-powered-openai-agents-free.mp3", "audio_hi": "audio/2026-12-28/aws-details-its-codex-powered-openai-agents-free-hi.mp3"}, {"id": "michigan-technological-university-updates-policy", "handle": "aiupdates", "category": "Policy", "text": "AI Industry. Michigan Technological University updates policy for generative AI in research Michigan Technological University updates policy for generative AI in research The Keweenaw Report Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.", "text_hi": "AI इंडस्ट्री। मिशिगन टेक्नोलॉजिकल यूनिवर्सिटी ने रिसर्च में जनरेटिव AI के लिए अपनी पॉलिसी अपडेट की है मिशिगन टेक्नोलॉजिकल यूनिवर्सिटी ने रिसर्च में जनरेटिव AI के लिए अपनी पॉलिसी अपडेट की है द क्यूवीनॉ रिपोर्ट यह क्यों मायने रखता है। नीति में बदलाव से यह तय हो सकता है कि कौन-से मॉडल, चिप या क्षेत्र उपलब्ध रहेंगे। अनुपालन और ऐक्सेस जोखिम के लिए योजना बनाएँ।", "audio": "audio/2026-12-28/michigan-technological-university-updates-policy.mp3", "audio_hi": "audio/2026-12-28/michigan-technological-university-updates-policy-hi.mp3"}, {"id": "north-korea-s-hackers-used-american-ai-to-steal", "handle": "aiupdates", "category": "Safety", "text": "AI Industry. North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto WSJ Why it matters. AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.", "text_hi": "AI इंडस्ट्री। उत्तर कोरिया के हैकर्स ने चेहरे, फ़ाइलें और क्रिप्टोकरेंसी चुराने के लिए अमेरिकी AI का इस्तेमाल किया उत्तर कोरिया के हैकर्स ने चेहरे, फ़ाइलें और क्रिप्टोकरेंसी चुराने के लिए अमेरिकी AI का इस्तेमाल किया WSJ यह क्यों मायने रखता है। AI इंडस्ट्री के यूज़र्स और सिक्योरिटी टीमों को जोखिम की जाँच करनी चाहिए और अगर उन्होंने प्रभावित प्रोडक्ट का इस्तेमाल किया है, तो उन्हें अपने क्रेडेंशियल बदलते रहना चाहिए।", "audio": "audio/2026-12-28/north-korea-s-hackers-used-american-ai-to-steal.mp3", "audio_hi": "audio/2026-12-28/north-korea-s-hackers-used-american-ai-to-steal-hi.mp3"}, {"id": "from-pivot-to-production-how-singapore-s-vsl-glo", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. From Pivot to Production: How Singapore’s VSL Global Is Building Enterprise-Grade AI Video Localization From Pivot to Production: How Singapore’s VSL Global Is Building Enterprise-Grade AI Video Localization AsiaTechDaily Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। बदलाव से लेकर प्रोडक्शन तक: सिंगापुर की VSL Global कैसे एंटरप्राइज़-ग्रेड AI वीडियो लोकलाइज़ेशन बना रही है बदलाव से लेकर प्रोडक्शन तक: सिंगापुर की VSL Global कैसे एंटरप्राइज़-ग्रेड AI वीडियो लोकलाइज़ेशन बना रही है AsiaTechDaily यह क्यों मायने रखता है। AI इंडस्ट्री की इस तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/from-pivot-to-production-how-singapore-s-vsl-glo.mp3", "audio_hi": "audio/2026-12-28/from-pivot-to-production-how-singapore-s-vsl-glo-hi.mp3"}, {"id": "3-chatgpt-rank-factors-14m-spam-risk-designrush", "handle": "aiupdates", "category": "Models", "text": "AI Industry. 3 ChatGPT Rank Factors, $14M SPAM Risk: DesignRush SEO Roundup 3 ChatGPT Rank Factors, $14M SPAM Risk: DesignRush SEO Roundup DesignRush Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। ChatGPT रैंकिंग के 3 फ़ैक्टर, $14 मिलियन का स्पैम जोखिम: DesignRush SEO राउंडअप ChatGPT रैंकिंग के 3 फ़ैक्टर, $14 मिलियन का स्पैम जोखिम: DesignRush SEO राउंडअप DesignRush यह क्यों मायने रखता है। AI इंडस्ट्री की इस तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/3-chatgpt-rank-factors-14m-spam-risk-designrush.mp3", "audio_hi": "audio/2026-12-28/3-chatgpt-rank-factors-14m-spam-risk-designrush-hi.mp3"}, {"id": "anthropic-engineer-says-claude-ai-should-be-allo", "handle": "anthropic", "category": "Models", "text": "Anthropic. Anthropic Engineer Says Claude AI \"Should Be Allowed to Kill\" in Certain Circumstances Anthropic Engineer Says Claude AI \"Should Be Allowed to Kill\" in Certain Circumstances Gadget Review Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. Anthropic के इंजीनियर का कहना है कि कुछ खास परिस्थितियों में Claude AI को \"मारने की इजाज़त दी जानी चाहिए\" Anthropic के इंजीनियर का कहना है कि कुछ खास परिस्थितियों में Claude AI को \"मारने की इजाज़त दी जानी चाहिए\" गैजेट रिव्यू यह क्यों मायने रखता है। Anthropic की इस नई डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/anthropic-engineer-says-claude-ai-should-be-allo.mp3", "audio_hi": "audio/2026-12-28/anthropic-engineer-says-claude-ai-should-be-allo-hi.mp3"}, {"id": "who-will-matter-in-2027-and-why-anthropic-and-op", "handle": "openai", "category": "Industry", "text": "OpenAI. Who will matter in 2027 and why Anthropic and OpenAI may not make the list Who will matter in 2027 and why Anthropic and OpenAI may not make the list Yahoo Finance Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. 2027 में कौन मायने रखेगा और क्यों Anthropic और OpenAI लिस्ट में शामिल नहीं हो पाएँगे 2027 में कौन मायने रखेगा और क्यों Anthropic और OpenAI लिस्ट में शामिल नहीं हो पाएँगे Yahoo Finance यह क्यों मायने रखता है। OpenAI की इस नई डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/who-will-matter-in-2027-and-why-anthropic-and-op.mp3", "audio_hi": "audio/2026-12-28/who-will-matter-in-2027-and-why-anthropic-and-op-hi.mp3"}, {"id": "happyoyster-1-5-and-seed-world-steer-ai-worlds", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. HappyOyster 1.5 and Seed-World steer AI worlds HappyOyster 1.5 and Seed-World steer AI worlds OpenTools Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। HappyOyster 1.5 और Seed-World AI की दुनियाओं को दिशा देते हैं HappyOyster 1.5 और Seed-World AI की दुनियाओं को दिशा देते हैं OpenTools यह क्यों मायने रखता है। AI इंडस्ट्री की इस डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/happyoyster-1-5-and-seed-world-steer-ai-worlds.mp3", "audio_hi": "audio/2026-12-28/happyoyster-1-5-and-seed-world-steer-ai-worlds-hi.mp3"}, {"id": "canva-s-new-dream-lab-adds-ai-video-and-audio", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. Canva's new Dream Lab adds AI video and audio Canva's new Dream Lab adds AI video and audio OpenTools Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। Canva की नई Dream Lab में AI वीडियो और ऑडियो की सुविधा जोड़ी गई है Canva की नई Dream Lab में AI वीडियो और ऑडियो की सुविधा जोड़ी गई है OpenTools यह क्यों मायने रखता है। AI इंडस्ट्री की इस नई तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/canva-s-new-dream-lab-adds-ai-video-and-audio.mp3", "audio_hi": "audio/2026-12-28/canva-s-new-dream-lab-adds-ai-video-and-audio-hi.mp3"}, {"id": "openai-reportedly-targets-2027-ipo-after-missing", "handle": "openai", "category": "Research", "text": "OpenAI. OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets OpenAI Reportedly Targets 2027 IPO After Missing Internal Growth Targets Coinpaper Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. ऐसा कहा जा रहा है कि आंतरिक विकास के लक्ष्य पूरे न होने के बाद OpenAI का लक्ष्य अब 2027 में IPO लाना है ऐसा कहा जा रहा है कि आंतरिक विकास के लक्ष्य पूरे न होने के बाद OpenAI का लक्ष्य अब 2027 में IPO लाना है Coinpaper यह क्यों मायने रखता है। OpenAI की इस नई पहल से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/openai-reportedly-targets-2027-ipo-after-missing.mp3", "audio_hi": "audio/2026-12-28/openai-reportedly-targets-2027-ipo-after-missing-hi.mp3"}, {"id": "bad-news-for-oracle-openai-must-go-public-next-y", "handle": "openai", "category": "Industry", "text": "OpenAI. Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target TIKR.com Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. Oracle के लिए बुरी खबर: OpenAI को “अगले साल लिस्टेड होना ज़रूरी है” और ऐसा कहा जा रहा है कि वह अभी-अभी अपनी चौथी तिमाही का टारगेट पूरा करने से चूक गया है Oracle के लिए बुरी खबर: OpenAI को “अगले साल लिस्टेड होना ज़रूरी है” और ऐसा कहा जा रहा है कि वह अभी-अभी अपनी चौथी तिमाही का टारगेट पूरा करने से चूक गया है TIKR.com यह क्यों मायने रखता है। OpenAI की इस घटनाक्रम की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/bad-news-for-oracle-openai-must-go-public-next-y.mp3", "audio_hi": "audio/2026-12-28/bad-news-for-oracle-openai-must-go-public-next-y-hi.mp3"}, {"id": "aws-details-openai-agent-preview-that-keeps-task", "handle": "openai", "category": "Tools", "text": "OpenAI. AWS details OpenAI agent preview that keeps task context for days AWS details OpenAI agent preview that keeps task context for days Superpower Daily Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. AWS ने OpenAI एजेंट के उस प्रीव्यू की जानकारी दी है, जो टास्क का कॉन्टेक्स्ट कई दिनों तक बनाए रखता है AWS ने OpenAI एजेंट के उस प्रीव्यू की जानकारी दी है, जो टास्क का कॉन्टेक्स्ट कई दिनों तक बनाए रखता है Superpower Daily यह क्यों मायने रखता है। OpenAI की इस नई पेशकश से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/aws-details-openai-agent-preview-that-keeps-task.mp3", "audio_hi": "audio/2026-12-28/aws-details-openai-agent-preview-that-keeps-task-hi.mp3"}, {"id": "is-ai-saving-teachers-time-here-s-how-k-12-distr", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell EdTech Magazine Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। क्या AI शिक्षकों का समय बचा रहा है? यहाँ बताया गया है कि K–12 डिस्ट्रिक्ट कैसे बता सकते हैं कि क्या AI शिक्षकों का समय बचा रहा है? यहाँ बताया गया है कि K–12 डिस्ट्रिक्ट्स EdTech पत्रिका को कैसे बता सकते हैं कि यह क्यों मायने रखता है। AI इंडस्ट्री की इस तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/is-ai-saving-teachers-time-here-s-how-k-12-distr.mp3", "audio_hi": "audio/2026-12-28/is-ai-saving-teachers-time-here-s-how-k-12-distr-hi.mp3"}, {"id": "ai-tool-updates-dec-28-secret-scanning-llama-cpp", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. AI tool updates, Dec 28: secret scanning, llama.cpp AI tool updates, Dec 28: secret scanning, llama.cpp OpenTools Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। AI टूल अपडेट, 28 दिसंबर: सीक्रेट स्कैनिंग, llama.cpp AI टूल अपडेट, 28 दिसंबर: सीक्रेट स्कैनिंग, llama.cpp OpenTools यह क्यों मायने रखता है। AI इंडस्ट्री की इस नई तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/ai-tool-updates-dec-28-secret-scanning-llama-cpp.mp3", "audio_hi": "audio/2026-12-28/ai-tool-updates-dec-28-secret-scanning-llama-cpp-hi.mp3"}, {"id": "give-your-whole-team-gpt-claude-and-gemini-with", "handle": "anthropic", "category": "Models", "text": "Anthropic. Give your whole team GPT, Claude, and Gemini with 1min AI for life at $65 ($540 value) Give your whole team GPT, Claude, and Gemini with 1min AI for life at $65 ($540 value) 9to5Toys Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. अपनी पूरी टीम को $65 (मूल्य $540) में आजीवन 1min AI के साथ GPT, Claude और Gemini दें। अपनी पूरी टीम को $65 (मूल्य $540) में आजीवन 1min AI के साथ GPT, Claude और Gemini दें। 9to5Toys यह क्यों मायने रखता है। Anthropic की इस नई पहल से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/give-your-whole-team-gpt-claude-and-gemini-with.mp3", "audio_hi": "audio/2026-12-28/give-your-whole-team-gpt-claude-and-gemini-with-hi.mp3"}, {"id": "sanders-presses-altman-on-doomsday-preparations", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. Sanders Presses Altman on Doomsday Preparations as AI Risk Anxiety Grips Silicon Valley Sanders Presses Altman on Doomsday Preparations as AI Risk Anxiety Grips Silicon Valley BigGo Finance Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। AI के जोखिमों को लेकर सिलिकन वैली में व्याप्त चिंता के बीच सैंडर्स ने ऑल्टमैन से 'कयामत' की तैयारियों पर सवाल पूछे AI के जोखिमों को लेकर सिलिकन वैली में व्याप्त चिंता के बीच सैंडर्स ने ऑल्टमैन से 'कयामत' की तैयारियों पर सवाल पूछे BigGo Finance यह क्यों मायने रखता है। AI इंडस्ट्री से जुड़ी इस घटनाक्रम की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/sanders-presses-altman-on-doomsday-preparations.mp3", "audio_hi": "audio/2026-12-28/sanders-presses-altman-on-doomsday-preparations-hi.mp3"}, {"id": "china-s-first-ai-law-draft-reaches-lawmakers", "handle": "aiupdates", "category": "Policy", "text": "AI Industry. China's first AI law draft reaches lawmakers China's first AI law draft reaches lawmakers OpenTools Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.", "text_hi": "AI इंडस्ट्री। चीन का पहला AI कानून का मसौदा सांसदों तक पहुँचा चीन का पहला AI कानून का मसौदा सांसदों तक पहुँचा OpenTools यह क्यों मायने रखता है। नीति में होने वाले बदलावों से यह तय हो सकता है कि कौन-से मॉडल, चिप या क्षेत्र उपलब्ध रहेंगे। अनुपालन और ऐक्सेस जोखिम के लिए योजना बनाएँ।", "audio": "audio/2026-12-28/china-s-first-ai-law-draft-reaches-lawmakers.mp3", "audio_hi": "audio/2026-12-28/china-s-first-ai-law-draft-reaches-lawmakers-hi.mp3"}, {"id": "anthropic-just-got-caught-doing-the-1-thing-no-c", "handle": "anthropic", "category": "Industry", "text": "Anthropic. Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do Anthropic Just Got Caught Doing the 1 Thing No Company Should Ever Do Inc.com Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. Anthropic को अभी-अभी वह काम करते हुए पकड़ा गया है, जो किसी भी कंपनी को कभी नहीं करना चाहिए Anthropic को अभी-अभी वह काम करते हुए पकड़ा गया है, जो किसी भी कंपनी को कभी नहीं करना चाहिए Inc.com यह क्यों मायने रखता है। Anthropic की इस घटना से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/anthropic-just-got-caught-doing-the-1-thing-no-c.mp3", "audio_hi": "audio/2026-12-28/anthropic-just-got-caught-doing-the-1-thing-no-c-hi.mp3"}, {"id": "openai-anthropic-face-ai-safety-allegations-in-u", "handle": "openai", "category": "Safety", "text": "OpenAI. OpenAI, Anthropic face AI safety allegations in US court filings OpenAI, Anthropic face AI safety allegations in US court filings The News International Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "OpenAI. OpenAI और एंथ्रोपिक पर अमेरिकी अदालतों में दायर याचिकाओं में AI की सुरक्षा से जुड़े आरोप लगाए गए हैं OpenAI और एंथ्रोपिक पर अमेरिकी अदालतों में दायर याचिकाओं में AI की सुरक्षा से जुड़े आरोप लगाए गए हैं The News International यह क्यों मायने रखता है। OpenAI की इस नई पहल से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/openai-anthropic-face-ai-safety-allegations-in-u.mp3", "audio_hi": "audio/2026-12-28/openai-anthropic-face-ai-safety-allegations-in-u-hi.mp3"}, {"id": "when-artificial-intelligence-meets-cancer-what-i", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. When Artificial Intelligence Meets Cancer: What It Means for Survivors When Artificial Intelligence Meets Cancer: What It Means for Survivors Cure Today Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। जब आर्टिफिशियल इंटेलिजेंस का सामना कैंसर से होता है: इसका सर्वाइवर्स के लिए क्या मतलब है जब आर्टिफिशियल इंटेलिजेंस का सामना कैंसर से होता है: इसका सर्वाइवर्स के लिए क्या मतलब है Cure Today यह क्यों मायने रखता है। AI इंडस्ट्री की इस तरक्की से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/when-artificial-intelligence-meets-cancer-what-i.mp3", "audio_hi": "audio/2026-12-28/when-artificial-intelligence-meets-cancer-what-i-hi.mp3"}, {"id": "anthropic-hid-a-device-inspection-tool-in-claude", "handle": "anthropic", "category": "Tools", "text": "Anthropic. Anthropic Hid a Device-Inspection Tool in Claude Desktop Anthropic Hid a Device-Inspection Tool in Claude Desktop Yahoo Tech Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. Anthropic ने Claude Desktop में एक डिवाइस-इंस्पेक्शन टूल छिपाया Anthropic ने Claude Desktop में एक डिवाइस-इंस्पेक्शन टूल छिपाया Yahoo Tech यह क्यों मायने रखता है। Anthropic की इस डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/anthropic-hid-a-device-inspection-tool-in-claude.mp3", "audio_hi": "audio/2026-12-28/anthropic-hid-a-device-inspection-tool-in-claude-hi.mp3"}, {"id": "mistral-confirms-vibe-sandbox-security-incident", "handle": "mistralai", "category": "Tools", "text": "Mistral. Mistral confirms Vibe sandbox security incident Mistral confirms Vibe sandbox security incident OpenTools Why it matters. This development from Mistral can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Mistral. Mistral ने Vibe सैंडबॉक्स में हुई सुरक्षा घटना की पुष्टि की है Mistral ने Vibe सैंडबॉक्स में हुई सुरक्षा घटना की पुष्टि की है OpenTools यह क्यों मायने रखता है। मिस्ट्रल की इस घटना के चलते अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/mistral-confirms-vibe-sandbox-security-incident.mp3", "audio_hi": "audio/2026-12-28/mistral-confirms-vibe-sandbox-security-incident-hi.mp3"}, {"id": "it-s-absolutely-disgraceful-that-sam-altman-is-a", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. It's Absolutely Disgraceful That Sam Altman Is a Doomsday Prepper at the Same Time That He's Building AI He Says Threatens Humankind It's Absolutely Disgraceful That Sam Altman Is a Doomsday Prepper at the Same Time That He's Building AI He Says Threatens Humankind Futurism Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। यह बिल्कुल शर्मनाक है कि सैम ऑल्टमैन एक ओर तो विनाश के दिन के लिए तैयारी कर रहे हैं और दूसरी ओर ऐसी AI बना रहे हैं, जिसके बारे में उनका कहना है कि वह मानव जाति के लिए खतरा है। यह बिल्कुल शर्मनाक है कि सैम ऑल्टमैन एक ओर तो विनाश के दिन के लिए तैयारी कर रहे हैं और दूसरी ओर ऐसी AI बना रहे हैं, जिसके बारे में उनका कहना है कि वह मानव जाति के लिए खतरा है। फ़्यूचुरिज़्म यह क्यों मायने रखता है। AI इंडस्ट्री की इस घटनाक्रम की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/it-s-absolutely-disgraceful-that-sam-altman-is-a.mp3", "audio_hi": "audio/2026-12-28/it-s-absolutely-disgraceful-that-sam-altman-is-a-hi.mp3"}, {"id": "ai-will-be-put-to-good-use-provided-that-indivi", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. “AI will be put to good use, provided that individuals, and not states, retain control over it” Vadim Asadov (Interview) “AI will be put to good use, provided that individuals, and not states, retain control over it” Vadim Asadov (Interview) European Scientist Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "AI इंडस्ट्री। “AI का अच्छा इस्तेमाल किया जाएगा, बशर्ते राज्यों के बजाय व्यक्ति ही उस पर नियंत्रण बनाए रखें” वदिम असादोव (साक्षात्कार) “AI का अच्छा इस्तेमाल किया जाएगा, बशर्ते राज्यों के बजाय व्यक्ति ही उस पर नियंत्रण बनाए रखें” वदिम असादोव (साक्षात्कार) European Scientist यह क्यों मायने रखता है। AI इंडस्ट्री की इस डेवलपमेंट की वजह से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति बदल सकती है।", "audio": "audio/2026-12-28/ai-will-be-put-to-good-use-provided-that-indivi.mp3", "audio_hi": "audio/2026-12-28/ai-will-be-put-to-good-use-provided-that-indivi-hi.mp3"}, {"id": "anthropic-turns-off-hidden-claude-desktop-check", "handle": "anthropic", "category": "Tools", "text": "Anthropic. Anthropic turns off hidden Claude Desktop check Anthropic turns off hidden Claude Desktop check OpenTools Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "Anthropic. Anthropic ने छिपे हुए Claude Desktop चेक को बंद कर दिया है Anthropic ने छिपे हुए Claude Desktop चेक को बंद कर दिया है OpenTools यह क्यों मायने रखता है। Anthropic की इस नई पहल से अगले कुछ हफ़्तों में मॉडल की क्वालिटी, लागत या प्रतिस्पर्धी स्थिति में बदलाव आ सकता है।", "audio": "audio/2026-12-28/anthropic-turns-off-hidden-claude-desktop-check.mp3", "audio_hi": "audio/2026-12-28/anthropic-turns-off-hidden-claude-desktop-check-hi.mp3"}]};
+    const buttons = document.querySelectorAll('.filter');
+    const stories = document.querySelectorAll('.story');
+    const posts = document.querySelectorAll('.post');
+    const hero = document.querySelector('.hero');
+    const filters = document.querySelector('.filters');
+    const player = document.getElementById('player');
+    let category = 'All';
+    let handle = 'All';
+    let queue = [];
+    let playing = false;
+    let lang = 'en';
+    let session = 0;
+    let clip = 0;
+    let activeFinish = null;
+    let activeSpeech = null;
+
+    function applyFilters() {
+      posts.forEach(post => {
+        const categoryOk = category === 'All' || post.dataset.category === category;
+        const handleOk = handle === 'All' || post.dataset.handle === handle;
+        post.style.display = (categoryOk && handleOk) ? '' : 'none';
+      });
+      const companyView = handle !== 'All';
+      hero?.classList.toggle('hidden', companyView);
+      filters?.classList.toggle('hidden', companyView);
+    }
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      category = btn.dataset.filter;
+      applyFilters();
+    }));
+    stories.forEach(btn => btn.addEventListener('click', () => {
+      stories.forEach(s => s.classList.remove('active'));
+      btn.classList.add('active');
+      handle = btn.dataset.handle;
+      applyFilters();
+      stopListening();
+      if (handle !== 'All') {
+        const first = [...posts].find(post => post.style.display !== 'none');
+        first?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }));
+    document.querySelectorAll('.like').forEach(btn => btn.addEventListener('click', () => btn.classList.toggle('liked')));
+
+    function visibleStories() {
+      const byId = Object.fromEntries((NARRATION.stories || []).map(item => [item.id, item]));
+      return [...posts]
+        .filter(post => post.style.display !== 'none')
+        .map(post => byId[post.id] || {
+          id: post.id,
+          handle: post.dataset.handle,
+          text: post.querySelector('h2')?.textContent + '. ' + (post.querySelector('.caption')?.textContent || ''),
+          text_hi: '',
+          audio: '',
+          audio_hi: ''
+        });
+    }
+
+    function markSpeaking(id) {
+      posts.forEach(post => post.classList.toggle('speaking', post.id === id));
+    }
+
+    function haltPlayback() {
+      clip += 1;
+      if (activeFinish) {
+        const finish = activeFinish;
+        activeFinish = null;
+        finish('aborted');
+      }
+      if (activeSpeech) {
+        const finish = activeSpeech;
+        activeSpeech = null;
+        finish();
+      }
+      player.pause();
+      player.removeAttribute('src');
+      window.speechSynthesis?.cancel();
+    }
+
+    function stopListening() {
+      playing = false;
+      session += 1;
+      queue = [];
+      haltPlayback();
+      markSpeaking('');
+    }
+
+    function femaleVoice(wantHi) {
+      const voices = window.speechSynthesis?.getVoices?.() || [];
+      const langPrefix = wantHi ? 'hi' : 'en';
+      return voices.find(voice => voice.lang.toLowerCase().startsWith(langPrefix) && /female|neerja|swara|heera|zira|samantha|lekha/i.test(voice.name))
+        || voices.find(voice => voice.lang.toLowerCase().startsWith(langPrefix))
+        || null;
+    }
+
+    function speakFallback(text, wantHi, token) {
+      return new Promise(resolve => {
+        if (!window.speechSynthesis || !text || token !== session) {
+          resolve();
+          return;
+        }
+        const myClip = clip;
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          if (activeSpeech === finish) activeSpeech = null;
+          resolve();
+        };
+        activeSpeech = finish;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.rate = 1;
+        utter.pitch = 1.05;
+        const voice = femaleVoice(wantHi);
+        if (voice) utter.voice = voice;
+        utter.lang = wantHi ? 'hi-IN' : 'en-IN';
+        utter.onend = () => { if (myClip === clip) finish(); };
+        utter.onerror = () => { if (myClip === clip) finish(); };
+        window.speechSynthesis.speak(utter);
+      });
+    }
+
+    function playFile(src, token) {
+      return new Promise(resolve => {
+        if (!src || token !== session) {
+          resolve(false);
+          return;
+        }
+        if (activeFinish) {
+          const previous = activeFinish;
+          activeFinish = null;
+          previous('aborted');
+        }
+        clip += 1;
+        const myClip = clip;
+        let settled = false;
+        let started = false;
+        const finish = (result) => {
+          if (settled) return;
+          settled = true;
+          if (activeFinish === finish) activeFinish = null;
+          player.removeEventListener('ended', onDone);
+          player.removeEventListener('error', onError);
+          resolve(result);
+        };
+        const onDone = () => {
+          if (myClip === clip) finish(true);
+        };
+        const onError = () => {
+          if (myClip !== clip) return;
+          player.pause();
+          finish(started ? true : false);
+        };
+        activeFinish = finish;
+        player.addEventListener('ended', onDone);
+        player.addEventListener('error', onError);
+        player.src = src;
+        player.play().then(() => {
+          if (myClip === clip) started = true;
+        }).catch(() => {
+          if (myClip === clip) finish(false);
+        });
+      });
+    }
+
+    async function playNext(token) {
+      if (!playing || token !== session) return;
+      const item = queue.shift();
+      if (!item) {
+        stopListening();
+        return;
+      }
+      player.pause();
+      window.speechSynthesis?.cancel();
+      markSpeaking(item.id || '');
+      if (item.id) document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const wantHi = lang === 'hi';
+      const src = wantHi ? item.audio_hi : item.audio;
+      const played = await playFile(src, token);
+      if (!playing || token !== session || played === 'aborted') return;
+      if (!played) {
+        player.pause();
+        player.removeAttribute('src');
+        await speakFallback(wantHi ? (item.text_hi || item.text) : item.text, wantHi, token);
+      }
+      if (playing && token === session) playNext(token);
+    }
+
+    function startListening(wantHi) {
+      stopListening();
+      lang = wantHi ? 'hi' : 'en';
+      playing = true;
+      const token = session;
+      queue = visibleStories();
+      playNext(token);
+    }
+
+    document.getElementById('listen')?.addEventListener('click', () => startListening(false));
+    document.getElementById('listen-hi')?.addEventListener('click', () => startListening(true));
+    document.getElementById('stop-listen')?.addEventListener('click', stopListening);
+  </script>
+</body>
+</html>
