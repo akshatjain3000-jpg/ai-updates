@@ -4,6 +4,7 @@ import json
 import os
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = ROOT / "data"
@@ -27,7 +28,8 @@ def load_env() -> dict[str, str]:
 
 
 def yesterday(today: date | None = None) -> date:
-    return (today or date.today()) - timedelta(days=1)
+    current = today or datetime.now(ZoneInfo("Asia/Kolkata")).date()
+    return current - timedelta(days=1)
 
 
 def digest_path(day: date | str) -> Path:

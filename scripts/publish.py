@@ -86,6 +86,16 @@ def _publish_from_actions(base: str) -> str:
             raise SystemExit(commit.stderr or commit.stdout)
         push = git("push", "origin", "HEAD:main")
         if push.returncode != 0:
+            pulled = git("pull", "--rebase", "origin", "main")
+            if pulled.returncode != 0:
+                raise SystemExit(
+                    "Could not publish the updates page to GitHub Pages.\n"
+                    + (pulled.stderr or pulled.stdout)
+                    + "\n"
+                    + (push.stderr or push.stdout)
+                )
+            push = git("push", "origin", "HEAD:main")
+        if push.returncode != 0:
             raise SystemExit(
                 "Could not publish the updates page to GitHub Pages.\n"
                 + (push.stderr or push.stdout)
