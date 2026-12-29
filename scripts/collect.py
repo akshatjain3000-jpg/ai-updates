@@ -524,7 +524,7 @@ def collect(day: date) -> dict:
         "date": day.isoformat(),
         "weekday": day.strftime("%A"),
         "headline": headline,
-        "email_teaser": f"Yesterday’s AI briefing: {teaser}",
+        "email_teaser": f"In this briefing: {teaser}",
         "stories": stories,
     }
 

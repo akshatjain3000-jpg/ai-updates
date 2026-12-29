@@ -56,7 +56,17 @@ def public_url(env: dict[str, str], day: str) -> str:
     if not base:
         port = env.get("SERVE_PORT") or "8765"
         base = f"http://127.0.0.1:{port}"
-    return f"{base}/{day}.html"
+    return f"{base}/{issue_date(day)}.html"
+
+
+def issue_date(stamp: str) -> str:
+    """Briefings are labelled with the day they are sent, the morning after the news."""
+    return (date.fromisoformat(stamp) + timedelta(days=1)).isoformat()
+
+
+def news_date(stamp: str) -> str:
+    """Inverse of issue_date: the day of news covered by a briefing."""
+    return (date.fromisoformat(stamp) - timedelta(days=1)).isoformat()
 
 
 def pretty_date(stamp: str) -> str:

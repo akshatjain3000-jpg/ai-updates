@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import DATA_DIR, PUBLIC_DIR, ROOT, digest_path, load_digest, pretty_date, yesterday
+from common import DATA_DIR, PUBLIC_DIR, ROOT, digest_path, issue_date, load_digest, news_date, pretty_date, yesterday
 
 FEED_CSS = r"""
 :root {
@@ -54,7 +54,7 @@ a { color: inherit; }
 }
 .datechip { font-size: 11px; color: var(--muted); text-align: right; min-width: 0; line-height: 1.4; }
 .datechip select {
-  max-width: 100%; margin-bottom: 3px; padding: 4px 6px;
+  max-width: 100%; padding: 6px 8px;
   font: inherit; font-size: 12px; color: var(--ink);
   background: #1c1c24; border: 1px solid rgba(255,255,255,.22); border-radius: 8px;
   cursor: pointer; color-scheme: dark;
@@ -198,24 +198,28 @@ PICKER = re.compile(r'(<select id="date-picker"[^>]*>).*?(</select>)', re.S)
 
 def available_days(current: str) -> list[str]:
     # On GitHub Actions, earlier pages sit in the repository root and public/ starts empty.
+    # Pages are named after the send date; everything else here uses the news date.
     days = {current}
     for folder in (PUBLIC_DIR, ROOT):
-        days.update(path.stem for path in folder.glob(DAY_PAGE))
+        for path in folder.glob(DAY_PAGE):
+            if digest_path(news_date(path.stem)).exists():
+                days.add(news_date(path.stem))
     return sorted(days, reverse=True)
 
 
 def date_options(days: list[str], current: str) -> str:
     return "".join(
-        f'<option value="{esc(day)}.html"{" selected" if day == current else ""}>'
-        f'{datetime.strptime(day, "%Y-%m-%d").strftime("%a, %d %b %Y")}</option>'
+        f'<option value="{esc(issue_date(day))}.html"{" selected" if day == current else ""}>'
+        f'{datetime.strptime(issue_date(day), "%Y-%m-%d").strftime("%a, %d %b %Y")}</option>'
         for day in days
     )
 
 
 def refresh_picker(day: str, days: list[str]) -> None:
     """Keep the date list on earlier pages up to date."""
-    target = PUBLIC_DIR / f"{day}.html"
-    source = target if target.exists() else ROOT / f"{day}.html"
+    name = f"{issue_date(day)}.html"
+    target = PUBLIC_DIR / name
+    source = target if target.exists() else ROOT / name
     page = source.read_text(encoding="utf-8")
     if PICKER.search(page):
         options = date_options(days, day)
@@ -271,7 +275,7 @@ def render_feed(digest: dict, days: list[str] | None = None) -> str:
             f"""<article class="post" id="{esc(story['id'])}" data-category="{esc(story['category'])}" data-handle="{esc(story['handle'])}">
               <div class="post-head">
                 <div class="avatar" style="background:{esc(story['color'])};color:{avatar_ink(story['color'])}">{esc(story['avatar'])}</div>
-                <div class="who"><b>{esc(story['company'])}</b><span>@{esc(story['handle'])} · {esc(digest['date'])}</span></div>
+                <div class="who"><b>{esc(story['company'])}</b><span>@{esc(story['handle'])} · {esc(issue_date(digest['date']))}</span></div>
                 <div class="pill">{esc(story['category'])}</div>
               </div>
               <div class="media" style="background:linear-gradient(155deg, {esc(story['color'])}, #09090b 78%)">
@@ -300,7 +304,7 @@ def render_feed(digest: dict, days: list[str] | None = None) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Updates · {esc(pretty_date(digest['date']))}</title>
+  <title>AI Updates · {esc(pretty_date(issue_date(digest['date'])))}</title>
   <style>{FEED_CSS}</style>
 </head>
 <body>
@@ -308,7 +312,7 @@ def render_feed(digest: dict, days: list[str] | None = None) -> str:
     <div class="phone">
       <header class="topbar">
         <div class="brand">AI <span>Updates</span></div>
-        <div class="datechip"><select id="date-picker" aria-label="Choose briefing date">{date_options(days, digest['date'])}</select><br>Yesterday’s briefing</div>
+        <div class="datechip"><select id="date-picker" aria-label="Choose briefing date">{date_options(days, digest['date'])}</select></div>
       </header>
       <section class="narrator">
         <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
@@ -323,7 +327,7 @@ def render_feed(digest: dict, days: list[str] | None = None) -> str:
           <span class="chip">Impact first</span>
         </div>
         <h1>{esc(digest['headline'])}</h1>
-        <p>{esc(digest.get('email_teaser') or '')}</p>
+        <p>{esc((digest.get('email_teaser') or '').replace('Yesterday’s AI briefing:', 'In this briefing:', 1))}</p>
         <div class="stats">
           <div class="stat"><b>{len(stories)}</b><span>Updates</span></div>
           <div class="stat"><b>{labs}</b><span>Lab stories</span></div>
@@ -564,7 +568,7 @@ def render_feed(digest: dict, days: list[str] | None = None) -> str:
 
 
 def render_email(digest: dict, page_url: str) -> str:
-    date_label = pretty_date(digest["date"])
+    date_label = pretty_date(issue_date(digest["date"]))
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -581,7 +585,7 @@ def render_email(digest: dict, page_url: str) -> str:
             <td style="padding:28px 28px 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#71717a;">AI Updates</td>
           </tr>
           <tr>
-            <td style="padding:0 28px 20px;font-size:22px;line-height:1.3;font-weight:700;">Yesterday's briefing</td>
+            <td style="padding:0 28px 20px;font-size:22px;line-height:1.3;font-weight:700;">Daily AI briefing</td>
           </tr>
           <tr>
             <td style="padding:0 28px 8px;font-size:15px;line-height:1.6;color:#52525b;">{esc(date_label)}</td>
@@ -611,9 +615,9 @@ def render_email(digest: dict, page_url: str) -> str:
 
 def render_index(days: list[str]) -> str:
     links = "\n".join(
-        f'<li><a href="{esc(day)}.html">{esc(pretty_date(day))}</a></li>' for day in days
+        f'<li><a href="{esc(issue_date(day))}.html">{esc(pretty_date(issue_date(day)))}</a></li>' for day in days
     )
-    latest = days[0] if days else ""
+    latest = issue_date(days[0]) if days else ""
     latest_link = f'<p><a href="{esc(latest)}.html">Open the latest briefing</a></p>' if latest else ""
     refresh = f'<meta http-equiv="refresh" content="0; url={esc(latest)}.html">' if latest else ""
     return f"""<!DOCTYPE html>
@@ -641,11 +645,11 @@ def render_index(days: list[str]) -> str:
 def write_issue(day: str) -> tuple[Path, Path]:
     digest = load_digest(day)
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
-    feed_path = PUBLIC_DIR / f"{day}.html"
+    feed_path = PUBLIC_DIR / f"{issue_date(day)}.html"
     email_path = PUBLIC_DIR / f"{day}-email.html"
     days = available_days(day)
     feed_path.write_text(render_feed(digest, days), encoding="utf-8")
-    email_path.write_text(render_email(digest, f"{day}.html"), encoding="utf-8")
+    email_path.write_text(render_email(digest, feed_path.name), encoding="utf-8")
     for other in days:
         if other != day:
             refresh_picker(other, days)
