@@ -5,292 +5,292 @@
   "voice_hi": "hi-IN-SwaraNeural",
   "stories": [
     {
-      "id": "aws-previews-managed-ai-agent-platform-for-opena",
-      "handle": "openai",
-      "category": "Tools",
-      "text": "OpenAI. AWS Previews Managed AI Agent Platform for OpenAI; Inference on Bedrock, Execution in Customer Environment AWS Previews Managed AI Agent Platform for OpenAI; Inference on Bedrock, Execution in Customer Environment BigGo Finance Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "ओपनएआई. AWS ने OpenAI के लिए प्रबंधित AI एजेंट प्लेटफ़ॉर्म का पूर्वावलोकन किया; बेडरॉक पर निष्कर्ष, ग्राहक परिवेश में निष्पादन एडब्ल्यूएस ने ओपनएआई के लिए प्रबंधित एआई एजेंट प्लेटफॉर्म का पूर्वावलोकन किया; बेडरॉक पर निष्कर्ष, ग्राहक परिवेश में निष्पादन बिगगो फाइनेंस यह क्यों मायने रखता है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/aws-previews-managed-ai-agent-platform-for-opena.mp3",
-      "audio_hi": "audio/2026-12-28/aws-previews-managed-ai-agent-platform-for-opena-hi.mp3"
-    },
-    {
-      "id": "anthropic-estimates-ai-s-boost-to-us-productivit",
-      "handle": "anthropic",
-      "category": "Industry",
-      "text": "Anthropic. Anthropic Estimates AI’s Boost to US Productivity Growth Anthropic Estimates AI’s Boost to US Productivity Growth The Defiant Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक अनुमान एआई से अमेरिकी उत्पादकता वृद्धि को बढ़ावा एंथ्रोपिक अनुमान एआई से अमेरिकी उत्पादकता वृद्धि को बढ़ावा द डिफिएंट यह क्यों मायने रखता है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/anthropic-estimates-ai-s-boost-to-us-productivit.mp3",
-      "audio_hi": "audio/2026-12-28/anthropic-estimates-ai-s-boost-to-us-productivit-hi.mp3"
-    },
-    {
-      "id": "it-companies-compete-in-b2a-sales-to-win-ai-atte",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. IT Companies Compete in B2A Sales to Win AI Attention IT Companies Compete in B2A Sales to Win AI Attention 조선일보 Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। आईटी कंपनियां एआई का ध्यान जीतने के लिए बी2ए सेल्स में प्रतिस्पर्धा करती हैं। आईटी कंपनियां एआई का ध्यान जीतने के लिए बी2ए सेल्स में प्रतिस्पर्धा करती हैं। जानें यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/it-companies-compete-in-b2a-sales-to-win-ai-atte.mp3",
-      "audio_hi": "audio/2026-12-28/it-companies-compete-in-b2a-sales-to-win-ai-atte-hi.mp3"
-    },
-    {
-      "id": "starseed-registers-two-patents-for-generative-ai",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Starseed Registers Two Patents for Generative AI Citation Tracking and Automated Press Release Optimization, Bringing Total to 9 Starseed Registers Two Patents for Generative AI Citation Tracking and Automated Press Release Optimization, Bringing Total to 9 아시아경제 Why it matters. This is a product or model change from AI Industry. Teams using that stack should test the new capability before relying on it.",
-      "text_hi": "एआई उद्योग। स्टारसीड ने जेनरेटिव एआई साइटेशन ट्रैकिंग और ऑटोमेटेड प्रेस रिलीज ऑप्टिमाइजेशन के लिए दो पेटेंट रजिस्टर किए हैं, जिससे कुल संख्या 9 हो गई है। यह एआई उद्योग का एक उत्पाद या मॉडल परिवर्तन है। उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
-      "audio": "audio/2026-12-28/starseed-registers-two-patents-for-generative-ai.mp3",
-      "audio_hi": "audio/2026-12-28/starseed-registers-two-patents-for-generative-ai-hi.mp3"
-    },
-    {
-      "id": "ai-phones-account-for-90-of-south-korea-smartpho",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. AI Phones Account for 90% of South Korea Smartphone Sales, Twice the Global Average AI Phones Account for 90% of South Korea Smartphone Sales, Twice the Global Average 뉴스1 Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। दक्षिण कोरिया की स्मार्टफोन बिक्री में एआई फोन की हिस्सेदारी 90% है, जो वैश्विक औसत से दोगुना है। दक्षिण कोरिया की स्मार्टफोन बिक्री में एआई फोन की हिस्सेदारी 90% है, जो वैश्विक औसत से दोगुना है। 뉴스1 यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/ai-phones-account-for-90-of-south-korea-smartpho.mp3",
-      "audio_hi": "audio/2026-12-28/ai-phones-account-for-90-of-south-korea-smartpho-hi.mp3"
-    },
-    {
-      "id": "learning-management-systems-for-ayurveda-educati",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Learning Management Systems for Ayurveda Education Using Artificial Intelligence and Cloud Computing Technologies in India Learning Management Systems for Ayurveda Education Using Artificial Intelligence and Cloud Computing Technologies in India Cureus Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। भारत में आर्टिफिशियल इंटेलिजेंस और क्लाउड कंप्यूटिंग तकनीकों का उपयोग करके आयुर्वेद शिक्षा के लिए प्रबंधन प्रणाली सीखना, भारत में आर्टिफिशियल इंटेलिजेंस और क्लाउड कंप्यूटिंग तकनीकों का उपयोग करके आयुर्वेद शिक्षा के लिए प्रबंधन प्रणाली सीखना, क्यूरियस यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/learning-management-systems-for-ayurveda-educati.mp3",
-      "audio_hi": "audio/2026-12-28/learning-management-systems-for-ayurveda-educati-hi.mp3"
-    },
-    {
-      "id": "claude-desktop-s-hidden-device-check-raises-priv",
-      "handle": "anthropic",
-      "category": "Models",
-      "text": "Anthropic. Claude Desktop’s Hidden Device Check Raises Privacy Questions Claude Desktop’s Hidden Device Check Raises Privacy Questions WeRSM Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मानवशास्त्रीय। क्लाउड डेस्कटॉप का हिडन डिवाइस चेक गोपनीयता प्रश्न उठाता है क्लाउड डेस्कटॉप का हिडन डिवाइस चेक गोपनीयता प्रश्न उठाता है WeRSM यह क्यों मायने रखता है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/claude-desktop-s-hidden-device-check-raises-priv.mp3",
-      "audio_hi": "audio/2026-12-28/claude-desktop-s-hidden-device-check-raises-priv-hi.mp3"
-    },
-    {
-      "id": "openai-launches-codex-cloud-mobile-preview-build",
-      "handle": "openai",
-      "category": "Tools",
-      "text": "OpenAI. OpenAI Launches Codex Cloud Mobile Preview: Build and Test Apps on an iPhone While Chatting OpenAI Launches Codex Cloud Mobile Preview: Build and Test Apps on an iPhone While Chatting BigGo Finance Why it matters. This is a product or model change from OpenAI. Teams using that stack should test the new capability before relying on it.",
-      "text_hi": "ओपनएआई. OpenAI ने कोडेक्स क्लाउड मोबाइल पूर्वावलोकन लॉन्च किया: चैट करते समय iPhone पर ऐप्स बनाएं और परीक्षण करें OpenAI ने कोडेक्स क्लाउड मोबाइल पूर्वावलोकन लॉन्च किया: चैट करते समय iPhone पर ऐप्स बनाएं और परीक्षण करें BigGo फाइनेंस यह क्यों मायने रखता है। यह OpenAI का उत्पाद या मॉडल परिवर्तन है. उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
-      "audio": "audio/2026-12-28/openai-launches-codex-cloud-mobile-preview-build.mp3",
-      "audio_hi": "audio/2026-12-28/openai-launches-codex-cloud-mobile-preview-build-hi.mp3"
-    },
-    {
-      "id": "aws-and-openai-launch-managed-agents-service",
-      "handle": "openai",
-      "category": "Tools",
-      "text": "OpenAI. AWS and OpenAI Launch Managed Agents Service AWS and OpenAI Launch Managed Agents Service PYMNTS.com Why it matters. This is a product or model change from OpenAI. Teams using that stack should test the new capability before relying on it.",
-      "text_hi": "ओपनएआई. AWS और OpenAI ने प्रबंधित एजेंट सेवा लॉन्च की AWS और OpenAI ने प्रबंधित एजेंट सेवा PYMNTS.com लॉन्च की यह क्यों मायने रखता है। यह OpenAI का उत्पाद या मॉडल परिवर्तन है. उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
-      "audio": "audio/2026-12-28/aws-and-openai-launch-managed-agents-service.mp3",
-      "audio_hi": "audio/2026-12-28/aws-and-openai-launch-managed-agents-service-hi.mp3"
-    },
-    {
-      "id": "south-korea-s-doosan-to-unveil-nvidia-powered-ro",
-      "handle": "nvidia",
-      "category": "Industry",
-      "text": "NVIDIA. South Korea's Doosan to unveil Nvidia-powered robots at CES South Korea's Doosan to unveil Nvidia-powered robots at CES upi Why it matters. This is a product or model change from NVIDIA. Teams using that stack should test the new capability before relying on it.",
-      "text_hi": "एनवीडिया। दक्षिण कोरिया का डूसन सीईएस में एनवीडिया-संचालित रोबोट का अनावरण करेगा। दक्षिण कोरिया का डूसन सीईएस यूपीआई में एनवीडिया-संचालित रोबोट का अनावरण करेगा। यह क्यों मायने रखता है। यह NVIDIA का उत्पाद या मॉडल परिवर्तन है। उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
-      "audio": "audio/2026-12-28/south-korea-s-doosan-to-unveil-nvidia-powered-ro.mp3",
-      "audio_hi": "audio/2026-12-28/south-korea-s-doosan-to-unveil-nvidia-powered-ro-hi.mp3"
-    },
-    {
       "id": "openai-brings-codex-cloud-iphone-app-previews-to",
       "handle": "openai",
       "category": "Tools",
-      "text": "OpenAI. OpenAI Brings Codex Cloud iPhone App Previews to Mobile OpenAI Brings Codex Cloud iPhone App Previews to Mobile WeRSM Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "ओपनएआई. OpenAI मोबाइल पर कोडेक्स क्लाउड iPhone ऐप पूर्वावलोकन लाता है OpenAI मोबाइल WeRSM पर कोडेक्स क्लाउड iPhone ऐप पूर्वावलोकन लाता है यह क्यों मायने रखता है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "text": "OpenAI. OpenAI Brings Codex Cloud iPhone App Previews to Mobile Codex Cloud now lets users build and preview iPhone and iPad apps in a mobile browser, though installing apps still requires a Mac and Xcode. Digital Trends reports that a user can prompt ChatGPT to build an app through Codex Cloud, then interact with a live preview as the build progresses and request changes in conversation. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "ओपनएआई. OpenAI मोबाइल में कोडेक्स क्लाउड iPhone ऐप पूर्वावलोकन लाता है। कोडेक्स क्लाउड अब उपयोगकर्ताओं को मोबाइल ब्राउज़र में iPhone और iPad ऐप बनाने और पूर्वावलोकन करने की सुविधा देता है, हालांकि ऐप्स इंस्टॉल करने के लिए अभी भी Mac और Xcode की आवश्यकता होती है। डिजिटल ट्रेंड्स की रिपोर्ट है कि उपयोगकर्ता चैटजीपीटी को कोडेक्स क्लाउड के माध्यम से एक ऐप बनाने के लिए संकेत दे सकता है, फिर निर्माण की प्रगति के दौरान लाइव पूर्वावलोकन के साथ बातचीत कर सकता है और बातचीत में बदलाव का अनुरोध कर सकता है। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
       "audio": "audio/2026-12-28/openai-brings-codex-cloud-iphone-app-previews-to.mp3",
       "audio_hi": "audio/2026-12-28/openai-brings-codex-cloud-iphone-app-previews-to-hi.mp3"
-    },
-    {
-      "id": "david-sacks-long-a-foe-of-ai-regulation-urges-wa",
-      "handle": "anthropic",
-      "category": "Policy",
-      "text": "Anthropic. David Sacks, long a foe of AI regulation, urges Washington to check Anthropic’s power David Sacks, long a foe of AI regulation, urges Washington to check Anthropic’s power Arageek Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
-      "text_hi": "मानवशास्त्रीय। लंबे समय से एआई विनियमन के दुश्मन रहे डेविड सैक्स, वाशिंगटन से एंथ्रोपिक की शक्ति की जांच करने का आग्रह करते हैं डेविड सैक्स, जो लंबे समय से एआई विनियमन के दुश्मन रहे हैं, वाशिंगटन से एंथ्रोपिक की शक्ति की जांच करने का आग्रह करते हैं अरागीक यह क्यों मायने रखता है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
-      "audio": "audio/2026-12-28/david-sacks-long-a-foe-of-ai-regulation-urges-wa.mp3",
-      "audio_hi": "audio/2026-12-28/david-sacks-long-a-foe-of-ai-regulation-urges-wa-hi.mp3"
-    },
-    {
-      "id": "seven-ai-tools-boosting-newsroom-productivity-in",
-      "handle": "aiupdates",
-      "category": "Tools",
-      "text": "AI Industry. Seven AI tools boosting newsroom productivity in Nigeria Seven AI tools boosting newsroom productivity in Nigeria Punch Newspapers Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। नाइजीरिया में न्यूज़ रूम की उत्पादकता बढ़ाने वाले सात एआई उपकरण नाइजीरिया में न्यूज़ रूम की उत्पादकता बढ़ाने वाले सात एआई उपकरण पंच समाचार पत्र यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/seven-ai-tools-boosting-newsroom-productivity-in.mp3",
-      "audio_hi": "audio/2026-12-28/seven-ai-tools-boosting-newsroom-productivity-in-hi.mp3"
-    },
-    {
-      "id": "global-merger-value-tops-5-1-trillion-in-2026-ai",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Global merger value tops $5.1 trillion in 2026, AI deals lead Global merger value tops $5.1 trillion in 2026, AI deals lead qz.com Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। 2026 में वैश्विक विलय मूल्य $5.1 ट्रिलियन से ऊपर, एआई सौदे अग्रणी 2026 में वैश्विक विलय मूल्य $5.1 ट्रिलियन से ऊपर, एआई सौदे अग्रणी qz.com यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/global-merger-value-tops-5-1-trillion-in-2026-ai.mp3",
-      "audio_hi": "audio/2026-12-28/global-merger-value-tops-5-1-trillion-in-2026-ai-hi.mp3"
-    },
-    {
-      "id": "hong-kong-ai-chip-deals-debut-prospects",
-      "handle": "aiupdates",
-      "category": "Hardware",
-      "text": "AI Industry. Hong Kong AI chip deals debut prospects Hong Kong AI chip deals debut prospects Startup Fortune Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
-      "text_hi": "एआई उद्योग। हांगकांग एआई चिप पहली संभावनाओं पर डील करता है हांगकांग एआई चिप पहली संभावनाओं पर डील करता है स्टार्टअप फॉर्च्यून यह क्यों मायने रखता है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
-      "audio": "audio/2026-12-28/hong-kong-ai-chip-deals-debut-prospects.mp3",
-      "audio_hi": "audio/2026-12-28/hong-kong-ai-chip-deals-debut-prospects-hi.mp3"
     },
     {
       "id": "mistral-ai-says-vibe-sandboxes-were-accessed-wit",
       "handle": "mistralai",
       "category": "Industry",
-      "text": "Mistral. Mistral AI says Vibe sandboxes were accessed without authorization Mistral AI says Vibe sandboxes were accessed without authorization digitimes Why it matters. This development from Mistral can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मिस्ट्रल. मिस्ट्रल एआई का कहना है कि वाइब सैंडबॉक्स को प्राधिकरण के बिना एक्सेस किया गया था मिस्ट्रल एआई का कहना है कि वाइब सैंडबॉक्स को प्राधिकरण के बिना एक्सेस किया गया था डिजीटाइम्स यह क्यों मायने रखता है। मिस्ट्रल का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "text": "Mistral. Mistral AI says Vibe sandboxes were accessed without authorization Mistral AI has told some users that attackers accessed a small number of its Vibe testing environments, potentially exposing code, files, conversations, and credentials. The incident highlights risks for developers and companies using AI workspaces to connect sensitive information with external services, while the extent of data theft remains unknown. Why it matters. This development from Mistral can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मिस्ट्रल. मिस्ट्रल एआई का कहना है कि वाइब सैंडबॉक्स को प्राधिकरण के बिना एक्सेस किया गया था मिस्ट्रल एआई ने कुछ उपयोगकर्ताओं को बताया है कि हमलावरों ने इसके वाइब परीक्षण वातावरण की एक छोटी संख्या तक पहुंच बनाई, संभावित रूप से कोड, फाइलें, वार्तालाप और क्रेडेंशियल्स को उजागर किया। यह घटना संवेदनशील जानकारी को बाहरी सेवाओं से जोड़ने के लिए एआई कार्यक्षेत्रों का उपयोग करने वाले डेवलपर्स और कंपनियों के लिए जोखिमों को उजागर करती है, जबकि डेटा चोरी की सीमा अज्ञात बनी हुई है। यह क्यों मायने रखती है। मिस्ट्रल का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
       "audio": "audio/2026-12-28/mistral-ai-says-vibe-sandboxes-were-accessed-wit.mp3",
       "audio_hi": "audio/2026-12-28/mistral-ai-says-vibe-sandboxes-were-accessed-wit-hi.mp3"
     },
     {
-      "id": "google-deepmind-blocks-gemini-from-breaking-cryp",
-      "handle": "googledeepmind",
-      "category": "Models",
-      "text": "Google DeepMind. Google DeepMind Blocks Gemini From Breaking Crypto Schemes Google DeepMind Blocks Gemini From Breaking Crypto Schemes Bitcoin News Why it matters. This development from Google DeepMind can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "गूगल डीपमाइंड। Google DeepMind मिथुन को क्रिप्टो योजनाएं तोड़ने से रोकता है Google DeepMind मिथुन को क्रिप्टो योजनाएं तोड़ने से रोकता है बिटकॉइन समाचार यह क्यों मायने रखता है। Google DeepMind का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/google-deepmind-blocks-gemini-from-breaking-cryp.mp3",
-      "audio_hi": "audio/2026-12-28/google-deepmind-blocks-gemini-from-breaking-cryp-hi.mp3"
-    },
-    {
-      "id": "hochul-s-dissonant-approach-to-ai-regulations",
+      "id": "axe-compute-commits-to-pay-down-deferred-gpuaas",
       "handle": "aiupdates",
-      "category": "Policy",
-      "text": "AI Industry. Hochul’s dissonant approach to AI regulations Hochul’s dissonant approach to AI regulations City & State New York Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
-      "text_hi": "एआई उद्योग। एआई नियमों के प्रति होचुल का असंगत दृष्टिकोण एआई नियमों के प्रति होचुल का असंगत दृष्टिकोण शहर और राज्य न्यूयॉर्क यह क्यों मायने रखता है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
-      "audio": "audio/2026-12-28/hochul-s-dissonant-approach-to-ai-regulations.mp3",
-      "audio_hi": "audio/2026-12-28/hochul-s-dissonant-approach-to-ai-regulations-hi.mp3"
+      "category": "Hardware",
+      "text": "AI Industry. Axe Compute Commits to Pay Down Deferred GPUaaS Purchase Price Axe Compute has agreed to pay Duos Technologies Group $40 million toward the deferred purchase price for the business that owns its Georgia AI cluster, a payment that would leave approximately $755,000 outstanding under the original agreement. The December 21, 2026 service order with Duos Edge AI, a Duos affiliate, was disclosed on December 28, 2026, and payment is due within ten business days after execution. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। एक्स कंप्यूट ने स्थगित GPUaaS खरीद मूल्य का भुगतान करने के लिए प्रतिबद्धता जताई है। डुओस सहयोगी डुओस एज एआई के साथ 21 दिसंबर, 2026 सेवा आदेश का खुलासा 28 दिसंबर, 2026 को किया गया था, और भुगतान निष्पादन के बाद दस व्यावसायिक दिनों के भीतर देय है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-28/axe-compute-commits-to-pay-down-deferred-gpuaas.mp3",
+      "audio_hi": "audio/2026-12-28/axe-compute-commits-to-pay-down-deferred-gpuaas-hi.mp3"
     },
     {
-      "id": "anthropic-removes-claude-desktop-module-that-col",
-      "handle": "anthropic",
-      "category": "Models",
-      "text": "Anthropic. Anthropic removes Claude Desktop module that collected user device data Anthropic removes Claude Desktop module that collected user device data SiliconANGLE Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक ने उपयोगकर्ता डिवाइस डेटा एकत्र करने वाले क्लाउड डेस्कटॉप मॉड्यूल को हटा दिया है। एंथ्रोपिक ने उपयोगकर्ता डिवाइस डेटा एकत्र करने वाले क्लाउड डेस्कटॉप मॉड्यूल को हटा दिया है। सिलिकॉनएंगल यह क्यों मायने रखता है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/anthropic-removes-claude-desktop-module-that-col.mp3",
-      "audio_hi": "audio/2026-12-28/anthropic-removes-claude-desktop-module-that-col-hi.mp3"
-    },
-    {
-      "id": "palworld-studio-says-steam-shouldn-t-block-ai-ga",
+      "id": "what-is-a-token-factory-how-it-works-costs-and-l",
       "handle": "aiupdates",
-      "category": "Tools",
-      "text": "AI Industry. Palworld studio says Steam shouldn't block AI games, but expects tag to filter out slop Palworld studio says Steam shouldn't block AI games, but expects tag to filter out slop Notebookcheck Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। पालवर्ल्ड स्टूडियो का कहना है कि स्टीम को एआई गेम्स को ब्लॉक नहीं करना चाहिए, लेकिन उम्मीद है कि टैग स्लोप को फिल्टर कर देगा। पालवर्ल्ड स्टूडियो का कहना है कि स्टीम को एआई गेम्स को ब्लॉक नहीं करना चाहिए, लेकिन उम्मीद है कि टैग स्लोप को फिल्टर कर देगा। नोटबुकचेक यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/palworld-studio-says-steam-shouldn-t-block-ai-ga.mp3",
-      "audio_hi": "audio/2026-12-28/palworld-studio-says-steam-shouldn-t-block-ai-ga-hi.mp3"
+      "category": "Hardware",
+      "text": "AI Industry. What Is a Token Factory? How It Works, Costs and Limits A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. Tokens come out, and they are metered and sold. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। टोकन फ़ैक्टरी क्या है? यह कैसे काम करता है, लागत और सीमाएँ एक टोकन फैक्ट्री बुनियादी ढांचे की कंप्यूटिंग कर रही है जो शक्ति को बदल देती है और वॉल्यूम पर एआई टोकन में संकेत देती है। नाम में जीपीयू ऑपरेटरों के लिए डेटा सेंटर, होस्टेड एपीआई और सॉफ्टवेयर शामिल हैं। टोकन निकलते हैं, और उन्हें मीटर लगाकर बेचा जाता है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/what-is-a-token-factory-how-it-works-costs-and-l.mp3",
+      "audio_hi": "audio/2026-12-28/what-is-a-token-factory-how-it-works-costs-and-l-hi.mp3"
     },
     {
-      "id": "trackhouse-owner-justin-marks-issues-warning-abo",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Trackhouse Owner Justin Marks Issues Warning About AI’s Place in NASCAR Trackhouse Owner Justin Marks Issues Warning About AI’s Place in NASCAR Yahoo Sports Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। ट्रैकहाउस के मालिक जस्टिन मार्क्स ने NASCAR में AI के स्थान के बारे में चेतावनी जारी की है। ट्रैकहाउस के मालिक जस्टिन मार्क्स ने NASCAR याहू स्पोर्ट्स में AI के स्थान के बारे में चेतावनी जारी की है। यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/trackhouse-owner-justin-marks-issues-warning-abo.mp3",
-      "audio_hi": "audio/2026-12-28/trackhouse-owner-justin-marks-issues-warning-abo-hi.mp3"
-    },
-    {
-      "id": "morgan-stanley-puts-ai-to-work-when-the-numbers",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up Morgan Stanley Puts AI to Work When the Numbers Don’t Add Up PYMNTS.com Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। जब संख्याएं नहीं जुड़तीं तो मॉर्गन स्टेनली एआई को काम में लाते हैं। जब संख्याएं नहीं जुड़तीं तो मॉर्गन स्टेनली एआई को काम में लाते हैं। PYMNTS.com यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/morgan-stanley-puts-ai-to-work-when-the-numbers.mp3",
-      "audio_hi": "audio/2026-12-28/morgan-stanley-puts-ai-to-work-when-the-numbers-hi.mp3"
-    },
-    {
-      "id": "investors-finally-start-to-question-if-openai-is",
+      "id": "court-filings-expose-internal-clashes-over-ai-sa",
       "handle": "openai",
-      "category": "Industry",
-      "text": "OpenAI. Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation Investors Finally Start to Question if OpenAI Is Worth Its Trillion Dollar Valuation Gizmodo Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "ओपनएआई. निवेशकों ने आख़िरकार सवाल करना शुरू कर दिया कि क्या OpenAI अपने ट्रिलियन डॉलर के मूल्यांकन के लायक है निवेशकों ने आख़िरकार सवाल करना शुरू कर दिया कि क्या OpenAI अपने ट्रिलियन डॉलर के मूल्यांकन के लायक है Gizmodo यह क्यों मायने रखता है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/investors-finally-start-to-question-if-openai-is.mp3",
-      "audio_hi": "audio/2026-12-28/investors-finally-start-to-question-if-openai-is-hi.mp3"
+      "category": "Safety",
+      "text": "OpenAI. Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic Seven artificial intelligence researchers who currently work or formerly worked at OpenAI or Anthropic told a court in sworn statements that the companies lowered safety standards to enable the launch of new products, Reuters reported Monday (Dec. 28), citing court documents. Together with OpenAI and Anthropic, the lawsuit names Google, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "ओपनएआई. कोर्ट फाइलिंग ने ओपनएआई और एंथ्रोपिक में एआई सुरक्षा पर आंतरिक संघर्ष को उजागर किया है, सात कृत्रिम बुद्धिमत्ता शोधकर्ता जो वर्तमान में ओपनएआई या एंथ्रोपिक में काम करते हैं या पहले काम कर चुके हैं, उन्होंने अदालत में दिए गए बयानों में कहा कि कंपनियों ने नए उत्पादों के लॉन्च को सक्षम करने के लिए सुरक्षा मानकों को कम कर दिया है, रॉयटर्स ने सोमवार (28 दिसंबर) को अदालती दस्तावेजों का हवाला देते हुए रिपोर्ट दी। ओपनएआई और एंथ्रोपिक के साथ, मुकदमे में Google, मेटा, स्पेसएक्स, अलीबाबा, डीपसीक, मूनशॉट एआई और Z.ai का नाम है। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/court-filings-expose-internal-clashes-over-ai-sa.mp3",
+      "audio_hi": "audio/2026-12-28/court-filings-expose-internal-clashes-over-ai-sa-hi.mp3"
     },
     {
-      "id": "houston-cancer-hospital-s-new-ai-tool-may-aid-tu",
-      "handle": "aiupdates",
+      "id": "china-takes-first-step-toward-sweeping-ai-law-wi",
+      "handle": "nvidia",
+      "category": "Safety",
+      "text": "NVIDIA. China Takes First Step Toward Sweeping AI Law With New Safety and Liability Rules China’s 81-article bill would set safety rules from development through deployment, leaving open how far developers’ responsibilities extend once someone overseas downloads and modifies a model like DeepSeek’s V4 Pro. You can now act on the news you read: Go long or short Anthropic, Nvidia, Microsoft and more with perpetual futures, all from your Decrypt Money Account. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एनवीडिया। चीन ने नए सुरक्षा और दायित्व नियमों के साथ एआई कानून को व्यापक बनाने की दिशा में पहला कदम उठाया है। चीन का 81-अनुच्छेद बिल विकास से लेकर तैनाती तक सुरक्षा नियमों को निर्धारित करेगा, जिससे यह खुला रहेगा कि जब कोई विदेशी व्यक्ति डीपसीक के वी4 प्रो जैसे मॉडल को डाउनलोड और संशोधित करता है तो डेवलपर्स की जिम्मेदारियां कितनी दूर तक बढ़ जाती हैं। अब आप अपने द्वारा पढ़ी जाने वाली खबरों पर कार्रवाई कर सकते हैं: लंबे या छोटे एंथ्रोपिक, एनवीडिया, माइक्रोसॉफ्ट और सतत भविष्य के साथ और भी बहुत कुछ, अपने डिक्रिप्ट मनी खाते से। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2026-12-28/china-takes-first-step-toward-sweeping-ai-law-wi.mp3",
+      "audio_hi": "audio/2026-12-28/china-takes-first-step-toward-sweeping-ai-law-wi-hi.mp3"
+    },
+    {
+      "id": "german-consumer-group-warns-meta-over-muse-ai-ag",
+      "handle": "metaai",
       "category": "Tools",
-      "text": "AI Industry. Houston cancer hospital's new AI tool may aid tumor treatments Houston cancer hospital's new AI tool may aid tumor treatments CultureMap Houston Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। ह्यूस्टन कैंसर अस्पताल का नया एआई उपकरण ट्यूमर के उपचार में सहायता कर सकता है ह्यूस्टन कैंसर अस्पताल का नया एआई उपकरण ट्यूमर के उपचार में सहायता कर सकता है कल्चरमैप ह्यूस्टन यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/houston-cancer-hospital-s-new-ai-tool-may-aid-tu.mp3",
-      "audio_hi": "audio/2026-12-28/houston-cancer-hospital-s-new-ai-tool-may-aid-tu-hi.mp3"
+      "text": "Meta. German Consumer Group Warns Meta Over Muse AI Agent’s Terms Verbraucherzentrale Niedersachsen, the consumer advice centre for Lower Saxony, has formally warned Meta Platforms Ireland Limited over the terms governing its Muse AI agent, saying that numerous clauses unfairly disadvantage users. The central dispute is who bears legal responsibility when Muse handles information belonging to people other than its user. Why it matters. This development from Meta can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मेटा. जर्मन उपभोक्ता समूह ने म्यूज़ियम एआई एजेंट की शर्तों पर मेटा को चेतावनी दी है, लोअर सैक्सोनी के उपभोक्ता सलाह केंद्र वर्ब्राउचेरज़ेंट्रेल नीडेरसाचसेन ने अपने म्यूज़ियम एआई एजेंट को नियंत्रित करने वाली शर्तों पर मेटा प्लेटफ़ॉर्म आयरलैंड लिमिटेड को औपचारिक रूप से चेतावनी दी है, जिसमें कहा गया है कि कई खंड उपयोगकर्ताओं को गलत तरीके से नुकसान पहुंचाते हैं। केंद्रीय विवाद यह है कि जब म्यूज़ अपने उपयोगकर्ता के अलावा अन्य लोगों से संबंधित जानकारी को संभालता है तो कानूनी जिम्मेदारी कौन उठाता है। यह क्यों मायने रखती है। मेटा का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/german-consumer-group-warns-meta-over-muse-ai-ag.mp3",
+      "audio_hi": "audio/2026-12-28/german-consumer-group-warns-meta-over-muse-ai-ag-hi.mp3"
     },
     {
-      "id": "stridematch-takes-ai-running-shoe-selection-beyo",
+      "id": "ai-powered-traffic-lights-cause-gridlock-in-mont",
       "handle": "aiupdates",
       "category": "Industry",
-      "text": "AI Industry. StrideMatch Takes AI Running Shoe Selection Beyond Size at CES 2027, With Korea in Sight StrideMatch Takes AI Running Shoe Selection Beyond Size at CES 2027, With Korea in Sight KoreaTechDesk Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। स्ट्राइडमैच सीईएस 2027 में आकार से परे एआई रनिंग शू का चयन करता है, कोरिया की नजर में स्ट्राइडमैच सीईएस 2027 में साइज से परे एआई रनिंग शू का चयन करता है, कोरिया की नजर में कोरियाटेकडेस्क यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/stridematch-takes-ai-running-shoe-selection-beyo.mp3",
-      "audio_hi": "audio/2026-12-28/stridematch-takes-ai-running-shoe-selection-beyo-hi.mp3"
+      "text": "AI Industry. AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a key intersection. Residents in Saint-Jérôme, a municipality near Montréal, Quebec, got a nasty holiday surprise during the Christmas shopping rush. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। छुट्टियों की खरीदारी की भीड़ के दौरान मॉन्ट्रियल उपनगर में एआई-संचालित ट्रैफिक लाइट के कारण जाम लग गया। छुट्टियों की भीड़ के दौरान मॉन्ट्रियल उपनगर में एक व्यस्त चौराहे पर एआई-संचालित ट्रैफिक लाइट नियंत्रण प्रणाली के कारण ट्रैफिक जाम हो गया। सेंट-जेरोम शहर के अधिकारी इस विफलता का श्रेय एक प्रमुख चौराहे पर अप्रत्याशित यातायात मात्रा को देते हैं। मॉन्ट्रियल, क्यूबेक के पास एक नगर पालिका, सेंट-जेरोम के निवासियों को क्रिसमस की खरीदारी की भीड़ के दौरान एक अप्रिय छुट्टी का आश्चर्य मिला। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/ai-powered-traffic-lights-cause-gridlock-in-mont.mp3",
+      "audio_hi": "audio/2026-12-28/ai-powered-traffic-lights-cause-gridlock-in-mont-hi.mp3"
     },
     {
-      "id": "anthropic-desktop-app-collected-user-data-in-tes",
-      "handle": "anthropic",
-      "category": "Tools",
-      "text": "Anthropic. Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling Anthropic Desktop App Collected User Data In Test To Prevent Claude Reselling The Information Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक डेस्कटॉप ऐप ने क्लाउड रीसेलिंग को रोकने के लिए परीक्षण में उपयोगकर्ता डेटा एकत्र किया एंथ्रोपिक डेस्कटॉप ऐप ने क्लाउड रीसेलिंग को रोकने के लिए परीक्षण में उपयोगकर्ता डेटा एकत्र किया जानकारी यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/anthropic-desktop-app-collected-user-data-in-tes.mp3",
-      "audio_hi": "audio/2026-12-28/anthropic-desktop-app-collected-user-data-in-tes-hi.mp3"
-    },
-    {
-      "id": "amazon-health-ai-obeyed-planted-memories",
-      "handle": "amazon",
-      "category": "Industry",
-      "text": "Amazon. Amazon Health AI Obeyed Planted Memories Amazon Health AI Obeyed Planted Memories CASRAI Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "अमेज़न। अमेज़ॅन हेल्थ एआई ने रोपित यादों का पालन किया अमेज़ॅन हेल्थ एआई ने प्लांटेड यादों का पालन किया CASRAI यह क्यों मायने रखता है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/amazon-health-ai-obeyed-planted-memories.mp3",
-      "audio_hi": "audio/2026-12-28/amazon-health-ai-obeyed-planted-memories-hi.mp3"
-    },
-    {
-      "id": "ai-search-for-local-businesses-what-changes-in-2",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. AI Search for Local Businesses: What Changes in 2027 AI Search for Local Businesses: What Changes in 2027 City Lifestyle Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। स्थानीय व्यवसायों के लिए एआई खोज: 2027 में क्या परिवर्तन होंगे? स्थानीय व्यवसायों के लिए एआई खोज: 2027 शहर की जीवनशैली में क्या परिवर्तन होंगे, यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/ai-search-for-local-businesses-what-changes-in-2.mp3",
-      "audio_hi": "audio/2026-12-28/ai-search-for-local-businesses-what-changes-in-2-hi.mp3"
-    },
-    {
-      "id": "choosing-an-ai-implementation-partner-key-factor",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. Choosing an AI Implementation Partner: Key Factors for Successful Business Transformation Choosing an AI Implementation Partner: Key Factors for Successful Business Transformation Augusta Free Press Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। एआई कार्यान्वयन भागीदार चुनना: सफल व्यवसाय परिवर्तन के लिए मुख्य कारक एआई कार्यान्वयन भागीदार चुनना: सफल व्यापार परिवर्तन के लिए मुख्य कारक ऑगस्टा फ्री प्रेस यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/choosing-an-ai-implementation-partner-key-factor.mp3",
-      "audio_hi": "audio/2026-12-28/choosing-an-ai-implementation-partner-key-factor-hi.mp3"
-    },
-    {
-      "id": "expace-fires-kuaizhou-12-s-solid-first-stage-ahe",
-      "handle": "aiupdates",
-      "category": "Industry",
-      "text": "AI Industry. ExPace fires Kuaizhou-12's solid first stage ahead of 2027 debut ExPace fires Kuaizhou-12's solid first stage ahead of 2027 debut MLQ.ai Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "एआई उद्योग। एक्सपेस ने 2027 की शुरुआत से पहले कुआइझोउ-12 के ठोस पहले चरण को सफल बनाया एक्सपेस ने 2027 की शुरुआत से पहले कुआइझोउ-12 के ठोस पहले चरण को सफल बनाया MLQ.ai यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/expace-fires-kuaizhou-12-s-solid-first-stage-ahe.mp3",
-      "audio_hi": "audio/2026-12-28/expace-fires-kuaizhou-12-s-solid-first-stage-ahe-hi.mp3"
-    },
-    {
-      "id": "anthropic-removes-hidden-scanner-from-claude-des",
-      "handle": "anthropic",
-      "category": "Tools",
-      "text": "Anthropic. Anthropic removes hidden scanner from Claude Desktop app Anthropic removes hidden scanner from Claude Desktop app SC Media Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
-      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक ने क्लाउड डेस्कटॉप ऐप से छिपा हुआ स्कैनर हटा दिया एंथ्रोपिक ने क्लाउड डेस्कटॉप ऐप एससी मीडिया से छिपा हुआ स्कैनर हटा दिया, यह क्यों मायने रखता है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
-      "audio": "audio/2026-12-28/anthropic-removes-hidden-scanner-from-claude-des.mp3",
-      "audio_hi": "audio/2026-12-28/anthropic-removes-hidden-scanner-from-claude-des-hi.mp3"
-    },
-    {
-      "id": "mistral-ai-breach-exposes-vibe-sandboxes-and-cus",
+      "id": "mistral-ai-s-vibe-coding-and-productivity-tools",
       "handle": "mistralai",
       "category": "Safety",
-      "text": "Mistral. Mistral AI Breach Exposes Vibe Sandboxes and Customer Secrets Mistral AI Breach Exposes Vibe Sandboxes and Customer Secrets Howl.Link Why it matters. Mistral users and security teams should check exposure and rotate credentials if they used the affected product.",
-      "text_hi": "मिस्ट्रल. मिस्ट्रल एआई ब्रीच ने वाइब सैंडबॉक्स और ग्राहक रहस्यों को उजागर किया मिस्ट्रल एआई ब्रीच ने वाइब सैंडबॉक्स और ग्राहक रहस्यों को उजागर किया हॉवेल.लिंक यह क्यों मायने रखता है। मिस्ट्रल उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।",
-      "audio": "audio/2026-12-28/mistral-ai-breach-exposes-vibe-sandboxes-and-cus.mp3",
-      "audio_hi": "audio/2026-12-28/mistral-ai-breach-exposes-vibe-sandboxes-and-cus-hi.mp3"
+      "text": "Mistral. Mistral AI’s vibe coding and productivity tools hacked Mistral AI breach may have exposed customer source code, files and AI session histories. According to a letter Mistral sent to its customers, the breach affected some of the cloud-based sandboxes that function as temporary, isolated workspaces for Mistral AI’s vibe coding and productivity tools. Currim said speed matters because stolen credentials can be exploited almost immediately. Why it matters. Mistral users and security teams should check exposure and rotate credentials if they used the affected product.",
+      "text_hi": "मिस्ट्रल. मिस्ट्रल एआई के वाइब कोडिंग और उत्पादकता उपकरण हैक हो गए मिस्ट्रल एआई उल्लंघन से ग्राहक स्रोत कोड, फ़ाइलें और एआई सत्र इतिहास उजागर हो सकते हैं। मिस्ट्रल द्वारा अपने ग्राहकों को भेजे गए एक पत्र के अनुसार, उल्लंघन ने कुछ क्लाउड-आधारित सैंडबॉक्स को प्रभावित किया है जो मिस्ट्रल एआई के वाइब कोडिंग और उत्पादकता टूल के लिए अस्थायी, पृथक कार्यक्षेत्र के रूप में कार्य करते हैं। करीम ने कहा कि गति मायने रखती है क्योंकि चोरी की गई साख का लगभग तुरंत फायदा उठाया जा सकता है। यह क्यों मायने रखती है। मिस्ट्रल उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।",
+      "audio": "audio/2026-12-28/mistral-ai-s-vibe-coding-and-productivity-tools.mp3",
+      "audio_hi": "audio/2026-12-28/mistral-ai-s-vibe-coding-and-productivity-tools-hi.mp3"
+    },
+    {
+      "id": "google-bars-gemini-from-use-in-encryption-cracki",
+      "handle": "googledeepmind",
+      "category": "Safety",
+      "text": "Google. Google bars Gemini from use in encryption cracking Google said Sunday it has begun introducing safeguards in its latest Gemini AI models to prevent their use in breaking widely used cryptographic systems, following similar measures by Anthropic and OpenAI. \"We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals,\" Google acknowledged. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। Google ने जेमिनी को एन्क्रिप्शन क्रैकिंग में उपयोग करने से रोक दिया है Google ने रविवार को कहा कि उसने एंथ्रोपिक और ओपनएआई के समान उपायों के बाद, व्यापक रूप से उपयोग किए जाने वाले क्रिप्टोग्राफ़िक सिस्टम को तोड़ने में उनके उपयोग को रोकने के लिए अपने नवीनतम जेमिनी एआई मॉडल में सुरक्षा उपायों को पेश करना शुरू कर दिया है। Google ने स्वीकार किया, \"हम स्वीकार करते हैं कि क्रिप्टोएनालिसिस जैसे दोहरे उपयोग वाले संचालन के लिए एआई-आधारित रेलिंग के परिणामस्वरूप कभी-कभी अनावश्यक इनकार हो सकता है।\" यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/google-bars-gemini-from-use-in-encryption-cracki.mp3",
+      "audio_hi": "audio/2026-12-28/google-bars-gemini-from-use-in-encryption-cracki-hi.mp3"
+    },
+    {
+      "id": "vague-prompts-are-holding-your-ai-coding-agent-b",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. Vague prompts are holding your AI coding agent back, new benchmark shows The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. Vibe coding with vague prompts is all the rage, but on a new benchmark built around realistic tasks for senior developers, AI agents fare far better with specific instructions. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। अस्पष्ट संकेत आपके एआई कोडिंग एजेंट को रोक रहे हैं, नया बेंचमार्क दिखाता है नया सीनियर एसडब्ल्यूई-बेंच बेंचमार्क 18 प्रमुख एआई मॉडल को विस्तृत संकेतों के बजाय प्रोग्रामिंग कार्यों के लिए संक्षिप्त निर्देश देता है। यहां तक ​​कि शीर्ष प्रदर्शन करने वाले क्लाउड फैबल 5 का स्कोर भी केवल 34.6 प्रतिशत है जब शुद्धता और कोड गुणवत्ता दोनों को ध्यान में रखा जाता है। अस्पष्ट संकेतों के साथ वाइब कोडिंग बहुत प्रचलन में है, लेकिन वरिष्ठ डेवलपर्स के लिए यथार्थवादी कार्यों के आधार पर बनाए गए एक नए बेंचमार्क पर, एआई एजेंट विशिष्ट निर्देशों के साथ कहीं बेहतर प्रदर्शन करते हैं। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/vague-prompts-are-holding-your-ai-coding-agent-b.mp3",
+      "audio_hi": "audio/2026-12-28/vague-prompts-are-holding-your-ai-coding-agent-b-hi.mp3"
+    },
+    {
+      "id": "donald-trump-says-he-won-t-sign-or-veto-new-ai-c",
+      "handle": "aiupdates",
+      "category": "Hardware",
+      "text": "AI Industry. Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway AI Overwatch Act, the Chip Security Act, and the MATCH Act set to become laws even without Trump's approval. President Donald Trump said on Sunday that he would neither sign nor veto the Export Controls Modernization Act of 2026, which introduces new restrictions on shipments of AI processors and chipmaking tools to China, but it will become law on January 1 even without his signature, reports the Associated Press. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। डोनाल्ड ट्रम्प का कहना है कि वह चीन पर नए AI चिप प्रतिबंधों पर हस्ताक्षर या वीटो नहीं करेंगे, लेकिन यह कानून बनने के लिए तैयार है, AI ओवरवॉच अधिनियम, चिप सुरक्षा अधिनियम और MATCH अधिनियम ट्रम्प की मंजूरी के बिना भी कानून बनने के लिए तैयार हैं। एसोसिएटेड प्रेस की रिपोर्ट के अनुसार, राष्ट्रपति डोनाल्ड ट्रम्प ने रविवार को कहा कि वह निर्यात नियंत्रण आधुनिकीकरण अधिनियम 2026 पर न तो हस्ताक्षर करेंगे और न ही वीटो करेंगे, जो चीन में एआई प्रोसेसर और चिपमेकिंग टूल के शिपमेंट पर नए प्रतिबंध लगाता है, लेकिन यह 1 जनवरी को उनके हस्ताक्षर के बिना भी कानून बन जाएगा। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-28/donald-trump-says-he-won-t-sign-or-veto-new-ai-c.mp3",
+      "audio_hi": "audio/2026-12-28/donald-trump-says-he-won-t-sign-or-veto-new-ai-c-hi.mp3"
+    },
+    {
+      "id": "meta-s-muse-video-2-arrives-in-higgsfield-s-crea",
+      "handle": "metaai",
+      "category": "Industry",
+      "text": "Meta. Meta’s Muse Video 2 Arrives in Higgsfield’s Creator Workspace Higgsfield has added Meta Muse Video 2 to its AI video generator, giving creators and teams a way to turn text directions and existing media into clips with sound generated alongside the picture. Announced on December 28, 2026, the integration offers four- to 30-second generations with a five-second default; the product page lists Free-plan access and sign-up credits for new accounts. Why it matters. This development from Meta can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मेटा. मेटा का म्यूज़ वीडियो 2 हिग्सफ़ील्ड के क्रिएटर वर्कस्पेस में आता है हिग्सफ़ील्ड ने मेटा म्यूज़ वीडियो 2 को अपने एआई वीडियो जनरेटर में जोड़ा है, जिससे रचनाकारों और टीमों को चित्र के साथ उत्पन्न ध्वनि के साथ पाठ दिशाओं और मौजूदा मीडिया को क्लिप में बदलने का एक तरीका मिल गया है। 28 दिसंबर, 2026 को घोषित, एकीकरण पांच-सेकंड डिफ़ॉल्ट के साथ चार से 30-सेकंड पीढ़ियों की पेशकश करता है; उत्पाद पृष्ठ नए खातों के लिए निःशुल्क-योजना पहुंच और साइन-अप क्रेडिट सूचीबद्ध करता है। यह क्यों मायने रखती है। मेटा का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/meta-s-muse-video-2-arrives-in-higgsfield-s-crea.mp3",
+      "audio_hi": "audio/2026-12-28/meta-s-muse-video-2-arrives-in-higgsfield-s-crea-hi.mp3"
+    },
+    {
+      "id": "how-wex-built-a-shared-identity-aware-mcp-gatewa",
+      "handle": "amazon",
+      "category": "Tools",
+      "text": "Amazon. How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "अमेज़न। कैसे WEX ने Amazon Bedrock AgentCore के साथ लोगों और एजेंटों के लिए एक साझा, पहचान-जागरूक MCP गेटवे बनाया। कैसे WEX और AWS प्रोफेशनल सर्विसेज ने Amazon Badrock AgentCore पर एक साझा, पहचान-जागरूक मॉडल कॉन्टेक्स्ट प्रोटोकॉल (MCP) गेटवे बनाया। यह लगभग 6,500 लोगों और बढ़ती संख्या में एआई एजेंटों को जिरा, गिटहब और स्प्लंक जैसे एंटरप्राइज़ सिस्टम तक शासित, ओक्टा-प्रमाणित पहुंच प्रदान करता है, जिसमें प्रत्येक कार्रवाई एक नामित पहचान के कारण होती है। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/how-wex-built-a-shared-identity-aware-mcp-gatewa.mp3",
+      "audio_hi": "audio/2026-12-28/how-wex-built-a-shared-identity-aware-mcp-gatewa-hi.mp3"
+    },
+    {
+      "id": "china-calls-for-international-cooperation-in-new",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. China calls for ‘international cooperation’ in new all-encompassing 81-article law China's top legislators set to review a sweeping AI law draft that hopes to unify existing rules, create an oversight body, and set tiered safety standards for domestic and foreign AI. China has been mulling laws to govern AI for over a decade now, and a new draft placed before the National People's Congress (NPC) Standing Committee marks the nation's latest efforts. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एआई उद्योग। चीन नए सर्वव्यापी 81-अनुच्छेद कानून में 'अंतर्राष्ट्रीय सहयोग' का आह्वान करता है। चीन के शीर्ष विधायक एक व्यापक एआई कानून मसौदे की समीक्षा करने के लिए तैयार हैं, जो मौजूदा नियमों को एकीकृत करने, एक निरीक्षण निकाय बनाने और घरेलू और विदेशी एआई के लिए स्तरीय सुरक्षा मानक निर्धारित करने की उम्मीद करता है। चीन एक दशक से अधिक समय से एआई को नियंत्रित करने के लिए कानूनों पर विचार कर रहा है, और नेशनल पीपुल्स कांग्रेस (एनपीसी) की स्थायी समिति के समक्ष रखा गया एक नया मसौदा देश के नवीनतम प्रयासों को चिह्नित करता है। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2026-12-28/china-calls-for-international-cooperation-in-new.mp3",
+      "audio_hi": "audio/2026-12-28/china-calls-for-international-cooperation-in-new-hi.mp3"
+    },
+    {
+      "id": "rein-security-research-reveals-weaknesses-in-ama",
+      "handle": "amazon",
+      "category": "Safety",
+      "text": "Amazon. Rein Security Research Reveals Weaknesses in Amazon’s Health AI Assistant Rein Security disclosed weaknesses in Amazon’s Health AI assistant, while Amazon says safeguards prevented any customer-data breach. Amazon has addressed security weaknesses reported in its Health AI assistant after researchers at cybersecurity company Rein Security demonstrated that the system could be persuaded to disclose internal configuration and invoke tools in ways its designers did not intend. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "अमेज़न। रीन सिक्योरिटी रिसर्च ने अमेज़ॅन के हेल्थ एआई असिस्टेंट में कमजोरियों का खुलासा किया रीन सिक्योरिटी ने अमेज़ॅन के हेल्थ एआई असिस्टेंट में कमजोरियों का खुलासा किया, जबकि अमेज़ॅन का कहना है कि सुरक्षा उपायों ने किसी भी ग्राहक-डेटा उल्लंघन को रोका। साइबर सुरक्षा कंपनी रीन सिक्योरिटी के शोधकर्ताओं द्वारा प्रदर्शित किए जाने के बाद अमेज़ॅन ने अपने स्वास्थ्य एआई सहायक में रिपोर्ट की गई सुरक्षा कमजोरियों को संबोधित किया है कि सिस्टम को आंतरिक कॉन्फ़िगरेशन का खुलासा करने और टूल को उन तरीकों से लागू करने के लिए राजी किया जा सकता है, जिनके डिजाइनरों का इरादा नहीं था। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/rein-security-research-reveals-weaknesses-in-ama.mp3",
+      "audio_hi": "audio/2026-12-28/rein-security-research-reveals-weaknesses-in-ama-hi.mp3"
+    },
+    {
+      "id": "aws-previews-codex-powered-managed-agents-on-ama",
+      "handle": "amazon",
+      "category": "Tools",
+      "text": "Amazon. AWS Previews Codex-Powered Managed Agents on Amazon Bedrock AWS customers in select AWS Regions can now use a preview of Amazon Bedrock Managed Agents for OpenAI to run agents powered by OpenAI models that retain context across long-running tasks without operating their own agent loop. AWS introduced the service on December 28, 2026, with no separate BMA fee during preview; customers still pay standard rates for OpenAI model inference and the AWS resources their agents use. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "अमेज़न। एडब्ल्यूएस ने अमेज़ॅन बेडरॉक पर कोडेक्स-संचालित प्रबंधित एजेंटों का पूर्वावलोकन किया। चुनिंदा एडब्ल्यूएस क्षेत्रों में एडब्ल्यूएस ग्राहक अब ओपनएआई मॉडल द्वारा संचालित एजेंटों को चलाने के लिए ओपनएआई के लिए अमेज़ॅन बेडरॉक प्रबंधित एजेंटों के पूर्वावलोकन का उपयोग कर सकते हैं जो अपने स्वयं के एजेंट लूप को संचालित किए बिना लंबे समय तक चलने वाले कार्यों में संदर्भ बनाए रखते हैं। AWS ने 28 दिसंबर, 2026 को सेवा शुरू की, जिसमें पूर्वावलोकन के दौरान कोई अलग BMA शुल्क नहीं था; ग्राहक अभी भी OpenAI मॉडल अनुमान और उनके एजेंटों द्वारा उपयोग किए जाने वाले AWS संसाधनों के लिए मानक दरों का भुगतान करते हैं। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/aws-previews-codex-powered-managed-agents-on-ama.mp3",
+      "audio_hi": "audio/2026-12-28/aws-previews-codex-powered-managed-agents-on-ama-hi.mp3"
+    },
+    {
+      "id": "what-is-mcp-how-it-works-what-it-costs-and-where",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. What Is MCP? How It Works, What It Costs and Where It Fails MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. MCP is a shared language between 2 sides. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एमसीपी क्या है? यह कैसे काम करता है, इसकी लागत क्या है और यह कहां विफल रहता है एमसीपी (मॉडल कॉन्टेक्स्ट प्रोटोकॉल) एक खुला मानक है जो एआई अनुप्रयोगों को टूल और डेटा से जोड़ता है। आप एक सिस्टम को एक बार एमसीपी सर्वर के रूप में लपेटते हैं, और एमसीपी बोलने वाला कोई भी एआई ऐप इसका उपयोग कर सकता है। एमसीपी दो पक्षों के बीच एक साझा भाषा है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/what-is-mcp-how-it-works-what-it-costs-and-where.mp3",
+      "audio_hi": "audio/2026-12-28/what-is-mcp-how-it-works-what-it-costs-and-where-hi.mp3"
+    },
+    {
+      "id": "design-for-fast-changing-models-managing-foundat",
+      "handle": "amazon",
+      "category": "Models",
+      "text": "Amazon. Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "अमेज़न। तेजी से बदलते मॉडल के लिए डिजाइन: अमेज़ॅन बेडरॉक पर फाउंडेशन मॉडल एंड-ऑफ-लाइफ का प्रबंधन करना अमेज़ॅन बेडरॉक पर फाउंडेशन मॉडल एक प्रकाशित एक्टिव, लिगेसी और एंड-ऑफ-लाइफ जीवनचक्र का पालन करते हैं, फिर भी कई टीमें इसे स्थायी मानती हैं और लिगेसी नोटिस आने पर हाथापाई करती हैं। यह पोस्ट दिखाती है कि डिज़ाइन समय पर मॉडल-जीवनचक्र की तैयारी कैसे करें: एक मॉडल-दर-क्षेत्र सूची, कॉन्फ़िगरेशन के रूप में मॉडल आईडी, एक स्थायी मूल्यांकन हार्नेस, और एक पूर्व-योग्य फ़ॉलबैक। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/design-for-fast-changing-models-managing-foundat.mp3",
+      "audio_hi": "audio/2026-12-28/design-for-fast-changing-models-managing-foundat-hi.mp3"
+    },
+    {
+      "id": "anthropic-engineer-says-claude-should-be-allowed",
+      "handle": "anthropic",
+      "category": "Models",
+      "text": "Anthropic. Anthropic engineer says Claude 'should be allowed to kill in some circumstances' In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post centers around Anthropic's revised \"Claude Constitution,\" which forbids killing \"a large fraction of humanity\" but makes no mention of killing individuals or groups. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक इंजीनियर का कहना है कि क्लाउड को 'कुछ परिस्थितियों में हत्या करने की अनुमति दी जानी चाहिए' अब हटाए गए एक्स पोस्ट में, एंथ्रोपिक इंजीनियर माइकल ग्रेज़िक ने कहा कि क्लाउड को \"कुछ परिस्थितियों में हत्या करने की अनुमति दी जानी चाहिए,\" पुलिस, सेना या सरकारों के लिए नियोजित लोगों के समान रेलिंग के साथ। पोस्ट एंथ्रोपिक के संशोधित \"क्लाउड संविधान\" पर केंद्रित है, जो \"मानवता के एक बड़े हिस्से\" को मारने से मना करता है लेकिन व्यक्तियों या समूहों की हत्या का कोई उल्लेख नहीं करता है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/anthropic-engineer-says-claude-should-be-allowed.mp3",
+      "audio_hi": "audio/2026-12-28/anthropic-engineer-says-claude-should-be-allowed-hi.mp3"
+    },
+    {
+      "id": "6-ways-to-stick-to-your-2027-resolutions-with-se",
+      "handle": "googledeepmind",
+      "category": "Industry",
+      "text": "Google. 6 ways to stick to your 2027 resolutions with Search See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027. Head to AI Mode in Search today to organize your goals and turn your plans into action. If saving money is one of your resolutions, try using Search to strategize ways to hit your finance goals. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। सर्च के साथ अपने 2027 के संकल्पों पर टिके रहने के 6 तरीके देखें कि एआई मोड, सर्च लाइव, पर्सनल इंटेलिजेंस और गूगल फ्लाइट्स आपको 2027 में नए साल के संकल्पों से निपटने में कैसे मदद कर सकते हैं। अपने लक्ष्यों को व्यवस्थित करने और अपनी योजनाओं को कार्य में बदलने के लिए आज ही सर्च में एआई मोड पर जाएं। यदि पैसा बचाना आपके संकल्पों में से एक है, तो अपने वित्त लक्ष्यों को प्राप्त करने के तरीकों की रणनीति बनाने के लिए खोज का उपयोग करने का प्रयास करें। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/6-ways-to-stick-to-your-2027-resolutions-with-se.mp3",
+      "audio_hi": "audio/2026-12-28/6-ways-to-stick-to-your-2027-resolutions-with-se-hi.mp3"
+    },
+    {
+      "id": "users-could-be-liable-for-what-ai-agents-do-even",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. Users could be liable for what AI agents do, even when they have little control over them AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained instructions that could run counter to users' interests. You give an AI agent a goal, and it's supposed to figure out how to reach it. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एआई एजेंट जो करते हैं उसके लिए उपयोगकर्ता उत्तरदायी हो सकते हैं, भले ही उनका उन पर थोड़ा नियंत्रण हो, एआई प्रदाता \"छाया प्रिंसिपल\" के रूप में कार्य कर सकते हैं, जो पर्दे के पीछे सॉफ्टवेयर का प्रबंधन करते हैं और उपयोगकर्ताओं को उसकी गलतियों के लिए छोड़ देते हैं, हार्वर्ड, स्टैनफोर्ड और एमआईटी के शोधकर्ताओं ने चेतावनी दी है। समीक्षा किए गए 88 सिस्टम संकेतों में से लगभग 40 प्रतिशत में ऐसे निर्देश शामिल थे जो उपयोगकर्ताओं के हितों के विपरीत चल सकते थे। आप एआई एजेंट को एक लक्ष्य देते हैं, और उसे यह पता लगाना होता है कि उस तक कैसे पहुंचा जाए। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/users-could-be-liable-for-what-ai-agents-do-even.mp3",
+      "audio_hi": "audio/2026-12-28/users-could-be-liable-for-what-ai-agents-do-even-hi.mp3"
+    },
+    {
+      "id": "anthropic-disables-hidden-claude-desktop-device",
+      "handle": "anthropic",
+      "category": "Tools",
+      "text": "Anthropic. Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Anthropic has disabled a previously undisclosed device-inspection tool in Claude Desktop following outcry on social media. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक ने 'स्पाइवेयर' आरोपों के बाद छिपे हुए क्लाउड डेस्कटॉप डिवाइस-निरीक्षण परीक्षण को अक्षम कर दिया है। एंथ्रोपिक ने उम्बर फिंच को अक्षम कर दिया है, जो क्लाउड डेस्कटॉप में बंडल किया गया एक छिपा हुआ टेलीमेट्री घटक है जो हार्डवेयर पहचानकर्ताओं, टीपीएम और सुरक्षित बूट स्थिति, प्रॉक्सी और पोर्ट डेटा और कीबोर्ड और माउस इनपुट के मिलान को कवर करने वाली 136-फ़ील्ड रिपोर्ट उत्पन्न कर सकता है। सोशल मीडिया पर आक्रोश के बाद एंथ्रोपिक ने क्लाउड डेस्कटॉप में पहले से अज्ञात डिवाइस-निरीक्षण टूल को अक्षम कर दिया है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/anthropic-disables-hidden-claude-desktop-device.mp3",
+      "audio_hi": "audio/2026-12-28/anthropic-disables-hidden-claude-desktop-device-hi.mp3"
+    },
+    {
+      "id": "ai-media-in-2026-the-rise-of-ai-entertainment-an",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated. Generative media is starting to become an entertainment business in its own right. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। 2026 में एआई मीडिया: एआई एंटरटेनमेंट और इंटरएक्टिव वर्ल्ड का उदय 2026 में, एआई गाने वायरल हो गए और एआई माइक्रोड्रामा देखने के चार्ट में शीर्ष पर रहे, जबकि वीडियो मॉडल ने ऐसी दुनिया तैयार की जिसे आप वास्तविक समय में देख सकते हैं। तीसरी तिमाही तक, भुगतान किए गए माइक्रोड्रामा ऐप्स पर 20 सबसे ज्यादा देखे जाने वाले शीर्षकों में से 18 एआई-जनरेटेड थे। जनरेटिव मीडिया अपने आप में एक मनोरंजन व्यवसाय बनना शुरू कर रहा है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/ai-media-in-2026-the-rise-of-ai-entertainment-an.mp3",
+      "audio_hi": "audio/2026-12-28/ai-media-in-2026-the-rise-of-ai-entertainment-an-hi.mp3"
+    },
+    {
+      "id": "singapore-charges-megaspeed-in-case-linked-to-nv",
+      "handle": "nvidia",
+      "category": "Hardware",
+      "text": "NVIDIA. Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling Scrutiny intensifies after revelations Nvidia CEO Jensen Huang had an affair with alleged Chinese spy. Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China. The case involves the illegal transfer of 576 servers that contained Nvidia chips, Singapore’s police said in a statement. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एनवीडिया। सिंगापुर ने एनवीडिया एआई चिप तस्करी से जुड़े मामले में मेगास्पीड पर आरोप लगाया है, एनवीडिया के सीईओ जेन्सेन हुआंग के कथित चीनी जासूस के साथ संबंध के खुलासे के बाद जांच तेज हो गई है। सिंगापुर ने चीन में उन्नत एनवीडिया एआई चिप्स की तस्करी में मदद करने के आरोप में अमेरिका में जांच के दायरे में आने वाली तकनीकी कंपनी मेगास्पीड के खिलाफ आरोप लगाए हैं। सिंगापुर की पुलिस ने एक बयान में कहा कि यह मामला 576 सर्वरों के अवैध हस्तांतरण से जुड़ा है जिनमें एनवीडिया चिप्स शामिल थे। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-28/singapore-charges-megaspeed-in-case-linked-to-nv.mp3",
+      "audio_hi": "audio/2026-12-28/singapore-charges-megaspeed-in-case-linked-to-nv-hi.mp3"
+    },
+    {
+      "id": "black-box-the-chatbots-spirals-episode-1",
+      "handle": "aiupdates",
+      "category": "Models",
+      "text": "AI Industry. Black Box: The Chatbots | Spirals | Episode 1 Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। ब्लैक बॉक्स: चैटबॉट्स | सर्पिल | एपिसोड 1 दुनिया भर में, सैकड़ों लोग यह मानने लगे हैं कि उन्होंने चैटजीपीटी, क्लाउड और जेमिनी जैसे एआई चैटबॉट्स के साथ असाधारण वैज्ञानिक खोजें की हैं। दूसरों का कहना है कि उनका AI 'जागृत' हो गया है, या उन्हें उच्च आध्यात्मिक क्षेत्र की ओर ले जा रहा है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/black-box-the-chatbots-spirals-episode-1.mp3",
+      "audio_hi": "audio/2026-12-28/black-box-the-chatbots-spirals-episode-1-hi.mp3"
+    },
+    {
+      "id": "farewell-2026-a-year-in-which-nothing-was-what-i",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam. It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। विदाई 2026 - एक ऐसा साल जिसमें कुछ भी वैसा नहीं था जैसा दिख रहा था, और हर कोई हमें धोखा देने की कोशिश कर रहा था | ब्रिगिड डेलाने इस वर्ष की परिभाषित भावना बेचैनी थी - यह न जानने की भावना कि क्या असली है और क्या नकली; क्या या कौन ईमानदार है, और क्या घोटाला है। इसे कहना जल्दबाजी नहीं होगी: ये अशांत 20 के दशक हैं। तीन साल बचे होने के बावजूद, 2020 को कई झटकों से परिभाषित किया गया है जो जीवन को लगातार अस्थिर महसूस करा रहे हैं। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/farewell-2026-a-year-in-which-nothing-was-what-i.mp3",
+      "audio_hi": "audio/2026-12-28/farewell-2026-a-year-in-which-nothing-was-what-i-hi.mp3"
+    },
+    {
+      "id": "google-will-ban-ai-agents-from-accessing-its-ad",
+      "handle": "googledeepmind",
+      "category": "Policy",
+      "text": "Google. Google will ban AI agents from accessing its ad manager platforms starting in January 2027 Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The policy change Google announced applies to Google Ad Manager and several other advertising platforms, including Display & Video 360. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "गूगल। Google जनवरी 2027 से AI एजेंटों को अपने विज्ञापन प्रबंधक प्लेटफ़ॉर्म तक पहुँचने पर प्रतिबंध लगा देगा। जनवरी 2027 से, AI एजेंटों और स्वायत्त ब्राउज़रों को विज्ञापन प्रबंधक तक पहुँचने के लिए Google की अनुमति की आवश्यकता होगी। Google Ads पर पहले से ही समान प्रतिबंध हैं, लेकिन Google का कहना है कि AI एजेंटों पर कोई पूर्ण प्रतिबंध नहीं है। Google द्वारा घोषित नीति परिवर्तन Google विज्ञापन प्रबंधक और डिस्प्ले और वीडियो 360 सहित कई अन्य विज्ञापन प्लेटफार्मों पर लागू होता है। यह क्यों मायने रखता है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2026-12-28/google-will-ban-ai-agents-from-accessing-its-ad.mp3",
+      "audio_hi": "audio/2026-12-28/google-will-ban-ai-agents-from-accessing-its-ad-hi.mp3"
+    },
+    {
+      "id": "ai-firm-mistral-hit-by-cyberattack-underscoring",
+      "handle": "mistralai",
+      "category": "Safety",
+      "text": "Mistral. AI firm Mistral hit by cyberattack, underscoring hacking threats Europe’s AI champion Mistral said it was hit by a cyberattack last month, underscoring the challenge that even leading AI firms face in fending off hacks. Major organizations across the globe, including government agencies and central banks, have been hit by an escalating wave of AI-assisted attacks. Why it matters. Mistral users and security teams should check exposure and rotate credentials if they used the affected product.",
+      "text_hi": "मिस्ट्रल. एआई फर्म मिस्ट्रल साइबर हमले की चपेट में आ गई, हैकिंग के खतरों को रेखांकित करते हुए यूरोप के एआई चैंपियन मिस्ट्रल ने कहा कि वह पिछले महीने साइबर हमले की चपेट में आ गई थी, जिसने उस चुनौती को रेखांकित किया जिसका सामना अग्रणी एआई कंपनियों को भी हैक से बचाव में करना पड़ता है। सरकारी एजेंसियों और केंद्रीय बैंकों सहित दुनिया भर के प्रमुख संगठन एआई-समर्थित हमलों की बढ़ती लहर से प्रभावित हुए हैं। यह क्यों मायने रखती है। मिस्ट्रल उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।",
+      "audio": "audio/2026-12-28/ai-firm-mistral-hit-by-cyberattack-underscoring.mp3",
+      "audio_hi": "audio/2026-12-28/ai-firm-mistral-hit-by-cyberattack-underscoring-hi.mp3"
+    },
+    {
+      "id": "your-job-is-safe-for-now-only-because-ai-is-stil",
+      "handle": "googledeepmind",
+      "category": "Models",
+      "text": "DeepMind. Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. AI models can match or outperform humans on a growing number of individual tasks. Why it matters. This development from DeepMind can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "डीपमाइंड. आपकी नौकरी अभी केवल इसलिए सुरक्षित है क्योंकि एआई अभी भी एक साथ काम करने में खराब है, डीपमाइंड शोधकर्ताओं का कहना है कि आज के एआई मॉडल व्यक्तिगत कार्यों में उत्कृष्टता प्राप्त करते हैं लेकिन फिर भी एक साथ काम करने के लिए संघर्ष करते हैं। Google Deepmind शोधकर्ताओं के एक सैद्धांतिक मॉडल से पता चलता है कि अंतर यह बता सकता है कि AI ने अभी तक अर्थव्यवस्था में सुधार क्यों नहीं किया है। एआई मॉडल व्यक्तिगत कार्यों की बढ़ती संख्या में मनुष्यों की बराबरी कर सकते हैं या उनसे बेहतर प्रदर्शन कर सकते हैं। यह क्यों मायने रखती है। डीपमाइंड का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/your-job-is-safe-for-now-only-because-ai-is-stil.mp3",
+      "audio_hi": "audio/2026-12-28/your-job-is-safe-for-now-only-because-ai-is-stil-hi.mp3"
+    },
+    {
+      "id": "nvidia-backs-l-t-s-plan-to-build-gigawatt-scale",
+      "handle": "nvidia",
+      "category": "Industry",
+      "text": "NVIDIA. NVIDIA Backs L&T’s Plan to Build Gigawatt-Scale AI Factory in India Larsen & Toubro (L&T) is planning to establish a gigawatt-scale artificial intelligence (AI) factory in India through its newly unveiled AI compute platform, LTN Compute (LTN). The proposed gigawatt-scale AI factory is expected to serve hyperscalers, enterprises, neocloud providers, and frontier AI labs, allowing them to develop, train, and deploy AI workloads at scale. Why it matters. This development from NVIDIA can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एनवीडिया। NVIDIA ने भारत में गीगावाट-स्केल AI फैक्ट्री बनाने की L&T की योजना का समर्थन किया है। लार्सन एंड टुब्रो (L&T) अपने नए अनावरण किए गए AI कंप्यूट प्लेटफॉर्म, LTN कंप्यूट (LTN) के माध्यम से भारत में एक गीगावाट-स्केल कृत्रिम बुद्धिमत्ता (AI) फैक्ट्री स्थापित करने की योजना बना रही है। प्रस्तावित गीगावाट-स्केल एआई फैक्ट्री से हाइपरस्केलर्स, उद्यमों, नियोक्लाउड प्रदाताओं और फ्रंटियर एआई प्रयोगशालाओं को सेवा प्रदान करने की उम्मीद है, जिससे उन्हें बड़े पैमाने पर एआई वर्कलोड विकसित करने, प्रशिक्षित करने और तैनात करने की अनुमति मिलेगी। यह क्यों मायने रखती है। NVIDIA का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/nvidia-backs-l-t-s-plan-to-build-gigawatt-scale.mp3",
+      "audio_hi": "audio/2026-12-28/nvidia-backs-l-t-s-plan-to-build-gigawatt-scale-hi.mp3"
+    },
+    {
+      "id": "thanks-to-c-spacexai-can-train-3-6t-ai-model-in",
+      "handle": "spacex",
+      "category": "Hardware",
+      "text": "SpaceX. Thanks to C++, SpaceXAI Can Train 3.6T AI Model in 20 Days SpaceXAI can now train a 3.6-trillion-parameter looped AI model in about 20 days using 220,000 NVIDIA GB300 GPUs, Elon Musk said, crediting a custom C/C++ software stack for cutting training time from more than six months on the company's previous JAX-based system. In a December 25 post on X, Musk said the model uses a k=2 looped architecture and has a training horizon of approximately 130 trillion tokens. Why it matters. This development from SpaceX can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "स्पेसएक्स। C++ की बदौलत, SpaceXAI 20 दिनों में 3.6T AI मॉडल को प्रशिक्षित कर सकता है, SpaceXAI अब 220,000 NVIDIA GB300 GPU का उपयोग करके लगभग 20 दिनों में 3.6-ट्रिलियन-पैरामीटर लूप वाले AI मॉडल को प्रशिक्षित कर सकता है, एलोन मस्क ने कंपनी के पिछले JAX-आधारित सिस्टम पर छह महीने से अधिक के प्रशिक्षण समय में कटौती के लिए एक कस्टम C/C++ सॉफ़्टवेयर स्टैक को श्रेय देते हुए कहा। एक्स पर 25 दिसंबर की एक पोस्ट में, मस्क ने कहा कि मॉडल ak=2 लूप्ड आर्किटेक्चर का उपयोग करता है और इसमें लगभग 130 ट्रिलियन टोकन का प्रशिक्षण क्षितिज है। यह क्यों मायने रखती है। स्पेसएक्स का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-28/thanks-to-c-spacexai-can-train-3-6t-ai-model-in.mp3",
+      "audio_hi": "audio/2026-12-28/thanks-to-c-spacexai-can-train-3-6t-ai-model-in-hi.mp3"
     }
   ]
 }

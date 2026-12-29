@@ -83,6 +83,10 @@ async def narrate(day: str) -> Path:
     audio_dir = PUBLIC_DIR / "audio" / day
     audio_dir.mkdir(parents=True, exist_ok=True)
     stories_out = []
+    previous = {}
+    if narration_path(day).exists():
+        old = json.loads(narration_path(day).read_text(encoding="utf-8"))
+        previous = {item["id"]: item.get("text") for item in old.get("stories", [])}
 
     for story in digest["stories"]:
         story_id = story["id"]
@@ -90,6 +94,9 @@ async def narrate(day: str) -> Path:
         text_hi = translate_hi(text_en)
         en_file = audio_dir / f"{story_id}.mp3"
         hi_file = audio_dir / f"{story_id}-hi.mp3"
+        if story_id in previous and previous[story_id] != text_en:
+            en_file.unlink(missing_ok=True)
+            hi_file.unlink(missing_ok=True)
         en_ok = en_file.exists() or await save_voice(text_en, EN_VOICE, en_file)
         hi_ok = bool(text_hi) and (hi_file.exists() or await save_voice(text_hi, HI_VOICE, hi_file))
         stories_out.append(

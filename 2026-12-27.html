@@ -35,17 +35,24 @@ a { color: inherit; }
 }
 .topbar {
   position: sticky; top: 0; z-index: 8;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 14px 16px 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  height: 60px; padding: 0 14px 0 16px;
   background: #101014;
   border-bottom: 1px solid var(--line);
 }
-.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; }
+.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; white-space: nowrap; }
 .brand span {
   background: linear-gradient(90deg, #f9ce34, #ff2d78, #7c3aed);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.datechip { font-size: 11px; color: var(--muted); text-align: right; }
+.datechip { font-size: 11px; color: var(--muted); text-align: right; min-width: 0; line-height: 1.4; }
+.datechip select {
+  max-width: 100%; margin-bottom: 3px; padding: 4px 6px;
+  font: inherit; font-size: 12px; color: var(--ink);
+  background: #1c1c24; border: 1px solid rgba(255,255,255,.22); border-radius: 8px;
+  cursor: pointer; color-scheme: dark;
+}
+.datechip option { background: #1c1c24; color: #f4f4f5; }
 .stories {
   display: flex; gap: 14px; overflow-x: auto; padding: 16px 14px 12px;
   scrollbar-width: none;
@@ -164,7 +171,7 @@ a { color: inherit; }
     <div class="phone">
       <header class="topbar">
         <div class="brand">AI <span>Updates</span></div>
-        <div class="datechip">Sunday, 27 December 2026<br>Yesterday’s briefing</div>
+        <div class="datechip"><select id="date-picker" aria-label="Choose briefing date"><option value="2026-12-28.html">Mon, 28 Dec 2026</option><option value="2026-12-27.html" selected>Sun, 27 Dec 2026</option></select><br>Yesterday’s briefing</div>
       </header>
       <section class="narrator">
         <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
@@ -817,6 +824,17 @@ a { color: inherit; }
       queue = visibleStories();
       playNext(token);
     }
+
+    const picker = document.getElementById('date-picker');
+    picker?.addEventListener('change', () => {
+      stopListening();
+      window.location.href = picker.value;
+    });
+    // Browsers can restore the old choice when coming back to this page.
+    window.addEventListener('pageshow', () => {
+      const current = picker?.querySelector('option[selected]');
+      if (current) picker.value = current.value;
+    });
 
     document.getElementById('listen')?.addEventListener('click', () => startListening(false));
     document.getElementById('listen-hi')?.addEventListener('click', () => startListening(true));

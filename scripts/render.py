@@ -2,12 +2,14 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import sys
+from datetime import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import DATA_DIR, PUBLIC_DIR, load_digest, pretty_date, yesterday
+from common import DATA_DIR, PUBLIC_DIR, ROOT, digest_path, load_digest, pretty_date, yesterday
 
 FEED_CSS = r"""
 :root {
@@ -40,17 +42,24 @@ a { color: inherit; }
 }
 .topbar {
   position: sticky; top: 0; z-index: 8;
-  display: flex; align-items: center; justify-content: space-between;
-  padding: 14px 16px 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  height: 60px; padding: 0 14px 0 16px;
   background: #101014;
   border-bottom: 1px solid var(--line);
 }
-.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; }
+.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; white-space: nowrap; }
 .brand span {
   background: linear-gradient(90deg, #f9ce34, #ff2d78, #7c3aed);
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
-.datechip { font-size: 11px; color: var(--muted); text-align: right; }
+.datechip { font-size: 11px; color: var(--muted); text-align: right; min-width: 0; line-height: 1.4; }
+.datechip select {
+  max-width: 100%; margin-bottom: 3px; padding: 4px 6px;
+  font: inherit; font-size: 12px; color: var(--ink);
+  background: #1c1c24; border: 1px solid rgba(255,255,255,.22); border-radius: 8px;
+  cursor: pointer; color-scheme: dark;
+}
+.datechip option { background: #1c1c24; color: #f4f4f5; }
 .stories {
   display: flex; gap: 14px; overflow-x: auto; padding: 16px 14px 12px;
   scrollbar-width: none;
@@ -139,10 +148,8 @@ a { color: inherit; }
   width: 28px; height: 28px; border: 0; background: transparent; color: #fff; cursor: pointer; padding: 0;
 }
 .icon-btn svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; }
-.icon-btn.liked svg { fill: #ff2d78; stroke: #ff2d78; }
 .spacer { flex: 1; }
-.meta { padding: 8px 14px 0; font-size: 14px; font-weight: 700; }
-.caption { padding: 8px 14px; font-size: 14px; line-height: 1.5; color: #e4e4e7; }
+.caption { padding: 10px 14px 8px; font-size: 14px; line-height: 1.5; color: #e4e4e7; }
 .caption b { margin-right: 6px; color: #fff; }
 .impact {
   margin: 0 14px 12px; padding: 12px 12px 10px; border-radius: 16px;
@@ -166,8 +173,6 @@ a { color: inherit; }
 }
 """
 
-HEART = '<svg viewBox="0 0 24 24"><path d="M12 21s-7.2-4.4-9.3-8.2C.8 9.6 2.4 6 6.1 6c2 0 3.4 1.1 3.9 2.2C10.5 7.1 11.9 6 13.9 6 17.6 6 19.2 9.6 21.3 12.8 19.2 16.6 12 21 12 21z"/></svg>'
-CHAT = '<svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-8.5 8.5H7l-4 3v-4.2A8.5 8.5 0 1 1 21 12z"/></svg>'
 SHARE = '<svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg>'
 SAVE = '<svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg>'
 
@@ -187,7 +192,44 @@ def load_narration(day: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def render_feed(digest: dict) -> str:
+DAY_PAGE = "????-??-??.html"
+PICKER = re.compile(r'(<select id="date-picker"[^>]*>).*?(</select>)', re.S)
+
+
+def available_days(current: str) -> list[str]:
+    # On GitHub Actions, earlier pages sit in the repository root and public/ starts empty.
+    days = {current}
+    for folder in (PUBLIC_DIR, ROOT):
+        days.update(path.stem for path in folder.glob(DAY_PAGE))
+    return sorted(days, reverse=True)
+
+
+def date_options(days: list[str], current: str) -> str:
+    return "".join(
+        f'<option value="{esc(day)}.html"{" selected" if day == current else ""}>'
+        f'{datetime.strptime(day, "%Y-%m-%d").strftime("%a, %d %b %Y")}</option>'
+        for day in days
+    )
+
+
+def refresh_picker(day: str, days: list[str]) -> None:
+    """Keep the date list on earlier pages up to date."""
+    target = PUBLIC_DIR / f"{day}.html"
+    source = target if target.exists() else ROOT / f"{day}.html"
+    page = source.read_text(encoding="utf-8")
+    if PICKER.search(page):
+        options = date_options(days, day)
+        updated = PICKER.sub(lambda m: m.group(1) + options + m.group(2), page, count=1)
+    elif digest_path(day).exists():
+        updated = render_feed(load_digest(day), days)
+    else:
+        return
+    if updated != page:
+        target.write_text(updated, encoding="utf-8")
+
+
+def render_feed(digest: dict, days: list[str] | None = None) -> str:
+    days = days or available_days(digest["date"])
     stories = digest["stories"]
     narration = load_narration(digest["date"])
     narration_json = json.dumps(narration, ensure_ascii=False).replace("<", "\\u003c")
@@ -237,13 +279,10 @@ def render_feed(digest: dict) -> str:
                 <h2>{esc(story['title'])}</h2>
               </div>
               <div class="actions">
-                <button class="icon-btn like" aria-label="Like">{HEART}</button>
-                <button class="icon-btn" aria-label="Comment">{CHAT}</button>
                 <button class="icon-btn" aria-label="Share">{SHARE}</button>
                 <span class="spacer"></span>
                 <button class="icon-btn" aria-label="Save">{SAVE}</button>
               </div>
-              <div class="meta">{esc(story['likes'])} likes · {esc(story['comments'])} comments</div>
               <div class="caption"><b>{esc(story['handle'])}</b>{esc(story['summary'])}</div>
               <div class="impact">
                 <strong>Why it matters · impact {score}</strong>
@@ -269,7 +308,7 @@ def render_feed(digest: dict) -> str:
     <div class="phone">
       <header class="topbar">
         <div class="brand">AI <span>Updates</span></div>
-        <div class="datechip">{esc(pretty_date(digest['date']))}<br>Yesterday’s briefing</div>
+        <div class="datechip"><select id="date-picker" aria-label="Choose briefing date">{date_options(days, digest['date'])}</select><br>Yesterday’s briefing</div>
       </header>
       <section class="narrator">
         <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
@@ -350,8 +389,6 @@ def render_feed(digest: dict) -> str:
         first?.scrollIntoView({{ behavior: 'smooth', block: 'start' }});
       }}
     }}));
-    document.querySelectorAll('.like').forEach(btn => btn.addEventListener('click', () => btn.classList.toggle('liked')));
-
     function visibleStories() {{
       const byId = Object.fromEntries((NARRATION.stories || []).map(item => [item.id, item]));
       return [...posts]
@@ -506,6 +543,17 @@ def render_feed(digest: dict) -> str:
       playNext(token);
     }}
 
+    const picker = document.getElementById('date-picker');
+    picker?.addEventListener('change', () => {{
+      stopListening();
+      window.location.href = picker.value;
+    }});
+    // Browsers can restore the old choice when coming back to this page.
+    window.addEventListener('pageshow', () => {{
+      const current = picker?.querySelector('option[selected]');
+      if (current) picker.value = current.value;
+    }});
+
     document.getElementById('listen')?.addEventListener('click', () => startListening(false));
     document.getElementById('listen-hi')?.addEventListener('click', () => startListening(true));
     document.getElementById('stop-listen')?.addEventListener('click', stopListening);
@@ -516,19 +564,46 @@ def render_feed(digest: dict) -> str:
 
 
 def render_email(digest: dict, page_url: str) -> str:
+    date_label = pretty_date(digest["date"])
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Updates · {esc(digest['date'])}</title>
+  <title>AI Updates · {esc(date_label)}</title>
 </head>
-<body style="margin:0;padding:24px;font-family:Arial,Helvetica,sans-serif;background:#ffffff;color:#111111;">
-  <p style="font-size:16px;line-height:1.5;margin:0 0 12px;">Hi Akshat Jain,</p>
-  <p style="font-size:16px;line-height:1.5;margin:0 0 12px;">These are today's AI updates. Have a great day.</p>
-  <p style="font-size:16px;line-height:1.5;margin:0;">
-    <a href="{esc(page_url)}" style="color:#c2185b;font-weight:700;">Open today's AI updates</a>
-  </p>
+<body style="margin:0;padding:0;background:#f4f4f5;font-family:Arial,Helvetica,sans-serif;color:#18181b;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f4f5;padding:32px 16px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border:1px solid #e4e4e7;">
+          <tr>
+            <td style="padding:28px 28px 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#71717a;">AI Updates</td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 20px;font-size:22px;line-height:1.3;font-weight:700;">Yesterday's briefing</td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 8px;font-size:15px;line-height:1.6;color:#52525b;">{esc(date_label)}</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 28px 12px;font-size:16px;line-height:1.6;">Hi Akshat Jain,</td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 22px;font-size:16px;line-height:1.6;">Your AI briefing is ready. Please use the hyperlink below to open the updates page.</td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 22px;font-size:16px;line-height:1.6;">
+              <a href="{esc(page_url)}" style="color:#1a73e8;font-weight:700;text-decoration:underline;">Open the briefing</a>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:0 28px 28px;font-size:16px;line-height:1.6;">Have a great day.</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
 </body>
 </html>
 """
@@ -568,9 +643,12 @@ def write_issue(day: str) -> tuple[Path, Path]:
     PUBLIC_DIR.mkdir(parents=True, exist_ok=True)
     feed_path = PUBLIC_DIR / f"{day}.html"
     email_path = PUBLIC_DIR / f"{day}-email.html"
-    feed_path.write_text(render_feed(digest), encoding="utf-8")
+    days = available_days(day)
+    feed_path.write_text(render_feed(digest, days), encoding="utf-8")
     email_path.write_text(render_email(digest, f"{day}.html"), encoding="utf-8")
-    days = sorted((p.stem for p in PUBLIC_DIR.glob("????-??-??.html")), reverse=True)
+    for other in days:
+        if other != day:
+            refresh_picker(other, days)
     (PUBLIC_DIR / "index.html").write_text(render_index(days), encoding="utf-8")
     return feed_path, email_path
 

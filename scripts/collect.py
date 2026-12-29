@@ -1,21 +1,45 @@
 from __future__ import annotations
 
+import gzip
 import html
 import re
 import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import date, datetime, timezone
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import load_digest, save_digest, yesterday
+from summarize import (
+    clean_feed_text,
+    strip_html,
+    fetch_article,
+    fragment_paragraphs,
+    is_real_summary,
+    normalize,
+    overlap,
+    resolve_link,
+    summarize,
+    words,
+)
 
 USER_AGENT = "AIUpdatesDigest/1.0 (personal daily briefing)"
 STORY_LIMIT = 32
+PER_SOURCE_LIMIT = 5
+BATCH_SIZE = 24
+MAX_CANDIDATES = 128
+# Stock tips and similar filler.
+LOW_VALUE = re.compile(
+    r"\b(\d+ (best |top |under-the-radar )?(ai )?stocks|stocks? to (buy|watch)|should you buy|buy now|"
+    r"price prediction|sponsored|horoscope|coupon|promo code)\b",
+    re.I,
+)
 
 FEEDS = [
     "https://news.google.com/rss/search?q=artificial+intelligence+when:1d&hl=en-US&gl=US&ceid=US:en",
@@ -42,7 +66,53 @@ FEEDS = [
     "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "https://blogs.nvidia.com/feed/",
     "https://github.blog/feed/",
+    "https://arstechnica.com/ai/feed/",
+    "https://www.wired.com/feed/tag/ai/latest/rss",
+    "https://the-decoder.com/feed/",
+    "https://www.marktechpost.com/feed/",
+    "https://siliconangle.com/category/ai/feed/",
+    "https://www.theregister.com/software/ai_ml/headlines.atom",
+    "https://aws.amazon.com/blogs/machine-learning/feed/",
+    "https://www.microsoft.com/en-us/research/feed/",
+    "https://blogs.microsoft.com/feed/",
+    "https://research.google/blog/rss/",
+    "https://developer.nvidia.com/blog/feed",
+    "https://machinelearning.apple.com/rss.xml",
+    "https://www.aboutamazon.com/news/rss",
+    "https://blog.cloudflare.com/tag/ai/rss/",
+    "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+    "https://www.tomshardware.com/feeds/tag/artificial-intelligence",
+    "https://decrypt.co/feed",
+    "https://www.unite.ai/feed/",
+    "https://www.latent.space/feed",
+    "https://importai.substack.com/feed",
+    "https://www.interconnects.ai/feed",
+    "https://simonwillison.net/atom/everything/",
+    "https://analyticsindiamag.com/feed/",
+    "https://restofworld.org/feed/latest/",
+    "https://www.semafor.com/rss.xml",
+    "https://www.scmp.com/rss/36/feed",
+    "https://www.teslarati.com/feed/",
+    "https://spacenews.com/feed/",
+    "https://www.engadget.com/rss.xml",
+    "https://www.techmeme.com/feed.xml",
 ]
+
+# Feeds from these hosts are always about AI, even when the headline doesn't say so.
+AI_ONLY_HOSTS = {
+    "openai.com": "OpenAI",
+    "deepmind.google": "Google DeepMind",
+    "huggingface.co": "Hugging Face",
+    "research.google": "Google",
+    "blog.google": "Google",
+    "developer.nvidia.com": "NVIDIA",
+    "machinelearning.apple.com": "Apple",
+    "aws.amazon.com": "Amazon",
+}
+
+# General news feeds, where a passing mention of AI isn't enough.
+GENERAL_HOSTS = {"decrypt.co", "semafor.com", "scmp.com", "engadget.com", "teslarati.com", "spacenews.com"}
 
 COMPANY_HINTS = [
     ("OpenAI", "openai", "OA", "#10a37f", "#d8f3ea"),
@@ -66,6 +136,7 @@ COMPANY_HINTS = [
     ("DeepSeek", "deepseek", "DS", "#4d6bfe", "#dce3ff"),
     ("Hugging Face", "huggingface", "HF", "#ffd21e", "#3a3410"),
     ("Amazon", "amazon", "AM", "#ff9900", "#3a2808"),
+    ("AWS", "amazon", "AM", "#ff9900", "#3a2808"),
     ("Apple", "apple", "AP", "#a2aaad", "#2a2a2a"),
     ("Cursor", "cursor", "CU", "#f4f4f5", "#2a2a2a"),
     ("GitHub", "github", "GH", "#ffffff", "#2a2a2a"),
@@ -105,32 +176,49 @@ AI_TERMS = (
 def fetch(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=25) as response:
-        return response.read()
+        body = response.read()
+    return gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body
+
+
+def raw_of(node: ET.Element | None) -> str:
+    if node is None:
+        return ""
+    if len(node):
+        return ET.tostring(node, encoding="unicode", method="html")
+    return node.text or ""
 
 
 def text_of(node: ET.Element | None) -> str:
-    if node is None or node.text is None:
-        return ""
-    return html.unescape(re.sub(r"<[^>]+>", " ", node.text)).strip()
+    return html.unescape(re.sub(r"<[^>]+>", " ", raw_of(node))).strip()
 
 
 def parse_feed(xml_bytes: bytes) -> list[dict]:
     root = ET.fromstring(xml_bytes)
     items = []
     for item in root.findall(".//item"):
-        title = text_of(item.find("title"))
-        link = text_of(item.find("link"))
-        summary = text_of(item.find("description"))
-        published = text_of(item.find("pubDate"))
-        items.append({"title": title, "link": link, "summary": summary, "published": published})
+        items.append(
+            {
+                "title": text_of(item.find("title")),
+                "link": text_of(item.find("link")),
+                "summary": strip_html(raw_of(item.find("description"))),
+                "content": raw_of(item.find("{http://purl.org/rss/1.0/modules/content/}encoded")),
+                "source": text_of(item.find("source")),
+                "published": text_of(item.find("pubDate")) or text_of(item.find("{http://purl.org/dc/elements/1.1/}date")),
+            }
+        )
     ns = {"atom": "http://www.w3.org/2005/Atom"}
     for entry in root.findall(".//atom:entry", ns):
-        title = text_of(entry.find("atom:title", ns))
         link_el = entry.find("atom:link", ns)
-        link = link_el.get("href") if link_el is not None else ""
-        summary = text_of(entry.find("atom:summary", ns) or entry.find("atom:content", ns))
-        published = text_of(entry.find("atom:updated", ns) or entry.find("atom:published", ns))
-        items.append({"title": title, "link": link, "summary": summary, "published": published})
+        items.append(
+            {
+                "title": text_of(entry.find("atom:title", ns)),
+                "link": (link_el.get("href") or "") if link_el is not None else "",
+                "summary": strip_html(raw_of(entry.find("atom:summary", ns))),
+                "content": raw_of(entry.find("atom:content", ns)),
+                "source": "",
+                "published": text_of(entry.find("atom:published", ns)) or text_of(entry.find("atom:updated", ns)),
+            }
+        )
     return items
 
 
@@ -177,8 +265,9 @@ def is_ai_story(title: str, summary: str) -> bool:
 def classify(title: str, summary: str) -> tuple[str, str, str, str, str]:
     blob = f"{title} {summary}"
     for name, handle, avatar, color, accent in COMPANY_HINTS:
-        if name.lower() in blob.lower():
-            return name if name not in {"Claude", "Gemini", "Grok", "Copilot", "Nvidia"} else {
+        if re.search(rf"\b{re.escape(name)}", blob, re.I):
+            return name if name not in {"Claude", "Gemini", "Grok", "Copilot", "Nvidia", "AWS"} else {
+                "AWS": "Amazon",
                 "Claude": "Anthropic",
                 "Gemini": "Google",
                 "Grok": "xAI",
@@ -229,60 +318,208 @@ def story_id(title: str, used: set[str]) -> str:
     return candidate
 
 
-def collect(day: date) -> dict:
-    seen: set[str] = set()
-    used_ids: set[str] = set()
-    stories: list[dict] = []
-    for feed in FEEDS:
+def host_of(url: str) -> str:
+    return (urllib.parse.urlparse(url).hostname or "").removeprefix("www.")
+
+
+def feed_for_day(feed: str, day: date) -> str:
+    """Widen the Google News window when rebuilding an older day."""
+    age = (datetime.now(timezone.utc).date() - day).days
+    if "news.google.com" in feed and age > 1:
+        window = f"after:{day - timedelta(days=1)}+before:{day + timedelta(days=1)}"
+        return feed.replace("when:1d", window)
+    return feed
+
+
+def load_feed(feed: str) -> list[dict]:
+    for attempt in range(2):
         try:
-            items = parse_feed(fetch(feed))
-        except Exception:
-            continue
+            return parse_feed(fetch(feed))
+        except Exception as exc:
+            if attempt or not isinstance(exc, ET.ParseError):
+                print(f"Skipped feed {feed}: {exc}")
+                break
+    return []
+
+
+def same_story(a: str, b: str) -> bool:
+    shared = len(words(a) & words(b))
+    return shared >= 3 and overlap(a, b) >= 0.5
+
+
+def same_coverage(a: dict, b: dict) -> bool:
+    """Catch differently worded headlines about the same event."""
+    wa = {w[:6] for w in words(f"{a['title']} {a['final_summary']}")}
+    wb = {w[:6] for w in words(f"{b['title']} {b['final_summary']}")}
+    shared = len(wa & wb)
+    ratio = shared / max(min(len(wa), len(wb)), 1)
+    if shared >= 8 and ratio >= 0.3:
+        return True
+    company = classify(a["title"], "")[1]
+    same_company = company != "aiupdates" and company == classify(b["title"], "")[1]
+    return same_company and shared >= 7 and ratio >= 0.21
+
+
+def company_for(item: dict) -> tuple[str, str, str, str, str]:
+    found = classify(item["owner"] or item["title"], "")
+    if found[0] != "AI Industry":
+        return found
+    # Only assign a company from the summary when the story keeps coming back to it.
+    mentions: Counter[str] = Counter()
+    for name, handle, *_ in COMPANY_HINTS:
+        mentions[handle] += len(re.findall(rf"\b{re.escape(name)}\b", item["final_summary"], re.I))
+    handle, count = mentions.most_common(1)[0]
+    if count >= 2:
+        return classify(next(name for name, h, *_ in COMPANY_HINTS if h == handle), "")
+    return found
+
+
+def gather(day: date) -> list[dict]:
+    seen: set[str] = set()
+    candidates: list[dict] = []
+    with ThreadPoolExecutor(6) as pool:
+        feeds = list(pool.map(load_feed, [feed_for_day(feed, day) for feed in FEEDS]))
+    for feed, items in zip(FEEDS, feeds):
+        host = host_of(feed)
+        aggregated = host == "news.google.com"
         for item in items:
-            title = clean_title(item["title"])
+            raw_title = normalize(item["title"])
+            suffix = f" - {normalize(item['source'])}"
+            if item["source"] and raw_title.endswith(suffix):
+                title = raw_title[: -len(suffix)].strip()
+            else:
+                title = clean_title(raw_title) if aggregated else raw_title
             key = title_key(title)
-            if not title or key in seen:
+            if not title or key in seen or not on_day(item["published"], day):
                 continue
-            if not on_day(item["published"], day):
+            if LOW_VALUE.search(title):
                 continue
-            if not is_ai_story(title, item["summary"]):
+            # Google News only repeats the headline and publisher in its description.
+            lede = "" if aggregated else clean_feed_text(item["summary"])
+            if not is_real_summary(title, lede):
+                lede = ""
+            if host not in AI_ONLY_HOSTS and not is_ai_story(title, lede):
+                continue
+            if host in GENERAL_HOSTS and not is_ai_story(title, ""):
                 continue
             seen.add(key)
-            company, handle, avatar, color, accent = classify(title, item["summary"])
-            summary = (item["summary"][:420] or title).strip()
             parsed = parse_published(item["published"])
-            stories.append(
+            candidates.append(
                 {
-                    "id": story_id(title, used_ids),
-                    "company": company,
-                    "handle": handle,
-                    "avatar": avatar,
-                    "color": color,
-                    "accent": accent,
-                    "category": category_for(title, item["summary"]),
-                    "verified": "Collected from public feeds",
-                    "title": title[:140],
-                    "summary": summary,
-                    "impact": impact_for(title, company),
-                    "impact_score": 72,
-                    "likes": "—",
-                    "comments": "—",
-                    "source_label": urllib.parse.urlparse(item["link"]).netloc or "source",
-                    "source_url": item["link"] or feed,
-                    "published": parsed.isoformat() if parsed else "",
+                    **item,
+                    "title": title,
+                    "lede": lede,
+                    "feed": feed,
+                    "aggregated": aggregated,
+                    "owner": AI_ONLY_HOSTS.get(host, ""),
+                    "time": parsed.timestamp() if parsed else 0.0,
                 }
             )
 
-    stories.sort(key=lambda story: story.get("published") or "", reverse=True)
-    stories = stories[:STORY_LIMIT]
-    for story in stories:
-        story.pop("published", None)
+    # Stories covered by several outlets matter more.
+    for item in candidates:
+        item["coverage"] = sum(1 for other in candidates if other is not item and same_story(item["title"], other["title"]))
+
+    def priority(item: dict) -> tuple:
+        known = classify(item["title"], "")[0] != "AI Industry" or bool(item["owner"])
+        return (not item["aggregated"], min(item["coverage"], 4) + (2 if known else 0), item["time"])
+
+    candidates.sort(key=priority, reverse=True)
+
+    picked: list[dict] = []
+    per_source: Counter[str] = Counter()
+    for item in candidates:
+        source = item["source"] if item["aggregated"] else host_of(item["feed"])
+        if per_source[source] >= PER_SOURCE_LIMIT + 2:
+            continue
+        if any(same_story(item["title"], other["title"]) for other in picked):
+            continue
+        per_source[source] += 1
+        picked.append(item)
+        if len(picked) >= MAX_CANDIDATES:
+            break
+
+    # Mix both kinds of source so publisher feeds don't crowd out wider coverage.
+    direct = [item for item in picked if not item["aggregated"]]
+    search = [item for item in picked if item["aggregated"]]
+    mixed: list[dict] = []
+    while direct or search:
+        mixed += direct[:2] + search[:1]
+        direct, search = direct[2:], search[1:]
+    return mixed
+
+
+def enrich(item: dict) -> dict | None:
+    """Attach a real summary and a direct link, or drop the story."""
+    try:
+        title, lede = item["title"], item["lede"]
+        url = resolve_link(item["link"]) if item["link"] else ""
+        paragraphs = fragment_paragraphs(item["content"])
+        if url and sum(len(p) for p in paragraphs) < 600:
+            description, fetched = fetch_article(url)
+            if fetched:
+                paragraphs = fetched
+            if not lede and is_real_summary(title, description):
+                lede = description
+        summary = summarize(title, lede, paragraphs)
+        if not summary:
+            return None
+        return {**item, "url": url or item["link"] or item["feed"], "final_summary": summary}
+    except Exception as exc:
+        print(f"Skipped story {item['title'][:60]}: {exc}")
+        return None
+
+
+def collect(day: date) -> dict:
+    used_ids: set[str] = set()
+    stories: list[dict] = []
+    chosen: list[dict] = []
+    per_source: Counter[str] = Counter()
+    candidates = gather(day)
+
+    with ThreadPoolExecutor(12) as pool:
+        for start in range(0, len(candidates), BATCH_SIZE):
+            for item in pool.map(enrich, candidates[start : start + BATCH_SIZE]):
+                if item is None or len(chosen) >= STORY_LIMIT:
+                    continue
+                host = host_of(item["url"])
+                if per_source[host] >= PER_SOURCE_LIMIT or any(same_coverage(item, o) for o in chosen):
+                    continue
+                per_source[host] += 1
+                chosen.append(item)
+            if len(chosen) >= STORY_LIMIT:
+                break
+
+    chosen.sort(key=lambda item: item["time"], reverse=True)
+    for item in chosen:
+        title, summary = item["title"], item["final_summary"]
+        company, handle, avatar, color, accent = company_for(item)
+        stories.append(
+            {
+                "id": story_id(title, used_ids),
+                "company": company,
+                "handle": handle,
+                "avatar": avatar,
+                "color": color,
+                "accent": accent,
+                "category": category_for(title, summary),
+                "verified": "Collected from public feeds",
+                "title": title[:140],
+                "summary": summary,
+                "impact": impact_for(title, company),
+                "impact_score": 72,
+                "likes": "—",
+                "comments": "—",
+                "source_label": host_of(item["url"]) or item["source"] or "source",
+                "source_url": item["url"],
+            }
+        )
 
     if not stories:
         raise RuntimeError(f"No stories collected for {day.isoformat()}")
 
     headline = stories[0]["title"]
-    teaser = " ".join(story["title"] for story in stories[:4])
+    teaser = " · ".join(story["title"] for story in stories[:4])
     return {
         "date": day.isoformat(),
         "weekday": day.strftime("%A"),
