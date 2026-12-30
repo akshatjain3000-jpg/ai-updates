@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-29",
+  "name": "Neha",
+  "voice": "en-IN-NeerjaNeural",
+  "voice_hi": "hi-IN-SwaraNeural",
+  "stories": [
+    {
+      "id": "anthropic-removed-device-check-code-from-claude",
+      "handle": "anthropic",
+      "category": "Models",
+      "text": "Anthropic. Anthropic Removed Device-Check Code from Claude Desktop After December Test Anthropic says the desktop experiment ran for a short span in mid-December and covered less than 10% of personal Free, Pro, Max, and Ultra accounts, with Team and Enterprise plans excluded; the company noted that a person signing in to a personal account from an employer-owned machine could still have been included. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक ने दिसंबर टेस्ट के बाद क्लाउड डेस्कटॉप से ​​डिवाइस-चेक कोड हटा दिया। एंथ्रोपिक का कहना है कि डेस्कटॉप प्रयोग दिसंबर के मध्य में थोड़े समय के लिए चला और टीम और एंटरप्राइज़ योजनाओं को छोड़कर व्यक्तिगत फ्री, प्रो, मैक्स और अल्ट्रा खातों के 10% से कम को कवर किया गया; कंपनी ने नोट किया कि नियोक्ता के स्वामित्व वाली मशीन से व्यक्तिगत खाते में साइन इन करने वाले व्यक्ति को अभी भी शामिल किया जा सकता है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/anthropic-removed-device-check-code-from-claude.mp3",
+      "audio_hi": "audio/2026-12-29/anthropic-removed-device-check-code-from-claude-hi.mp3"
+    },
+    {
+      "id": "we-dug-we-pestered-we-published-our-favorite-sco",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. We dug, we pestered, we published: our favorite scoops of 2026 Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। हमने खोदा, हमने परेशान किया, हमने प्रकाशित किया: 2026 के हमारे पसंदीदा स्कूप नीचे हमारे कुछ पसंदीदा की सूची दी गई है जिसमें साइबर सुरक्षा और रक्षा, एआई, ईवी और स्वायत्त वाहन, उद्यम पूंजी और जलवायु तकनीक शामिल हैं। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/we-dug-we-pestered-we-published-our-favorite-sco.mp3",
+      "audio_hi": "audio/2026-12-29/we-dug-we-pestered-we-published-our-favorite-sco-hi.mp3"
+    },
+    {
+      "id": "anthropic-shuts-down-claude-tracking-tool-after",
+      "handle": "anthropic",
+      "category": "Policy",
+      "text": "Anthropic. Anthropic shuts down Claude tracking tool after users cancel subscriptions Anthropic has pulled Umber Finch, a hidden tool in Claude’s desktop apps that scanned users’ computers, after a privacy backlash and subscription cancellations. Anthropic’s Addy Osmani confirmed the code was being run as a test “on some Claude Desktop accounts” to help the company “catch account farms and people who resell access to Claude, which is against our policy.” Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। उपयोगकर्ताओं द्वारा सदस्यता रद्द करने के बाद एंथ्रोपिक ने क्लाउड ट्रैकिंग टूल को बंद कर दिया। गोपनीयता प्रतिक्रिया और सदस्यता रद्द होने के बाद, एंथ्रोपिक ने क्लाउड के डेस्कटॉप ऐप्स में एक छिपे हुए टूल उम्बर फिंच को हटा दिया है, जो उपयोगकर्ताओं के कंप्यूटर को स्कैन करता है। एंथ्रोपिक के एडी उस्मानी ने पुष्टि की कि कोड को \"कुछ क्लाउड डेस्कटॉप खातों पर\" एक परीक्षण के रूप में चलाया जा रहा था ताकि कंपनी को \"खाता फार्म और क्लाउड तक पहुंच को फिर से बेचने वाले लोगों को पकड़ने में मदद मिल सके, जो हमारी नीति के खिलाफ है।\" यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/anthropic-shuts-down-claude-tracking-tool-after.mp3",
+      "audio_hi": "audio/2026-12-29/anthropic-shuts-down-claude-tracking-tool-after-hi.mp3"
+    },
+    {
+      "id": "meta-ai-chief-says-humans-are-so-stupid-in-leake",
+      "handle": "metaai",
+      "category": "Tools",
+      "text": "Meta. Meta AI chief says 'humans are so stupid' in leaked comments Meta's Chief AI Officer Alexandr Wang is apparently among the AI executives who believe AI will replace human workers, who he described as \"stupid\" and \"retards.\" Wang's comments were reported by The New York Times, which got a hold of a leaked audio from an event the Meta executive spoke at earlier this year. Why it matters. This development from Meta can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मेटा. लीक हुई टिप्पणियों में मेटा एआई प्रमुख का कहना है कि 'मनुष्य बहुत मूर्ख हैं' मेटा के मुख्य एआई अधिकारी एलेक्जेंडर वांग स्पष्ट रूप से उन एआई अधिकारियों में से हैं जो मानते हैं कि एआई मानव श्रमिकों की जगह ले लेगा, जिन्हें उन्होंने \"बेवकूफ\" और \"मंदबुद्धि\" बताया। वांग की टिप्पणियों को न्यूयॉर्क टाइम्स ने रिपोर्ट किया था, जिसमें इस साल की शुरुआत में मेटा एक्जीक्यूटिव द्वारा बोले गए एक कार्यक्रम से लीक हुआ ऑडियो मिला था। यह क्यों मायने रखती है। मेटा का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/meta-ai-chief-says-humans-are-so-stupid-in-leake.mp3",
+      "audio_hi": "audio/2026-12-29/meta-ai-chief-says-humans-are-so-stupid-in-leake-hi.mp3"
+    },
+    {
+      "id": "google-says-some-gemini-code-stolen",
+      "handle": "googledeepmind",
+      "category": "Safety",
+      "text": "Google. Google says some Gemini code stolen Google said Tuesday that hackers stole code from two of its Gemini AI models, marking an extraordinary instance of a leading technology firm suffering a significant cyber breach. One expert suggested hacks at leading AI labs could be more prevalent than currently known, given that “Google’s excellence at security means they might be more likely to detect a leak like this.” Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। Google का कहना है कि कुछ जेमिनी कोड चोरी हो गए हैं Google ने मंगलवार को कहा कि हैकर्स ने उसके दो जेमिनी एआई मॉडल से कोड चुरा लिया है, जो एक प्रमुख प्रौद्योगिकी फर्म के महत्वपूर्ण साइबर उल्लंघन का एक असाधारण उदाहरण है। एक विशेषज्ञ ने सुझाव दिया कि अग्रणी एआई प्रयोगशालाओं में हैक वर्तमान में ज्ञात से अधिक प्रचलित हो सकते हैं, यह देखते हुए कि \"सुरक्षा में Google की उत्कृष्टता का मतलब है कि वे इस तरह के रिसाव का पता लगाने की अधिक संभावना रखते हैं।\" यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/google-says-some-gemini-code-stolen.mp3",
+      "audio_hi": "audio/2026-12-29/google-says-some-gemini-code-stolen-hi.mp3"
+    },
+    {
+      "id": "us-university-pushes-ai-first-education",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. US university pushes ‘AI-first’ education Ohio State University has pivoted to “AI-first” education, embedding the technology in curricula and classrooms in what could be the largest experiment of its kind in the US. While some professors and students have expressed discomfort with the scale of AI use, others extolled it as a study tool: “It has democratized getting good grades,” one student told The Wall Street Journal. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। अमेरिकी विश्वविद्यालय ने 'एआई-प्रथम' शिक्षा को आगे बढ़ाया है ओहियो स्टेट यूनिवर्सिटी ने \"एआई-प्रथम\" शिक्षा पर ध्यान केंद्रित किया है, जिसमें पाठ्यक्रम और कक्षाओं में प्रौद्योगिकी को शामिल किया गया है जो कि अमेरिका में अपनी तरह का सबसे बड़ा प्रयोग हो सकता है। जबकि कुछ प्रोफेसरों और छात्रों ने एआई के उपयोग के पैमाने पर असुविधा व्यक्त की है, दूसरों ने इसे एक अध्ययन उपकरण के रूप में सराहा है: \"इसने अच्छे ग्रेड प्राप्त करने का लोकतंत्रीकरण किया है,\" एक छात्र ने द वॉल स्ट्रीट जर्नल को बताया। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/us-university-pushes-ai-first-education.mp3",
+      "audio_hi": "audio/2026-12-29/us-university-pushes-ai-first-education-hi.mp3"
+    },
+    {
+      "id": "australian-writer-who-won-multiple-literary-priz",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns. An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। अपने पहले वर्ष में कई साहित्यिक पुरस्कार जीतने वाले ऑस्ट्रेलियाई लेखक ने जेनरेटिव एआई के थोक उपयोग का आरोप लगाया, कैलम ग्रेव्स, जिन्होंने 2026 में कम से कम आठ पुरस्कार जीते, ने जेनरेटिव एआई का उपयोग करने से इनकार किया है, लेकिन कुछ पुरस्कार देने वालों का अब कहना है कि उन्हें गंभीर चिंताएं हैं। एक ऑस्ट्रेलियाई लेखक पर एआई-जनित कविता और गद्य के साथ स्थानीय और अंतरराष्ट्रीय साहित्यिक पुरस्कार जीतने का आरोप लगाया गया है, जिसमें 15,000 डॉलर मूल्य का पुरस्कार और जेन ऑस्टेन के वंशजों द्वारा संचालित दूसरा पुरस्कार शामिल है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/australian-writer-who-won-multiple-literary-priz.mp3",
+      "audio_hi": "audio/2026-12-29/australian-writer-who-won-multiple-literary-priz-hi.mp3"
+    },
+    {
+      "id": "muddled-middle-the-us-ai-chip-dilemma-restrict",
+      "handle": "aiupdates",
+      "category": "Hardware",
+      "text": "AI Industry. ‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it? When US President Donald Trump and President Xi Jinping met at the G20 summit in Florida earlier this month, their public displays of warmth were unmistakable. At the morning plenary, Trump yielded the floor to Xi, calling him “a friend of mine” who was “respected by everybody, especially me”. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। 'उलझा हुआ मध्य': अमेरिकी एआई चिप दुविधा - चीन की वृद्धि को रोकें या उसे बेचते रहें? जब अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प और राष्ट्रपति शी जिनपिंग इस महीने की शुरुआत में फ्लोरिडा में जी20 शिखर सम्मेलन में मिले, तो उनकी गर्मजोशी का सार्वजनिक प्रदर्शन अचूक था। सुबह की पूर्ण बैठक में, ट्रम्प ने शी को \"मेरा एक मित्र\" कहा, जिसका \"हर कोई सम्मान करता था, विशेषकर मैं\" कहकर उनका स्वागत किया। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-29/muddled-middle-the-us-ai-chip-dilemma-restrict.mp3",
+      "audio_hi": "audio/2026-12-29/muddled-middle-the-us-ai-chip-dilemma-restrict-hi.mp3"
+    },
+    {
+      "id": "google-adds-encryption-safeguards-to-gemini-ai-m",
+      "handle": "googledeepmind",
+      "category": "Safety",
+      "text": "Google. Google Adds Encryption Safeguards to Gemini AI Models Amid Cybersecurity Fears Overview Google introduces cryptography safeguards in Gemini to prevent AI-assisted attacks against widely used encryption systems. New restrictions target attempts to weaken the mathematical foundations that protect sensitive digital communications and transactions. Developers and researchers retain access to Gemini for defensive cybersecurity and legitimate cryptography research. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। साइबर सुरक्षा की आशंकाओं के बीच Google ने जेमिनी AI मॉडल में एन्क्रिप्शन सुरक्षा उपाय जोड़े हैं। अवलोकन Google ने व्यापक रूप से उपयोग किए जाने वाले एन्क्रिप्शन सिस्टम के खिलाफ AI-सहायता वाले हमलों को रोकने के लिए जेमिनी में क्रिप्टोग्राफी सुरक्षा उपाय पेश किए हैं। नए प्रतिबंध संवेदनशील डिजिटल संचार और लेनदेन की रक्षा करने वाली गणितीय नींव को कमजोर करने के प्रयासों को लक्षित करते हैं। डेवलपर्स और शोधकर्ता रक्षात्मक साइबर सुरक्षा और वैध क्रिप्टोग्राफी अनुसंधान के लिए जेमिनी तक पहुंच बनाए रखते हैं। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/google-adds-encryption-safeguards-to-gemini-ai-m.mp3",
+      "audio_hi": "audio/2026-12-29/google-adds-encryption-safeguards-to-gemini-ai-m-hi.mp3"
+    },
+    {
+      "id": "datasette-video-advent-calendar-retrospective",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. Datasette video advent calendar retrospective From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. I made the exact same mistake with my 2026 advent calendar! Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। डेटासेट वीडियो आगमन कैलेंडर पूर्वव्यापी 1 से 25 दिसंबर तक मैंने एक छोटा दैनिक वीडियो प्रकाशित किया, जिसमें 2026 के दौरान टूल के डेटासेट पारिस्थितिकी तंत्र में जोड़े गए फीचर्स में से एक को दर्शाया गया है। मैंने इनमें से 22 वीडियो रिकॉर्ड किए और एलेक्स गार्सिया ने अन्य 3 बनाए। मैंने अपने 2026 आगमन कैलेंडर के साथ बिल्कुल वही गलती की! यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/datasette-video-advent-calendar-retrospective.mp3",
+      "audio_hi": "audio/2026-12-29/datasette-video-advent-calendar-retrospective-hi.mp3"
+    },
+    {
+      "id": "would-you-let-an-ai-agent-trade-without-asking-o",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes One in eight UK adults would let a personal AI agent invest for them without signing off on every trade, according to research published Tuesday by the Financial Conduct Authority, Britain’s financial regulator. The 12% figure comes from a scenario in which respondents imagined they had £100 to invest. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। क्या आप किसी एआई एजेंट को बिना पूछे व्यापार करने देंगे? ब्रिटेन के वित्तीय नियामक, फाइनेंशियल कंडक्ट अथॉरिटी द्वारा मंगलवार को प्रकाशित शोध के अनुसार, आठ ब्रितानियों में से एक हां कहता है, ब्रिटेन के आठ वयस्कों में से एक हर व्यापार पर हस्ताक्षर किए बिना एक व्यक्तिगत एआई एजेंट को उनके लिए निवेश करने देगा। 12% का आंकड़ा उस परिदृश्य से आता है जिसमें उत्तरदाताओं ने कल्पना की थी कि उनके पास निवेश करने के लिए £100 है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/would-you-let-an-ai-agent-trade-without-asking-o.mp3",
+      "audio_hi": "audio/2026-12-29/would-you-let-an-ai-agent-trade-without-asking-o-hi.mp3"
+    },
+    {
+      "id": "elon-musk-mark-zuckerberg-and-sam-altman-will-te",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety The CEOs of five leading AI companies will testify in Congress about AI safety on February 9. \"The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails,\" Pallone said in a statement. House members are also likely to try to pin down the CEOs on whether they will commit to supporting specific pieces of AI safety-related legislation. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एलोन मस्क, मार्क जुकरबर्ग और सैम अल्टमैन एआई सुरक्षा के बारे में कांग्रेस में गवाही देंगे। पांच प्रमुख एआई कंपनियों के सीईओ 9 फरवरी को एआई सुरक्षा के बारे में कांग्रेस में गवाही देंगे। पैलोन ने एक बयान में कहा, \"अमेरिकी लोग चाहते हैं कि कांग्रेस एआई के लिए सड़क के नियम स्थापित करे और हम मजबूत, लागू करने योग्य रेलिंग देने के लिए तैयार हैं।\" सदन के सदस्यों द्वारा सीईओ पर यह दबाव डालने की कोशिश करने की भी संभावना है कि क्या वे एआई सुरक्षा-संबंधी कानून के विशिष्ट टुकड़ों का समर्थन करने के लिए प्रतिबद्ध होंगे। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/elon-musk-mark-zuckerberg-and-sam-altman-will-te.mp3",
+      "audio_hi": "audio/2026-12-29/elon-musk-mark-zuckerberg-and-sam-altman-will-te-hi.mp3"
+    },
+    {
+      "id": "beyond-the-uk-1975-was-also-a-landmark-year-brie",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. Beyond the UK, 1975 was also a landmark year | Brief letters Helen McCarthy is right to highlight 1975 as a watershed year (The best year, 23 December), but wrong to focus so narrowly on Britain. I’m guessing Dave Schilling (How to stop New Year’s Eve from being the worst, 27 December) has never experienced a lovely Scottish Hogmanay with a delicious home-cooked dinner thrown in. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। यूके से परे, 1975 भी एक ऐतिहासिक वर्ष था | संक्षिप्त पत्र हेलेन मैक्कार्थी 1975 को एक महत्वपूर्ण वर्ष (सर्वश्रेष्ठ वर्ष, 23 दिसंबर) के रूप में उजागर करना सही है, लेकिन ब्रिटेन पर इतना संकीर्ण रूप से ध्यान केंद्रित करना गलत है। मैं अनुमान लगा रहा हूं कि डेव शिलिंग (नए साल की पूर्वसंध्या को सबसे खराब होने से कैसे रोकें, 27 दिसंबर) ने कभी भी स्वादिष्ट घर के बने रात्रिभोज के साथ एक सुंदर स्कॉटिश हॉगमैने का अनुभव नहीं किया है। यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/beyond-the-uk-1975-was-also-a-landmark-year-brie.mp3",
+      "audio_hi": "audio/2026-12-29/beyond-the-uk-1975-was-also-a-landmark-year-brie-hi.mp3"
+    },
+    {
+      "id": "sony-interactive-entertainment-notifies-users-of",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Sony Interactive Entertainment Notifies Users of AI Training Terms The policy took effect on September 29, 2026, and its listed privacy settings do not expressly include an AI-training opt-out. The global policy combines previous region-specific versions into a single document covering PlayStation services, with additional information where local laws require it. The AI provision sits within a broader data-collection framework. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। सोनी इंटरएक्टिव एंटरटेनमेंट उपयोगकर्ताओं को एआई प्रशिक्षण शर्तों के बारे में सूचित करता है नीति 29 सितंबर, 2026 को प्रभावी हुई, और इसकी सूचीबद्ध गोपनीयता सेटिंग्स में स्पष्ट रूप से एआई-प्रशिक्षण ऑप्ट-आउट शामिल नहीं है। वैश्विक नीति पिछले क्षेत्र-विशिष्ट संस्करणों को प्लेस्टेशन सेवाओं को कवर करने वाले एक एकल दस्तावेज़ में जोड़ती है, अतिरिक्त जानकारी के साथ जहां स्थानीय कानूनों की आवश्यकता होती है। एआई प्रावधान व्यापक डेटा-संग्रह ढांचे के भीतर बैठता है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/sony-interactive-entertainment-notifies-users-of.mp3",
+      "audio_hi": "audio/2026-12-29/sony-interactive-entertainment-notifies-users-of-hi.mp3"
+    },
+    {
+      "id": "no-human-no-browser-no-problem-governed-model-ac",
+      "handle": "amazon",
+      "category": "Tools",
+      "text": "Amazon. No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "अमेज़न। कोई इंसान नहीं, कोई ब्राउज़र नहीं, कोई समस्या नहीं: अमेज़ॅन बेडरॉक एजेंटकोर कोडिंग एजेंटों के साथ शासित मॉडल एक्सेस तेजी से बिना किसी निगरानी के चल रहा है, ब्राउज़र साइन-इन पूरा करने के लिए कोई इंसान मौजूद नहीं है। यह पोस्ट दिखाती है कि OAuth 2.0 क्लाइंट क्रेडेंशियल अनुदान का उपयोग करके प्रत्येक एजेंट को अमेज़ॅन बेडरॉक एजेंटकोर गेटवे अनुमान लक्ष्य के माध्यम से मॉडलों तक अपनी अल्पकालिक, प्रतिसंहरणीय मशीन पहचान और नियंत्रित पहुंच कैसे दी जाए। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/no-human-no-browser-no-problem-governed-model-ac.mp3",
+      "audio_hi": "audio/2026-12-29/no-human-no-browser-no-problem-governed-model-ac-hi.mp3"
+    },
+    {
+      "id": "pallone-schedules-house-hearing-with-five-fronti",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. Pallone Schedules House Hearing with Five Frontier AI CEOs Five frontier AI chief executives are scheduled to testify before the House Energy and Commerce Committee on February 9, 2027, as Democrats prepare to make AI safety legislation a priority in the 120th Congress. Incoming Chairman Frank Pallone Jr. announced the hearing on December 29, 2026. Pallone served as an ex officio co-chair of the commission. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। पैलोन ने पांच फ्रंटियर एआई सीईओ के साथ हाउस हियरिंग का शेड्यूल किया, पांच फ्रंटियर एआई मुख्य कार्यकारी 9 फरवरी, 2027 को हाउस एनर्जी एंड कॉमर्स कमेटी के सामने गवाही देने वाले हैं, क्योंकि डेमोक्रेट 120वीं कांग्रेस में एआई सुरक्षा कानून को प्राथमिकता देने की तैयारी कर रहे हैं। आने वाले अध्यक्ष फ्रैंक पैलोन जूनियर ने 29 दिसंबर, 2026 को सुनवाई की घोषणा की। पैलोन ने आयोग के पदेन सह-अध्यक्ष के रूप में कार्य किया। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/pallone-schedules-house-hearing-with-five-fronti.mp3",
+      "audio_hi": "audio/2026-12-29/pallone-schedules-house-hearing-with-five-fronti-hi.mp3"
+    },
+    {
+      "id": "big-tech-backlash-and-even-more-datacenters-pred",
+      "handle": "aiupdates",
+      "category": "Hardware",
+      "text": "AI Industry. Big tech backlash, and even more datacenters: predictions for 2027 Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public. Today in tech, we’re talking about what might happen in 2027. Democrats swept the US midterm elections in November and immediately pledged to hunt down the tech barons who allied themselves with Donald Trump, block new datacenters and rein in the development of artificial intelligence. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। बड़ी तकनीकी प्रतिक्रिया, और उससे भी अधिक डेटासेंटर: 2027 के लिए भविष्यवाणियाँ उम्मीद है कि कांग्रेस अमेरिका के तकनीकी दिग्गजों पर लगाम लगाने की कोशिश करेगी, अधिक कंपनियां एआई को अपनाएंगी, और ओपनएआई को सार्वजनिक किया जाएगा। आज टेक में, हम इस बारे में बात कर रहे हैं कि 2027 में क्या हो सकता है। डेमोक्रेट्स ने नवंबर में अमेरिकी मध्यावधि चुनावों में जीत हासिल की और तुरंत उन तकनीकी दिग्गजों का पता लगाने का वादा किया, जिन्होंने खुद को डोनाल्ड ट्रम्प के साथ जोड़ा था, नए डेटासेंटर को अवरुद्ध किया और कृत्रिम बुद्धिमत्ता के विकास पर लगाम लगाई। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-29/big-tech-backlash-and-even-more-datacenters-pred.mp3",
+      "audio_hi": "audio/2026-12-29/big-tech-backlash-and-even-more-datacenters-pred-hi.mp3"
+    },
+    {
+      "id": "google-reports-cyber-attack-on-two-of-its-ai-gem",
+      "handle": "googledeepmind",
+      "category": "Policy",
+      "text": "Google. Google reports cyber-attack on two of its AI Gemini models Google has reported a cyber-attack on two of its AI Gemini models and the tech company said in a filing to US regulators that the “attacker exploited a vulnerability involving an employee credential to obtain copies of code”. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। Google ने अपने दो AI जेमिनी मॉडल पर साइबर हमले की सूचना दी है Google ने अपने दो AI जेमिनी मॉडल पर साइबर हमले की सूचना दी है और टेक कंपनी ने अमेरिकी नियामकों को एक फाइलिंग में कहा है कि \"हमलावर ने कोड की प्रतियां प्राप्त करने के लिए एक कर्मचारी क्रेडेंशियल से जुड़ी भेद्यता का फायदा उठाया\"। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/google-reports-cyber-attack-on-two-of-its-ai-gem.mp3",
+      "audio_hi": "audio/2026-12-29/google-reports-cyber-attack-on-two-of-its-ai-gem-hi.mp3"
+    },
+    {
+      "id": "60-of-our-biggest-announcements-in-2026",
+      "handle": "googledeepmind",
+      "category": "Models",
+      "text": "Google. 60 of our biggest announcements in 2026 A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more. January 2026 brought new Gemini features to Gmail. For a look back on 2026 at Google, we rounded up 60 of our biggest announcements month by month. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। 2026 में हमारी 60 सबसे बड़ी घोषणाएँ, 2026 में हमारे 60 शीर्ष Google AI लॉन्च की महीने-दर-महीने टाइमलाइन, जिसमें जेमिनी 4, जेमिनी ओमनी, पिक्सेल 11 और बहुत कुछ शामिल हैं। जनवरी 2026 जीमेल में नई जेमिनी सुविधाएँ लेकर आया। Google पर 2026 पर नज़र डालने के लिए, हमने महीने दर महीने अपनी 60 सबसे बड़ी घोषणाओं को एकत्रित किया। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/60-of-our-biggest-announcements-in-2026.mp3",
+      "audio_hi": "audio/2026-12-29/60-of-our-biggest-announcements-in-2026-hi.mp3"
+    },
+    {
+      "id": "playstation-has-been-training-ai-on-your-persona",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. PlayStation has been training AI on your personal data for months Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। PlayStation कई महीनों से आपके व्यक्तिगत डेटा पर AI का प्रशिक्षण दे रही है, हो सकता है कि Sony पिछले कुछ महीनों से अपने AI सिस्टम को प्रशिक्षित करने के लिए PlayStation खातों से स्वचालित रूप से एकत्र किए गए व्यक्तिगत डेटा का उपयोग कर रहा हो, जबकि उपयोगकर्ताओं को पिछले सप्ताह ही बदलाव के बारे में सूचित किया गया था। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/playstation-has-been-training-ai-on-your-persona.mp3",
+      "audio_hi": "audio/2026-12-29/playstation-has-been-training-ai-on-your-persona-hi.mp3"
+    },
+    {
+      "id": "claude-s-office-suite-is-a-logical-step-toward-w",
+      "handle": "anthropic",
+      "category": "Tools",
+      "text": "Anthropic. Claude’s office suite is a logical step toward workplace slopification Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? On Claude’s library tab, you’ll find a familiar set of tools: docs, sheets, and slides included. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। क्लाउड का ऑफिस सुइट कार्यस्थल के ढलान की दिशा में एक तार्किक कदम है, क्लाउड का Google डॉक्स का संस्करण बिल्कुल सही अर्थ देता है। यदि आप काम पर क्लाउड के साथ बहुत समय बिताते हैं, और मैं ऐसे लोगों को जानता हूं जो ऐसा करते हैं, तो चैटबॉट के ठीक बगल में साझा करने योग्य दस्तावेज़ बनाने के लिए एक आसान जगह क्यों नहीं है? क्लाउड की लाइब्रेरी टैब पर, आपको टूल का एक परिचित सेट मिलेगा: दस्तावेज़, शीट और स्लाइड शामिल हैं। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/claude-s-office-suite-is-a-logical-step-toward-w.mp3",
+      "audio_hi": "audio/2026-12-29/claude-s-office-suite-is-a-logical-step-toward-w-hi.mp3"
+    },
+    {
+      "id": "us-chip-bill-targets-china-s-open-weight-ai-mode",
+      "handle": "aiupdates",
+      "category": "Hardware",
+      "text": "AI Industry. US chip bill targets China’s open-weight AI models, but can Washington curb their rise? A sweeping US chip bill set to become law this week takes direct aim at China’s surging open-weight AI models, threatening to widen the technological gap with the US by up to nine months, even though analysts question how far Washington’s reach can extend. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। अमेरिकी चिप बिल चीन के ओपन-वेट एआई मॉडल को लक्षित करता है, लेकिन क्या वाशिंगटन उनकी वृद्धि पर अंकुश लगा सकता है? इस सप्ताह कानून बनने जा रहा एक व्यापक अमेरिकी चिप बिल चीन के बढ़ते ओपन-वेट एआई मॉडल पर सीधा निशाना साधता है, जिससे अमेरिका के साथ तकनीकी अंतर नौ महीने तक बढ़ने का खतरा है, हालांकि विश्लेषकों का सवाल है कि वाशिंगटन की पहुंच कितनी दूर तक बढ़ सकती है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-29/us-chip-bill-targets-china-s-open-weight-ai-mode.mp3",
+      "audio_hi": "audio/2026-12-29/us-chip-bill-targets-china-s-open-weight-ai-mode-hi.mp3"
+    },
+    {
+      "id": "china-s-moore-threads-takes-on-nvidia-with-96-gb",
+      "handle": "nvidia",
+      "category": "Hardware",
+      "text": "NVIDIA. China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI The GPU targets gaming, professional graphics, and local AI workloads, as the Chinese chipmaker expands its consumer graphics portfolio. Chinese GPU and AI accelerator maker Moore Threads has unveiled its MTT S180 GPU, featuring 96 GB of memory and 920 TFLOPS of AI computing power. The MTT S180 marks Moore Threads' latest attempt to expand its graphics card portfolio. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एनवीडिया। चीन के मूर थ्रेड्स ने गेमिंग, स्थानीय एआई के लिए 96 जीबी जीपीयू के साथ एनवीआईडीआईए को टक्कर दी है। जीपीयू गेमिंग, पेशेवर ग्राफिक्स और स्थानीय एआई वर्कलोड को लक्षित करता है, क्योंकि चीनी चिप निर्माता अपने उपभोक्ता ग्राफिक्स पोर्टफोलियो का विस्तार करता है। चीनी जीपीयू और एआई एक्सेलेरेटर निर्माता मूर थ्रेड्स ने अपने एमटीटी एस180 जीपीयू का अनावरण किया है, जिसमें 96 जीबी मेमोरी और 920 टीएफएलओपीएस एआई कंप्यूटिंग शक्ति है। एमटीटी एस180 मूर थ्रेड्स द्वारा अपने ग्राफिक्स कार्ड पोर्टफोलियो का विस्तार करने के नवीनतम प्रयास का प्रतीक है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2026-12-29/china-s-moore-threads-takes-on-nvidia-with-96-gb.mp3",
+      "audio_hi": "audio/2026-12-29/china-s-moore-threads-takes-on-nvidia-with-96-gb-hi.mp3"
+    },
+    {
+      "id": "ai-coding-agents-work-better-and-cheaper-when-yo",
+      "handle": "microsoft",
+      "category": "Tools",
+      "text": "Microsoft. AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. In Microsoft's tests, AI agents performed better on large coding projects when they could decide for themselves how many teammates they needed and who did what. Why it matters. This development from Microsoft can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "माइक्रोसॉफ्ट. जब आप अपने बॉस को निकाल देते हैं तो एआई कोडिंग एजेंट बेहतर और सस्ते में काम करते हैं, माइक्रोसॉफ्ट के परीक्षणों से पता चलता है कि माइक्रोसॉफ्ट के शोधकर्ता एआई एजेंटों को बिना बॉस के कोड करने देते हैं। एसएमएटी नामक दृष्टिकोण के साथ, कोई भी एजेंट किसी कमी का पता चलते ही टीम के साथी की भर्ती कर सकता है। माइक्रोसॉफ्ट के परीक्षणों में, एआई एजेंटों ने बड़ी कोडिंग परियोजनाओं पर बेहतर प्रदर्शन किया जब वे खुद तय कर सकते थे कि उन्हें कितने साथियों की जरूरत है और किसने क्या किया। यह क्यों मायने रखती है। माइक्रोसॉफ्ट का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/ai-coding-agents-work-better-and-cheaper-when-yo.mp3",
+      "audio_hi": "audio/2026-12-29/ai-coding-agents-work-better-and-cheaper-when-yo-hi.mp3"
+    },
+    {
+      "id": "uk-jobs-being-devoured-by-ai-says-boss-of-recrui",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed Company reports near 80% drop in number of graduate jobs advertised on its website over past four years. Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. Areas such as computer programming and data entry are particularly affected, but the impact is more wide-ranging than previously thought, he added. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। भर्ती फर्म रीड कंपनी के बॉस का कहना है कि ब्रिटेन की नौकरियाँ AI द्वारा 'खत्म' की जा रही हैं, पिछले चार वर्षों में उसकी वेबसाइट पर विज्ञापित स्नातक नौकरियों की संख्या में लगभग 80% की गिरावट आई है। ब्रिटेन की सबसे बड़ी भर्ती कंपनी के बॉस ने कहा है कि ब्रिटेन में नौकरियां कृत्रिम बुद्धिमत्ता द्वारा \"खत्म\" की जा रही हैं क्योंकि प्रौद्योगिकी श्रम बाजार को बढ़ा रही है। उन्होंने कहा, कंप्यूटर प्रोग्रामिंग और डेटा एंट्री जैसे क्षेत्र विशेष रूप से प्रभावित हैं, लेकिन प्रभाव पहले की तुलना में अधिक व्यापक है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/uk-jobs-being-devoured-by-ai-says-boss-of-recrui.mp3",
+      "audio_hi": "audio/2026-12-29/uk-jobs-being-devoured-by-ai-says-boss-of-recrui-hi.mp3"
+    },
+    {
+      "id": "amazon-s-health-ai-points-out-potential-security",
+      "handle": "amazon",
+      "category": "Policy",
+      "text": "Amazon. Amazon's Health AI points out potential security flaws in its own code Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The assistant then described its code and pointed to a flaw that it said could have exposed patient data, including identification numbers, according to the Financial Times. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "अमेज़न। अमेज़ॅन का हेल्थ एआई अपने स्वयं के कोड में संभावित सुरक्षा खामियों की ओर इशारा करता है। रीन सिक्योरिटी का कहना है कि उसने अमेज़ॅन के स्वास्थ्य सहायक को अपने कोड का वर्णन करने और रोगी डेटा के लिए संभावित जोखिम को चिह्नित करने के लिए सादे अंग्रेजी का उपयोग किया। अमेज़न का कहना है कि शोधकर्ताओं ने ख़तरे को बढ़ा-चढ़ाकर बताया है। फाइनेंशियल टाइम्स के अनुसार, सहायक ने इसके कोड का वर्णन किया और एक खामी की ओर इशारा किया, जिससे पहचान संख्या सहित रोगी डेटा उजागर हो सकता था। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2026-12-29/amazon-s-health-ai-points-out-potential-security.mp3",
+      "audio_hi": "audio/2026-12-29/amazon-s-health-ai-points-out-potential-security-hi.mp3"
+    },
+    {
+      "id": "tripura-partners-with-google-and-iit-madras-to-b",
+      "handle": "googledeepmind",
+      "category": "Industry",
+      "text": "Google. Tripura Partners With Google and IIT Madras to Bring AI Into Schools The Tripura government has signed separate agreements with Google and the Indian Institute of Technology Madras (IIT Madras) to introduce artificial intelligence (AI) teacher training and expand access to supplementary education in government schools. Under Project Vidya Shakti, IIT Madras will provide live interactive online classes supported by 3D visualisation, animation, virtual reality, and AI-based assessments. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। स्कूलों में एआई लाने के लिए त्रिपुरा ने गूगल और आईआईटी मद्रास के साथ साझेदारी की है। त्रिपुरा सरकार ने कृत्रिम बुद्धिमत्ता (एआई) शिक्षक प्रशिक्षण शुरू करने और सरकारी स्कूलों में पूरक शिक्षा तक पहुंच का विस्तार करने के लिए गूगल और भारतीय प्रौद्योगिकी संस्थान मद्रास (आईआईटी मद्रास) के साथ अलग-अलग समझौतों पर हस्ताक्षर किए हैं। प्रोजेक्ट विद्या शक्ति के तहत, आईआईटी मद्रास 3डी विज़ुअलाइज़ेशन, एनीमेशन, आभासी वास्तविकता और एआई-आधारित मूल्यांकन द्वारा समर्थित लाइव इंटरैक्टिव ऑनलाइन कक्षाएं प्रदान करेगा। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/tripura-partners-with-google-and-iit-madras-to-b.mp3",
+      "audio_hi": "audio/2026-12-29/tripura-partners-with-google-and-iit-madras-to-b-hi.mp3"
+    },
+    {
+      "id": "scmp-plus-year-in-review-2026-artificial-intelli",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. SCMP Plus’ year in review 2026: artificial intelligence Artificial intelligence (AI) moved out of the research lab and into the real world in 2026 as start-ups went from chasing benchmark scores to facing financial reality. Autonomous agents applied large language models to writing software code, rewiring enterprise workflows and powering apps, while equity markets absorbed a surge of AI company listings. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एससीएमपी प्लस की समीक्षा का वर्ष 2026: कृत्रिम बुद्धिमत्ता कृत्रिम बुद्धिमत्ता (एआई) 2026 में अनुसंधान प्रयोगशाला से बाहर निकलकर वास्तविक दुनिया में आ गई, क्योंकि स्टार्ट-अप बेंचमार्क स्कोर का पीछा करने से लेकर वित्तीय वास्तविकता का सामना करने के लिए आगे बढ़े। स्वायत्त एजेंटों ने सॉफ़्टवेयर कोड लिखने, एंटरप्राइज़ वर्कफ़्लो को रीवायर करने और ऐप्स को सशक्त बनाने के लिए बड़े भाषा मॉडल लागू किए, जबकि इक्विटी बाज़ारों ने एआई कंपनी लिस्टिंग में वृद्धि को अवशोषित किया। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/scmp-plus-year-in-review-2026-artificial-intelli.mp3",
+      "audio_hi": "audio/2026-12-29/scmp-plus-year-in-review-2026-artificial-intelli-hi.mp3"
+    },
+    {
+      "id": "former-researchers-allege-openai-anthropic-weake",
+      "handle": "openai",
+      "category": "Safety",
+      "text": "OpenAI. Former Researchers Allege OpenAI, Anthropic Weakened AI Safety Checks Sworn statements from seven current and former researchers allege that the companies eased safeguards and rushed safety reviews ahead of the release of models. The statements, detailed by Reuters, describe instances where researchers said safety reviews were bypassed, internal warnings were not adequately addressed, and security requirements were changed ahead of product launches. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "ओपनएआई. पूर्व शोधकर्ताओं ने ओपनएआई पर आरोप लगाया कि एंथ्रोपिक ने एआई सुरक्षा जांच को कमजोर कर दिया है। सात वर्तमान और पूर्व शोधकर्ताओं के शपथपूर्ण बयानों में आरोप लगाया गया है कि कंपनियों ने मॉडलों के जारी होने से पहले सुरक्षा उपायों में ढील दी और सुरक्षा समीक्षा में तेजी लाई। रॉयटर्स द्वारा विस्तृत बयान उन उदाहरणों का वर्णन करते हैं जहां शोधकर्ताओं ने कहा कि सुरक्षा समीक्षाओं को नजरअंदाज कर दिया गया था, आंतरिक चेतावनियों को पर्याप्त रूप से संबोधित नहीं किया गया था, और उत्पाद लॉन्च से पहले सुरक्षा आवश्यकताओं को बदल दिया गया था। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/former-researchers-allege-openai-anthropic-weake.mp3",
+      "audio_hi": "audio/2026-12-29/former-researchers-allege-openai-anthropic-weake-hi.mp3"
+    },
+    {
+      "id": "ainews-declaude-developer-sentiment-toward-anth",
+      "handle": "anthropic",
+      "category": "Models",
+      "text": "Anthropic. [AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। [AINews] #DeClaude - एंथ्रोपिक के प्रति डेवलपर की भावना एक नए निचले स्तर पर पहुंच गई है... जैसे ही $ANT $2 ट्रिलियन से अधिक हो गया, यह लिखने के लिए एक अजीब शीर्षक है, जिसमें $ANT $154 ($2.06T बाजार कैप, नवंबर आईपीओ से +50%) पर बंद हुआ और ओपस/सॉनेट 5.6 आम तौर पर निर्विवाद SOTA LLM है (हालांकि एस्ट्रा और नियॉन अभी भी उल्लेखनीय रूप से \"काफी अच्छे\" अग्रणी प्रतिस्पर्धी हैं)... लेकिन #deClaude आंदोलन एक शीर्षक कहानी के रूप में प्रदर्शित होने के लिए पर्याप्त ज़ोरदार है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/ainews-declaude-developer-sentiment-toward-anth.mp3",
+      "audio_hi": "audio/2026-12-29/ainews-declaude-developer-sentiment-toward-anth-hi.mp3"
+    },
+    {
+      "id": "ant-group-s-embodied-ai-spin-off-robbyant-raises",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. Ant Group’s embodied AI spin-off Robbyant raises US$896.2 million in maiden funding round Robbyant, the embodied artificial intelligence firm spun out of Chinese fintech giant Ant Group, has closed a 6 billion yuan (US$896.2 million) maiden funding round, capitalising on strong investor appetite for the software powering China’s fast-growing robotics sector. The round drew backing from more than 20 strategic and financial investors, the Shanghai-based start-up said on Tuesday. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एंट ग्रुप के सन्निहित एआई स्पिन-ऑफ रॉबियंट ने पहले फंडिंग राउंड में 896.2 मिलियन अमेरिकी डॉलर जुटाए हैं। चीनी फिनटेक दिग्गज एंट ग्रुप से निकली आर्टिफिशियल इंटेलिजेंस फर्म रॉबियंट ने 6 बिलियन युआन (यूएस $ 896.2 मिलियन) का पहला फंडिंग राउंड पूरा कर लिया है, जो चीन के तेजी से बढ़ते रोबोटिक्स सेक्टर को सशक्त बनाने वाले सॉफ्टवेयर के लिए निवेशकों की मजबूत भूख का फायदा उठा रहा है। शंघाई स्थित स्टार्ट-अप ने मंगलवार को कहा कि इस दौर को 20 से अधिक रणनीतिक और वित्तीय निवेशकों का समर्थन मिला। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/ant-group-s-embodied-ai-spin-off-robbyant-raises.mp3",
+      "audio_hi": "audio/2026-12-29/ant-group-s-embodied-ai-spin-off-robbyant-raises-hi.mp3"
+    },
+    {
+      "id": "black-box-the-chatbots-14-days-ep-2-podcast",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. Black Box: The Chatbots | 14 days | Ep 2 – podcast Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। ब्लैक बॉक्स: चैटबॉट्स | 14 दिन | एपिसोड 2 - पॉडकास्ट वर्जीनिया का व्यक्ति जॉन गैंज़ एक भयानक अपराध के लिए दो दशक से अधिक समय जेल में बिताने के बाद अपने जीवन का पुनर्निर्माण कर रहा था। पिछले साल उन्हें अपने फोन पर एक संदेश मिला, जिसके बारे में उनकी पत्नी राचेल का मानना ​​है कि उनकी जिंदगी हमेशा के लिए बदल गई। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2026-12-29/black-box-the-chatbots-14-days-ep-2-podcast.mp3",
+      "audio_hi": "audio/2026-12-29/black-box-the-chatbots-14-days-ep-2-podcast-hi.mp3"
+    }
+  ]
+}
