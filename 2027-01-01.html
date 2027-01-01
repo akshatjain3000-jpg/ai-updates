@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Updates · Friday, 01 January 2027</title>
+  <style>
+:root {
+  --bg: #07070a;
+  --panel: #101014;
+  --card: #14141a;
+  --ink: #f4f4f5;
+  --muted: #a1a1aa;
+  --line: rgba(255,255,255,.08);
+  --pink: #ff2d78;
+  --gold: #f9ce34;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background:
+  radial-gradient(1200px 500px at 50% -10%, rgba(255,45,120,.18), transparent 55%),
+  radial-gradient(800px 400px at 100% 20%, rgba(98,40,215,.16), transparent 50%),
+  var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI", "Avenir Next", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+a { color: inherit; }
+.shell { max-width: 1180px; margin: 0 auto; padding: 24px 16px 96px; }
+.phone {
+  max-width: 470px; margin: 0 auto; min-height: 100vh;
+  background: rgba(16,16,20,.92);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  overflow: visible;
+  box-shadow: 0 30px 80px rgba(0,0,0,.45);
+}
+.topbar {
+  position: sticky; top: 0; z-index: 8;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  height: 60px; padding: 0 14px 0 16px;
+  background: #101014;
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 800; letter-spacing: -.04em; font-size: 24px; white-space: nowrap; }
+.brand span {
+  background: linear-gradient(90deg, #f9ce34, #ff2d78, #7c3aed);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.datechip { font-size: 11px; color: var(--muted); text-align: right; min-width: 0; line-height: 1.4; }
+.datechip select {
+  max-width: 100%; padding: 6px 8px;
+  font: inherit; font-size: 12px; color: var(--ink);
+  background: #1c1c24; border: 1px solid rgba(255,255,255,.22); border-radius: 8px;
+  cursor: pointer; color-scheme: dark;
+}
+.datechip option { background: #1c1c24; color: #f4f4f5; }
+.stories {
+  display: flex; gap: 14px; overflow-x: auto; padding: 16px 14px 12px;
+  scrollbar-width: none;
+}
+.stories::-webkit-scrollbar { display: none; }
+.story {
+  width: 72px; text-align: center; flex: 0 0 auto; text-decoration: none;
+  border: 0; background: transparent; color: inherit; padding: 0; cursor: pointer;
+}
+.story.active .ring { box-shadow: 0 0 0 2px #fff; }
+.ring {
+  width: 66px; height: 66px; border-radius: 50%;
+  padding: 3px; margin: 0 auto 7px;
+  background: linear-gradient(45deg, #f9ce34, #ff2d78, #6228d7);
+}
+.ring .face {
+  width: 100%; height: 100%; border-radius: 50%;
+  display: grid; place-items: center;
+  color: #fff; font-weight: 800; font-size: 13px;
+  border: 3px solid #101014;
+}
+.story small { display: block; font-size: 11px; color: #d4d4d8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero { padding: 8px 16px 16px; }
+.hero.hidden, .filters.hidden { display: none; }
+.narrator {
+  position: sticky; top: 59px; z-index: 7;
+  display: flex; gap: 8px;
+  margin: 0; padding: 10px 14px 12px;
+  border-bottom: 1px solid var(--line);
+  background: #101014;
+}
+.narrator button {
+  flex: 1; border: 0; border-radius: 999px; padding: 10px 8px;
+  font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.narrator .listen { background: linear-gradient(90deg, #f9ce34, #ff2d78); color: #111; }
+.narrator .listen-hi { background: #fff; color: #111; }
+.narrator .stop { background: rgba(255,255,255,.08); color: #fff; }
+.post { scroll-margin-top: 236px; scroll-margin-bottom: 24px; }
+.post.speaking { outline: 2px solid #ff2d78; outline-offset: -2px; }
+.kicker-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.chip {
+  font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 5px 9px; border-radius: 999px; border: 1px solid var(--line);
+  color: #f4f4f5; background: rgba(255,255,255,.04);
+}
+.hero h1 { font-size: 22px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -.03em; }
+.hero p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+.stat { background: rgba(255,255,255,.04); border: 1px solid var(--line); border-radius: 14px; padding: 10px; }
+.stat b { display: block; font-size: 18px; }
+.stat span { color: var(--muted); font-size: 11px; }
+.filters { display: flex; gap: 8px; overflow-x: auto; padding: 0 14px 14px; scrollbar-width: none; }
+.filters::-webkit-scrollbar { display: none; }
+.filter {
+  border: 1px solid var(--line); background: transparent; color: #e4e4e7;
+  border-radius: 999px; padding: 7px 12px; font-size: 12px; cursor: pointer; white-space: nowrap;
+}
+.filter.active { background: #fff; color: #111; border-color: #fff; }
+.post { border-top: 1px solid var(--line); }
+.post-head { display: flex; align-items: center; gap: 10px; padding: 12px 14px; }
+.avatar {
+  width: 38px; height: 38px; border-radius: 50%;
+  display: grid; place-items: center; color: #111; font-weight: 800; font-size: 12px;
+}
+.who { flex: 1; }
+.who b { display: block; font-size: 14px; }
+.who span { color: var(--muted); font-size: 12px; }
+.pill { font-size: 11px; padding: 4px 8px; border-radius: 999px; background: rgba(255,255,255,.06); color: #e4e4e7; }
+.media {
+  min-height: 280px; padding: 28px 20px 22px;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  color: white; position: relative; overflow: hidden;
+}
+.media:before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.18), transparent 28%),
+    linear-gradient(180deg, transparent 20%, rgba(0,0,0,.55));
+}
+.media > * { position: relative; z-index: 1; }
+.media .tag { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .88; }
+.media h2 { margin: 8px 0 0; font-size: 28px; line-height: 1.12; letter-spacing: -.04em; }
+.actions { display: flex; align-items: center; gap: 14px; padding: 12px 14px 0; }
+.icon-btn {
+  width: 28px; height: 28px; border: 0; background: transparent; color: #fff; cursor: pointer; padding: 0;
+}
+.icon-btn svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.spacer { flex: 1; }
+.caption { padding: 10px 14px 8px; font-size: 14px; line-height: 1.5; color: #e4e4e7; }
+.caption b { margin-right: 6px; color: #fff; }
+.impact {
+  margin: 0 14px 12px; padding: 12px 12px 10px; border-radius: 16px;
+  background: rgba(255,255,255,.04); border: 1px solid var(--line); font-size: 13px; line-height: 1.5;
+}
+.impact strong { display: block; margin-bottom: 6px; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #f9a8d4; }
+.meter { height: 6px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; margin-bottom: 8px; }
+.meter > i { display: block; height: 100%; background: linear-gradient(90deg, #f9ce34, #ff2d78); }
+.source { display: block; padding: 0 14px 16px; font-size: 13px; color: #93c5fd; text-decoration: none; }
+.source.extra { padding-top: 0; margin-top: -10px; }
+.footer { padding: 18px 16px 28px; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.bottom {
+  position: relative; z-index: 1;
+  display: flex; justify-content: space-around;
+  padding: 12px 8px 14px; background: #101014; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 11px;
+}
+.bottom b { display: block; color: #fff; font-size: 12px; }
+@media (min-width: 900px) {
+  .phone { margin-top: 8px; }
+}
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="phone">
+      <header class="topbar">
+        <div class="brand">AI <span>Updates</span></div>
+        <div class="datechip"><select id="date-picker" aria-label="Choose briefing date"><option value="2027-01-01.html" selected>Fri, 01 Jan 2027</option><option value="2026-12-31.html">Thu, 31 Dec 2026</option><option value="2026-12-30.html">Wed, 30 Dec 2026</option><option value="2026-12-29.html">Tue, 29 Dec 2026</option><option value="2026-12-28.html">Mon, 28 Dec 2026</option></select></div>
+      </header>
+      <section class="narrator">
+        <button class="listen-hi" id="listen-hi" type="button">Hindi</button>
+        <button class="listen" id="listen" type="button">English</button>
+        <button class="stop" id="stop-listen" type="button">Stop</button>
+      </section>
+      <nav class="stories"><button class="story active" data-handle="All" type="button">
+              <div class="ring"><div class="face" style="background:#ff2d78;color:#fff">AI</div></div>
+              <small>All</small>
+            </button><button class="story" data-handle="googledeepmind" type="button">
+              <div class="ring"><div class="face" style="background:#4285f4;color:#fff">GD</div></div>
+              <small>Google</small>
+            </button><button class="story" data-handle="xai" type="button">
+              <div class="ring"><div class="face" style="background:#111111;color:#fff">XA</div></div>
+              <small>xAI</small>
+            </button><button class="story" data-handle="aiupdates" type="button">
+              <div class="ring"><div class="face" style="background:#e1306c;color:#fff">AI</div></div>
+              <small>AI Industry</small>
+            </button><button class="story" data-handle="openai" type="button">
+              <div class="ring"><div class="face" style="background:#10a37f;color:#fff">OA</div></div>
+              <small>OpenAI</small>
+            </button><button class="story" data-handle="anthropic" type="button">
+              <div class="ring"><div class="face" style="background:#d97757;color:#fff">AN</div></div>
+              <small>Anthropic</small>
+            </button><button class="story" data-handle="amazon" type="button">
+              <div class="ring"><div class="face" style="background:#ff9900;color:#fff">AM</div></div>
+              <small>Amazon</small>
+            </button><button class="story" data-handle="nvidia" type="button">
+              <div class="ring"><div class="face" style="background:#76b900;color:#fff">NV</div></div>
+              <small>NVIDIA</small>
+            </button></nav>
+      <section class="hero">
+        <div class="kicker-row">
+          <span class="chip">Daily drop</span>
+          <span class="chip">32 stories</span>
+          <span class="chip">Impact first</span>
+        </div>
+        <h1>How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek it</h1>
+        <p>In this briefing: How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek it · Grok 5 and River-1-Base · Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling · Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser</p>
+        <div class="stats">
+          <div class="stat"><b>32</b><span>Updates</span></div>
+          <div class="stat"><b>12</b><span>Lab stories</span></div>
+          <div class="stat"><b>7</b><span>Accounts</span></div>
+        </div>
+      </section>
+      <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Tools">Tools</button><button class="filter" data-filter="Models">Models</button><button class="filter" data-filter="Industry">Industry</button><button class="filter" data-filter="Hardware">Hardware</button><button class="filter" data-filter="Safety">Safety</button><button class="filter" data-filter="Research">Research</button><button class="filter" data-filter="Policy">Policy</button></div>
+      <article class="post" id="how-google-labs-the-experimental-unit-behind-gem" data-category="Tools" data-handle="googledeepmind">
+              <div class="post-head">
+                <div class="avatar" style="background:#4285f4;color:#fff">GD</div>
+                <div class="who"><b>Google</b><span>@googledeepmind · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #4285f4, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek it</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>googledeepmind</b>How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Google can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.techmeme.com/261231/p24#a261231p24">Source: techmeme.com</a>
+              
+            </article><article class="post" id="grok-5-and-river-1-base" data-category="Models" data-handle="xai">
+              <div class="post-head">
+                <div class="avatar" style="background:#111111;color:#fff">XA</div>
+                <div class="who"><b>xAI</b><span>@xai · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #111111, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Grok 5 and River-1-Base</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>xai</b>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7. In related news, also releasing today is River-1-Base from newcomer River.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from xAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">Source: simonwillison.net</a>
+              
+            </article><article class="post" id="tesla-reveals-optimus-gen-3-with-autonomous-socc" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>Tesla’s Optimus Gen 3 humanoid is shown playing soccer, dribbling and recovering from a failed grasp in a demonstration that the company says runs entirely on the robot’s cameras and onboard AI computing hardware, with no teleoperation. The December 31, 2026 reveal extends beyond athletics to shelf-to-tray handling, which an engineer says still needs work.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.unite.ai/tesla-reveals-optimus-gen-3-with-autonomous-soccer-and-object-handling/">Source: unite.ai</a>
+              
+            </article><article class="post" id="broadcom-reportedly-agrees-to-lend-oracle-up-to" data-category="Hardware" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2027-01-01</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>openai</b>Broadcom has reportedly agreed to lend Oracle up to $15.7 billion to purchase Jalapeño, the custom AI chip it developed with OpenAI, according to a December 29 report from The Information. Oracle’s agreement carries a fixed annual interest rate of 5.5% and is secured by the equipment being financed.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.
+              </div>
+              <a class="source" href="https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-jalapeno-chips-cerebras-is-the-real-loser?ref=tikrblog">Source: tikr.com</a>
+              
+            </article><article class="post" id="ai-labs-hire-outside-safety-auditors-under-white" data-category="Safety" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2027-01-01</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AI labs hire outside safety auditors under White House accord</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>openai</b>OpenAI, Anthropic, and Meta are among tech companies that agreed to police themselves under a voluntary agreement with the Trump administration. OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part of a non-binding accord they signed with the White House earlier this year, Director of National Intelligence Jay Clayton told Semafor Thursday.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord">Source: semafor.com</a>
+              
+            </article><article class="post" id="artificial-analysis-says-grok-5-ranks-fourth-on" data-category="Tools" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>anthropic</b>Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.techmeme.com/261231/p22#a261231p22">Source: techmeme.com</a>
+              
+            </article><article class="post" id="chatgpt-outage-users-report-errors-across-openai" data-category="Tools" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>ChatGPT outage: users report errors across OpenAI | Internet News</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>openai</b>Users reported widespread access problems and error messages on ChatGPT on Thursday, according to Downdetector, while OpenAI&#x27;s status page showed no incidents. Downdetector said user reports indicated problems with OpenAI beginning at 1953GMT. Data from the tracking site showed 84% of reported issues involved ChatGPT, while 11% pointed to problems with the app and 3% cited Codex.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://en.yenisafak.com/technology/chatgpt-outage-users-report-errors-across-openai-3727394">Source: en.yenisafak.com</a>
+              
+            </article><article class="post" id="nsa-cisa-and-nist-confirm-ai-discovered-weakness" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Fir</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027. NIST&#x27;s roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027">Source: tomshardware.com</a>
+              
+            </article><article class="post" id="openai-coding-lead-parodies-anthropic-apology-to" data-category="Tools" data-handle="openai">
+              <div class="post-head">
+                <div class="avatar" style="background:#10a37f;color:#fff">OA</div>
+                <div class="who"><b>OpenAI</b><span>@openai · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #10a37f, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>OpenAI coding lead parodies Anthropic apology to spotlight ChatGPT and Codex</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>openai</b>The very next day, Thibault Sottiaux, OpenAI’s head of coding, took to X (formerly Twitter) to post a message mirroring Osmani’s language but with a noticeably sarcastic tone. The message, which closely echoed the structure and tone of Osmani’s statement, appeared to be less an admission of fault and more a jibe at Anthropic while promoting OpenAI’s own coding platforms, ChatGPT and Codex.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://flipit.money/flips/openai-coding-lead-parodies-anthropic-apology-to-spotlight-chatgpt-and-codex">Source: flipit.money</a>
+              
+            </article><article class="post" id="no-needle-needed-play-your-records-with-an-iphon" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>No needle needed! Play your records with an iPhone camera and GPT instead</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software to read and interpret the grooves in vinyl records. Based on the somewhat muffled audio he posted on X, it worked. Beton told us he got inspiration for the project while working on using an iPhone camera to scan 35 mm film negatives.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770">Source: theregister.com</a>
+              
+            </article><article class="post" id="sovereign-ai-faces-a-real-world-test-as-enterpri" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Sovereign AI faces a real-world test as enterprises confront gaps in control</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated control is already evident in theCUBE Research’s qualitative interviews with enterprise buyers.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/">Source: siliconangle.com</a>
+              
+            </article><article class="post" id="river-ai-says-four-person-team-built-river-1-bas" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specialization, rather than an instruction-tuned chat model.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/">Source: unite.ai</a>
+              
+            </article><article class="post" id="justin-drake-urges-withdrawals-from-bn254-pools" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds “as soon as safely possible,” saying advances in AI could compromise BN254, the cryptographic curve on which those protocols rely. His December 31, 2026 warning also told users not to panic, rush withdrawals or fall for scams.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/">Source: unite.ai</a>
+              
+            </article><article class="post" id="out-of-crypto-into-ai-why-treasury-firms-swapped" data-category="Hardware" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here&#x27;s why they did it, and how the bet is going so far. In September 2025, CleanCore Solutions, a maker of ozone-based cleaning products, became a Dogecoin treasury company.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.
+              </div>
+              <a class="source" href="https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers">Source: decrypt.co</a>
+              
+            </article><article class="post" id="cmu-s-latent-space-programming-lifts-minimax-h3" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model&#x27;s latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/">Source: marktechpost.com</a>
+              
+            </article><article class="post" id="reduce-block-storage-costs-with-amazon-ebs-adapt" data-category="Industry" data-handle="amazon">
+              <div class="post-head">
+                <div class="avatar" style="background:#ff9900;color:#fff">AM</div>
+                <div class="who"><b>Amazon</b><span>@amazon · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #ff9900, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>amazon</b>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Amazon can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/">Source: aws.amazon.com</a>
+              
+            </article><article class="post" id="south-korea-plans-physical-ai-push-and-frontier" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>South Korea Plans Physical AI Push and Frontier AI Development</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>South Korea plans to localize core physical AI technologies and expand demonstrations at industrial sites in 2027, with Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon setting a goal of making the country a world leader in the field. In a New Year’s address dated January 1, 2027, Bae also said the ministry would begin developing frontier AI intended to compete with leading global models.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.unite.ai/south-korea-plans-physical-ai-push-and-frontier-ai-development/">Source: unite.ai</a>
+              
+            </article><article class="post" id="how-ai-and-quantum-fears-crashed-bitcoin-in-2026" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>How AI and Quantum Fears Crashed Bitcoin in 2026</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here&#x27;s what happened, what&#x27;s actually at risk, and what comes next. For most of crypto&#x27;s history, the threat that a computer could crack Bitcoin&#x27;s cryptography was a problem for the 2030s.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026">Source: decrypt.co</a>
+              
+            </article><article class="post" id="is-anthropomorphism-skewing-our-understanding-of" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Is anthropomorphism skewing our understanding of AI risks?</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>As large language models push the frontier of technical sophistication, they drive concerns about inherent dangers in the technology. Discussions of such risks from artificial intelligence have overwhelmed the blogosphere. Understanding our predilection for anthropomorphism – and how it so often leads our own reasoning astray – is an essential prerequisite for understanding and thus mitigating the true risks of AI.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/">Source: siliconangle.com</a>
+              
+            </article><article class="post" id="ftse-100-ends-the-year-10-up-despite-war-and-ris" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>FTSE 100 ends the year 10% up despite war and rising interest rates</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theguardian.com/business/2026/dec/31/ftse-100-shares-up-despite-war-rising-interest-rates">Source: theguardian.com</a>
+              
+            </article><article class="post" id="frontier-radar-6-thinking-in-the-age-of-its-tech" data-category="Models" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Frontier Radar #6: Thinking in the age of its technological reproducibility</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>anthropic</b>Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as &quot;a loss of a principal guiding light.&quot; After art and code, mathematical proofs are now just a prompt away.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/">Source: the-decoder.com</a>
+              
+            </article><article class="post" id="rice-of-electronics-faces-mixed-fortunes-in-202" data-category="Research" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Research</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.scmp.com/tech/tech-trends/article/3379974/rice-electronics-faces-mixed-fortunes-2027-ai-server-demand-grows">Source: scmp.com</a>
+              
+            </article><article class="post" id="caredge-reports-buyer-savings-from-ai-led-dealer" data-category="Tools" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>CarEdge Reports Buyer Savings From AI-Led Dealer Negotiations</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>CarEdge says its AI buying agent has handled 184,146 dealer-outreach sessions since July 2025, generating $102.9 million in buyer savings under the company’s quoted-price methodology. Its impact report, updated December 31, 2026, covers activity through December 30, 2026, and shows automated software sustaining price negotiations while collecting data CarEdge reuses in dealer ratings.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations/">Source: unite.ai</a>
+              
+            </article><article class="post" id="ai-didn-t-just-shake-indian-it-stocks-in-2026-it" data-category="Tools" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>anthropic</b>An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster. Indian IT’s biggest scare of the year started with a few add-ons for office work. In January, Anthropic released 11 plug-ins for Claude Cowork, its agent for workplace tasks.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://analyticsindiamag.com/it-services/ai-didnt-just-shake-indian-it-stocks-in-2026it-broke-its-business-model">Source: analyticsindiamag.com</a>
+              
+            </article><article class="post" id="changing-one-word-flips-ai-detector-pangram-s-ve" data-category="Models" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Models</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Changing one word flips AI detector Pangram&#x27;s verdict from 100 percent AI to fully human</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>Replacing &quot;Claude&quot; with &quot;Chrome&quot; in one post flipped AI detector Pangram&#x27;s verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. Pangram, a supposedly reliable AI text detector, reached opposite conclusions about who wrote two versions of the same post.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/">Source: the-decoder.com</a>
+              
+            </article><article class="post" id="she-spent-30-years-rewilding-patagonia-can-kris" data-category="Policy" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Policy</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape. The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai">Source: theguardian.com</a>
+              
+            </article><article class="post" id="google-treated-consent-as-a-speed-bump-in-the-ai" data-category="Safety" data-handle="googledeepmind">
+              <div class="post-head">
+                <div class="avatar" style="background:#4285f4;color:#fff">GD</div>
+                <div class="who"><b>Google</b><span>@googledeepmind · 2027-01-01</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #4285f4, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>googledeepmind</b>In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent. At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Google can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent">Source: theguardian.com</a>
+              
+            </article><article class="post" id="2026-s-biggest-power-play" data-category="Hardware" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>2026’s biggest power play</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>At the start of the year, Meta&#x27;s new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids">Source: theverge.com</a>
+              
+            </article><article class="post" id="anthropic-fends-off-hackers-as-ceo-dario-amodei" data-category="Safety" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2027-01-01</span></div>
+                <div class="pill">Safety</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Anthropic fends off hackers as CEO Dario Amodei pledges to make security its &quot;top priority&quot;</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>anthropic</b>Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its &quot;top priority&quot; next year. Amodei said Anthropic will step up those efforts in January, making security its &quot;top priority&quot; for the new year.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Anthropic users and security teams should check exposure and rotate credentials if they used the affected product.
+              </div>
+              <a class="source" href="https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/">Source: the-decoder.com</a>
+              
+            </article><article class="post" id="us-stock-market-amd-vs-nvidia-which-ai-chip-stoc" data-category="Hardware" data-handle="nvidia">
+              <div class="post-head">
+                <div class="avatar" style="background:#76b900;color:#fff">NV</div>
+                <div class="who"><b>NVIDIA</b><span>@nvidia · 2027-01-01</span></div>
+                <div class="pill">Hardware</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #76b900, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>nvidia</b>US stock market: AMD shares have more than doubled in 2026, while Nvidia stock has slumped nearly 28 per cent. However, as investors look ahead to 2027, market experts favour Nvidia over AMD on a risk-reward basis. Vinit Bolinjkar, Head of Research at Ventura, prefers Nvidia over AMD for 2027, given the former&#x27;s dominance in the AI infrastructure space.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.
+              </div>
+              <a class="source" href="https://www.livemint.com/market/stock-market-news/us-stock-market-amd-vs-nvidia-which-ai-chip-stock-is-a-better-buy-in-2027-comparison-analysis-by-experts-11798710665950.html">Source: livemint.com</a>
+              
+            </article><article class="post" id="spacex-tried-to-train-grok-on-1-mn-claude-coding" data-category="Tools" data-handle="anthropic">
+              <div class="post-head">
+                <div class="avatar" style="background:#d97757;color:#fff">AN</div>
+                <div class="who"><b>Anthropic</b><span>@anthropic · 2027-01-01</span></div>
+                <div class="pill">Tools</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #d97757, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>anthropic</b>SpaceX and Tesla disabled employee access to Anthropic’s artificial intelligence models in November after senior Anthropic executives complained that SpaceX engineers had used Claude outputs to train its Grok AI model, according to a report from The New York Times (NYT). Musk also characterised the Claude-generated coding examples as a microscopic fraction of Grok&#x27;s approximately 130 trillion training tokens.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report">Source: analyticsindiamag.com</a>
+              
+            </article><article class="post" id="black-box-the-chatbots-life-raft-ep-4-podcast" data-category="Industry" data-handle="aiupdates">
+              <div class="post-head">
+                <div class="avatar" style="background:#e1306c;color:#fff">AI</div>
+                <div class="who"><b>AI Industry</b><span>@aiupdates · 2027-01-01</span></div>
+                <div class="pill">Industry</div>
+              </div>
+              <div class="media" style="background:linear-gradient(155deg, #e1306c, #09090b 78%)">
+                <div class="tag">Collected from public feeds</div>
+                <h2>Black Box: The Chatbots | Life Raft | Ep 4 – podcast</h2>
+              </div>
+              <div class="actions">
+                <button class="icon-btn" aria-label="Share"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M12 16V4"/><path d="M7 8l5-5 5 5"/></svg></button>
+                <span class="spacer"></span>
+                <button class="icon-btn" aria-label="Save"><svg viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v16l-6-3.5L6 21V5a1 1 0 0 1 1-1z"/></svg></button>
+              </div>
+              <div class="caption"><b>aiupdates</b>More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice.</div>
+              <div class="impact">
+                <strong>Why it matters · impact 72</strong>
+                <div class="meter"><i style="width:72%"></i></div>
+                This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.
+              </div>
+              <a class="source" href="https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast">Source: theguardian.com</a>
+              
+            </article>
+      <footer class="footer">
+        Daily briefing of AI enhancements from the previous day. Company-disclosed scores stay unverified until independent tests land.
+        Open a source link on any card for the original report.
+      </footer>
+      <nav class="bottom">
+        <div><b>Feed</b>Today</div>
+        <div><b>Labs</b>Models</div>
+        <div><b>Impact</b>Why it matters</div>
+      </nav>
+    </div>
+  </div>
+  <audio id="player" preload="none"></audio>
+  <script>
+    const NARRATION = {"date": "2026-12-31", "name": "Neha", "voice": "en-IN-NeerjaNeural", "voice_hi": "hi-IN-SwaraNeural", "stories": [{"id": "how-google-labs-the-experimental-unit-behind-gem", "handle": "googledeepmind", "category": "Tools", "text": "Google. How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek it How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "गूगल। जेमिनी नोटबुक, फ्लो और घरेलू एआई एजेंट सीसी के पीछे की प्रायोगिक इकाई Google लैब्स, इसे खोजने के लिए छोटी टीमों और त्वरित पिवोट्स का उपयोग कैसे करती है। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/how-google-labs-the-experimental-unit-behind-gem.mp3", "audio_hi": "audio/2026-12-31/how-google-labs-the-experimental-unit-behind-gem-hi.mp3"}, {"id": "grok-5-and-river-1-base", "handle": "xai", "category": "Models", "text": "xAI. Grok 5 and River-1-Base On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Their score of 60 is 25 points higher than SpaceX’s previous strongest model, Grok 4.7. In related news, also releasing today is River-1-Base from newcomer River. Why it matters. This development from xAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एक्सएआई. ग्रोक 5 और रिवर-1-बेस वास्तविक दुनिया के स्पेसएक्स और टेस्ला इंजीनियरिंग बेंचमार्क पर, ग्रोक 5 सभी सार्वजनिक रूप से उपलब्ध मॉडलों से आगे है। उनका 60 का स्कोर स्पेसएक्स के पिछले सबसे मजबूत मॉडल, ग्रोक 4.7 से 25 अंक अधिक है। संबंधित समाचारों में, नवागंतुक रिवर से रिवर-1-बेस भी आज जारी हो रहा है। यह क्यों मायने रखती है। एक्सएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/grok-5-and-river-1-base.mp3", "audio_hi": "audio/2026-12-31/grok-5-and-river-1-base-hi.mp3"}, {"id": "tesla-reveals-optimus-gen-3-with-autonomous-socc", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. Tesla Reveals Optimus Gen 3 With Autonomous Soccer and Object Handling Tesla’s Optimus Gen 3 humanoid is shown playing soccer, dribbling and recovering from a failed grasp in a demonstration that the company says runs entirely on the robot’s cameras and onboard AI computing hardware, with no teleoperation. The December 31, 2026 reveal extends beyond athletics to shelf-to-tray handling, which an engineer says still needs work. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। टेस्ला ने ऑटोनॉमस सॉकर और ऑब्जेक्ट हैंडलिंग के साथ ऑप्टिमस जेन 3 का खुलासा किया टेस्ला के ऑप्टिमस जेन 3 ह्यूमनॉइड को एक प्रदर्शन में फुटबॉल खेलते, ड्रिबलिंग करते और एक असफल पकड़ से उबरते हुए दिखाया गया है, कंपनी का कहना है कि यह पूरी तरह से रोबोट के कैमरों और ऑनबोर्ड एआई कंप्यूटिंग हार्डवेयर पर चलता है, जिसमें कोई टेलीऑपरेशन नहीं है। 31 दिसंबर, 2026 का खुलासा एथलेटिक्स से परे शेल्फ-टू-ट्रे हैंडलिंग तक फैला हुआ है, जिस पर एक इंजीनियर का कहना है कि अभी भी काम की जरूरत है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/tesla-reveals-optimus-gen-3-with-autonomous-socc.mp3", "audio_hi": "audio/2026-12-31/tesla-reveals-optimus-gen-3-with-autonomous-socc-hi.mp3"}, {"id": "broadcom-reportedly-agrees-to-lend-oracle-up-to", "handle": "openai", "category": "Hardware", "text": "OpenAI. Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser Broadcom has reportedly agreed to lend Oracle up to $15.7 billion to purchase Jalapeño, the custom AI chip it developed with OpenAI, according to a December 29 report from The Information. Oracle’s agreement carries a fixed annual interest rate of 5.5% and is secured by the equipment being financed. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.", "text_hi": "ओपनएआई. ब्रॉडकॉम कथित तौर पर ओपनएआई के जलपीनो चिप्स के लिए ओरेकल को 15.7 बिलियन डॉलर तक का ऋण देने पर सहमत है। द इंफॉर्मेशन की 29 दिसंबर की रिपोर्ट के अनुसार, सेरेब्रस इज़ द रियल लूज़र ब्रॉडकॉम कथित तौर पर ओपनएआई के साथ विकसित की गई कस्टम एआई चिप जलेपीनो को खरीदने के लिए ओरेकल को 15.7 बिलियन डॉलर तक का ऋण देने पर सहमत हो गया है। Oracle के समझौते में 5.5% की निश्चित वार्षिक ब्याज दर है और यह वित्तपोषित उपकरण द्वारा सुरक्षित है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।", "audio": "audio/2026-12-31/broadcom-reportedly-agrees-to-lend-oracle-up-to.mp3", "audio_hi": "audio/2026-12-31/broadcom-reportedly-agrees-to-lend-oracle-up-to-hi.mp3"}, {"id": "ai-labs-hire-outside-safety-auditors-under-white", "handle": "openai", "category": "Safety", "text": "OpenAI. AI labs hire outside safety auditors under White House accord OpenAI, Anthropic, and Meta are among tech companies that agreed to police themselves under a voluntary agreement with the Trump administration. OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part of a non-binding accord they signed with the White House earlier this year, Director of National Intelligence Jay Clayton told Semafor Thursday. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "ओपनएआई. एआई प्रयोगशालाएं व्हाइट हाउस समझौते के तहत बाहरी सुरक्षा लेखा परीक्षकों को नियुक्त करती हैं। ओपनएआई, एंथ्रोपिक और मेटा उन तकनीकी कंपनियों में से हैं, जो ट्रम्प प्रशासन के साथ एक स्वैच्छिक समझौते के तहत खुद को नियंत्रित करने के लिए सहमत हुई हैं। नेशनल इंटेलिजेंस के निदेशक जे क्लेटन ने गुरुवार को सेमाफोर को बताया कि ओपनएआई, एंथ्रोपिक, मेटा और अन्य प्रमुख तकनीकी कंपनियों ने इस साल की शुरुआत में व्हाइट हाउस के साथ हस्ताक्षरित एक गैर-बाध्यकारी समझौते के हिस्से के रूप में अपनी एआई सुरक्षा की निगरानी के लिए स्वतंत्र फर्मों का सहारा लिया है। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/ai-labs-hire-outside-safety-auditors-under-white.mp3", "audio_hi": "audio/2026-12-31/ai-labs-hire-outside-safety-auditors-under-white-hi.mp3"}, {"id": "artificial-analysis-says-grok-5-ranks-fourth-on", "handle": "anthropic", "category": "Tools", "text": "Anthropic. Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "मानवशास्त्रीय। आर्टिफिशियल एनालिसिस का कहना है कि ग्रोक 5 अपने इंटेलिजेंस इंडेक्स में क्लॉड ओपस 5.6, फैबल 5.2 और जीपीटी-6.3 एस्ट्रा के बाद चौथे स्थान पर है और आर्टिफिशियल एनालिसिस का कहना है कि ग्रोक 5 अपने इंटेलिजेंस इंडेक्स में चौथे स्थान पर है, क्लॉड ओपस 5.6, फैबल 5.2 और जीपीटी-6.3 एस्ट्रा के बाद और जेमिनी 4 नियॉन से थोड़ा आगे - ग्रोक 5 इंटेलिजेंस इंडेक्स पर ग्रोक से 25 अंक ऊपर है। 4.7, एजेंटिक ज्ञान कार्य, कोडिंग और वैज्ञानिक तर्क पर मजबूत प्रदर्शन के साथ। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/artificial-analysis-says-grok-5-ranks-fourth-on.mp3", "audio_hi": "audio/2026-12-31/artificial-analysis-says-grok-5-ranks-fourth-on-hi.mp3"}, {"id": "chatgpt-outage-users-report-errors-across-openai", "handle": "openai", "category": "Tools", "text": "OpenAI. ChatGPT outage: users report errors across OpenAI | Internet News Users reported widespread access problems and error messages on ChatGPT on Thursday, according to Downdetector, while OpenAI's status page showed no incidents. Downdetector said user reports indicated problems with OpenAI beginning at 1953GMT. Data from the tracking site showed 84% of reported issues involved ChatGPT, while 11% pointed to problems with the app and 3% cited Codex. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "ओपनएआई. ChatGPT आउटेज: उपयोगकर्ता OpenAI में त्रुटियों की रिपोर्ट करते हैं | डाउनडिटेक्टर के अनुसार, इंटरनेट समाचार उपयोगकर्ताओं ने गुरुवार को चैटजीपीटी पर व्यापक पहुंच समस्याओं और त्रुटि संदेशों की सूचना दी, जबकि ओपनएआई के स्थिति पृष्ठ पर कोई घटना नहीं दिखाई दी। डाउनडिटेक्टर ने कहा कि उपयोगकर्ता रिपोर्टों ने 1953GMT से OpenAI के साथ समस्याओं का संकेत दिया है। ट्रैकिंग साइट के डेटा से पता चला है कि 84% रिपोर्ट किए गए मुद्दों में चैटजीपीटी शामिल है, जबकि 11% ने ऐप के साथ समस्याओं की ओर इशारा किया और 3% ने कोडेक्स का हवाला दिया। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/chatgpt-outage-users-report-errors-across-openai.mp3", "audio_hi": "audio/2026-12-31/chatgpt-outage-users-report-errors-across-openai-hi.mp3"}, {"id": "nsa-cisa-and-nist-confirm-ai-discovered-weakness", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Fir P-256, which secures most web TLS certificates, SSH keys, and even digital car keys, has the broadest impact. Chrome, Firefox, and Edge will stop trusting P-256 certificate authorities by March 15, 2027. NIST's roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। एनएसए, सीआईएसए और एनआईएसटी पुष्टि करते हैं कि एआई ने सार्वजनिक-कुंजी क्रिप्टोग्राफी में कमजोरियों का पता लगाया है - अमेरिकी सरकार तत्काल शमन का आग्रह करती है क्योंकि क्रोम और फ़िर पी-256, जो अधिकांश वेब टीएलएस प्रमाणपत्र, एसएसएच कुंजी और यहां तक ​​​​कि डिजिटल कार कुंजी को सुरक्षित करता है, का व्यापक प्रभाव पड़ता है। क्रोम, फ़ायरफ़ॉक्स और एज 15 मार्च, 2027 तक P-256 प्रमाणपत्र अधिकारियों पर भरोसा करना बंद कर देंगे। NIST के रोडमैप ने पहले अनुमान लगाया था कि P-256 और अन्य सार्वजनिक-कुंजी एल्गोरिदम को 2035 तक अस्वीकार कर दिया जाना चाहिए। यह क्यों मायने रखता है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/nsa-cisa-and-nist-confirm-ai-discovered-weakness.mp3", "audio_hi": "audio/2026-12-31/nsa-cisa-and-nist-confirm-ai-discovered-weakness-hi.mp3"}, {"id": "openai-coding-lead-parodies-anthropic-apology-to", "handle": "openai", "category": "Tools", "text": "OpenAI. OpenAI coding lead parodies Anthropic apology to spotlight ChatGPT and Codex The very next day, Thibault Sottiaux, OpenAI’s head of coding, took to X (formerly Twitter) to post a message mirroring Osmani’s language but with a noticeably sarcastic tone. The message, which closely echoed the structure and tone of Osmani’s statement, appeared to be less an admission of fault and more a jibe at Anthropic while promoting OpenAI’s own coding platforms, ChatGPT and Codex. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "ओपनएआई. ओपनएआई कोडिंग पैरोडी एंथ्रोपिक माफी से चैटजीपीटी और कोडेक्स को सुर्खियों में लाया गया। अगले ही दिन, ओपनएआई के कोडिंग प्रमुख थिबॉल्ट सॉटियाक्स ने एक्स (पूर्व में ट्विटर) पर उस्मानी की भाषा को प्रतिबिंबित करने वाला एक संदेश पोस्ट किया, लेकिन काफी व्यंग्यात्मक लहजे में। संदेश, जो उस्मानी के बयान की संरचना और लहजे को बारीकी से प्रतिध्वनित करता है, ओपनएआई के स्वयं के कोडिंग प्लेटफॉर्म, चैटजीपीटी और कोडेक्स को बढ़ावा देने के दौरान गलती की स्वीकारोक्ति कम और एंथ्रोपिक पर तंज अधिक प्रतीत होता है। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/openai-coding-lead-parodies-anthropic-apology-to.mp3", "audio_hi": "audio/2026-12-31/openai-coding-lead-parodies-anthropic-apology-to-hi.mp3"}, {"id": "no-needle-needed-play-your-records-with-an-iphon", "handle": "aiupdates", "category": "Models", "text": "AI Industry. No needle needed! Play your records with an iPhone camera and GPT instead An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software to read and interpret the grooves in vinyl records. Based on the somewhat muffled audio he posted on X, it worked. Beton told us he got inspiration for the project while working on using an iPhone camera to scan 35 mm film negatives. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। सुई की जरूरत नहीं! अपने रिकॉर्ड को आईफोन कैमरा और जीपीटी के साथ चलाएं। एक एआई शोधकर्ता ने विनाइल रिकॉर्ड में खांचे को पढ़ने और व्याख्या करने के लिए अपने आईफोन कैमरे और एआई-लिखित सॉफ़्टवेयर पर भरोसा करते हुए, सुई के बिना अपनी धुनों को बजाने का एक तरीका ढूंढ लिया है। एक्स पर उनके द्वारा पोस्ट किए गए कुछ दबे ऑडियो के आधार पर, यह काम कर गया। बेटन ने हमें बताया कि उन्हें इस परियोजना की प्रेरणा 35 मिमी फिल्म नकारात्मक को स्कैन करने के लिए iPhone कैमरे का उपयोग करने के दौरान मिली। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/no-needle-needed-play-your-records-with-an-iphon.mp3", "audio_hi": "audio/2026-12-31/no-needle-needed-play-your-records-with-an-iphon-hi.mp3"}, {"id": "sovereign-ai-faces-a-real-world-test-as-enterpri", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. Sovereign AI faces a real-world test as enterprises confront gaps in control Sovereign AI strategies can meet every data residency requirement and still leave an enterprise vulnerable to a model provider cutting off access, a software vendor withholding updates or autonomous agents running up an unexpected bill. The gap between perceived and demonstrated control is already evident in theCUBE Research’s qualitative interviews with enterprise buyers. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। सॉवरेन एआई को वास्तविक दुनिया की परीक्षा का सामना करना पड़ता है क्योंकि उद्यमों को नियंत्रण में अंतराल का सामना करना पड़ता है। सॉवरेन एआई रणनीतियाँ हर डेटा रेजिडेंसी आवश्यकता को पूरा कर सकती हैं और फिर भी एक उद्यम को एक मॉडल प्रदाता द्वारा पहुंच में कटौती करने, एक सॉफ़्टवेयर विक्रेता द्वारा अपडेट रोकने या स्वायत्त एजेंटों द्वारा अप्रत्याशित बिल चलाने के कारण असुरक्षित छोड़ सकती हैं। उद्यम खरीदारों के साथ CUBE रिसर्च के गुणात्मक साक्षात्कार में कथित और प्रदर्शित नियंत्रण के बीच का अंतर पहले से ही स्पष्ट है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/sovereign-ai-faces-a-real-world-test-as-enterpri.mp3", "audio_hi": "audio/2026-12-31/sovereign-ai-faces-a-real-world-test-as-enterpri-hi.mp3"}, {"id": "river-ai-says-four-person-team-built-river-1-bas", "handle": "aiupdates", "category": "Models", "text": "AI Industry. River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days River AI released River-1-Base on December 31, 2026, giving researchers and companies access to a 2.66-trillion-parameter open-weight model with 52.8 billion parameters active per token and a native 1M-token context window. It is a pretrained base checkpoint for further specialization, rather than an instruction-tuned chat model. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। रिवर एआई का कहना है कि चार-व्यक्ति टीम ने लगभग 60 दिनों में रिवर-1-बेस का निर्माण किया। रिवर एआई ने 31 दिसंबर, 2026 को रिवर-1-बेस जारी किया, जिससे शोधकर्ताओं और कंपनियों को 2.66-ट्रिलियन-पैरामीटर ओपन-वेट मॉडल तक पहुंच प्राप्त हुई, जिसमें प्रति टोकन सक्रिय 52.8 बिलियन पैरामीटर और एक मूल 1M-टोकन संदर्भ विंडो थी। यह निर्देश-ट्यून किए गए चैट मॉडल के बजाय आगे की विशेषज्ञता के लिए एक पूर्व-प्रशिक्षित बेस चेकपॉइंट है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/river-ai-says-four-person-team-built-river-1-bas.mp3", "audio_hi": "audio/2026-12-31/river-ai-says-four-person-team-built-river-1-bas-hi.mp3"}, {"id": "justin-drake-urges-withdrawals-from-bn254-pools", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk Justin Drake urged users of Tornado Cash, RAILGUN and Privacy Pools to withdraw their funds “as soon as safely possible,” saying advances in AI could compromise BN254, the cryptographic curve on which those protocols rely. His December 31, 2026 warning also told users not to panic, rush withdrawals or fall for scams. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। जस्टिन ड्रेक ने एआई जोखिम का हवाला देते हुए बीएन254 पूल से निकासी का आग्रह किया जस्टिन ड्रेक ने टॉरनेडो कैश, रेलगन और प्राइवेसी पूल के उपयोगकर्ताओं से अपने फंड को \"जितनी जल्दी हो सके सुरक्षित रूप से\" निकालने का आग्रह किया, यह कहते हुए कि एआई में प्रगति बीएन254 से समझौता कर सकती है, क्रिप्टोग्राफ़िक वक्र जिस पर ये प्रोटोकॉल निर्भर हैं। उनकी 31 दिसंबर, 2026 की चेतावनी में उपयोगकर्ताओं से यह भी कहा गया कि वे घबराएं नहीं, जल्दबाजी में पैसा न निकालें या घोटालों में न फंसें। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/justin-drake-urges-withdrawals-from-bn254-pools.mp3", "audio_hi": "audio/2026-12-31/justin-drake-urges-withdrawals-from-bn254-pools-hi.mp3"}, {"id": "out-of-crypto-into-ai-why-treasury-firms-swapped", "handle": "aiupdates", "category": "Hardware", "text": "AI Industry. Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far. In September 2025, CleanCore Solutions, a maker of ozone-based cleaning products, became a Dogecoin treasury company. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.", "text_hi": "एआई उद्योग। क्रिप्टो से बाहर, एआई में: ट्रेजरी फर्मों ने डेटा सेंटरों के लिए टोकन की अदला-बदली क्यों की 2026 में, क्रिप्टो ट्रेजरी कंपनियों और बिटकॉइन खनिकों ने एआई का पीछा करने के लिए टोकन में अरबों डॉलर बेचे। यहां बताया गया है कि उन्होंने ऐसा क्यों किया, और दांव अब तक कैसे चल रहा है। सितंबर 2025 में, ओजोन-आधारित सफाई उत्पाद बनाने वाली कंपनी क्लीनकोर सॉल्यूशंस, डॉगकॉइन ट्रेजरी कंपनी बन गई। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।", "audio": "audio/2026-12-31/out-of-crypto-into-ai-why-treasury-firms-swapped.mp3", "audio_hi": "audio/2026-12-31/out-of-crypto-into-ai-why-treasury-firms-swapped-hi.mp3"}, {"id": "cmu-s-latent-space-programming-lifts-minimax-h3", "handle": "aiupdates", "category": "Models", "text": "AI Industry. CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। सीएमयू की लेटेंट स्पेस प्रोग्रामिंग मिनीमैक्स-एच3 को फिजिक्स-आईक्यू पर 64.9% तक बढ़ाती है। कार्नेगी मेलॉन के शोधकर्ताओं ने लेटेंट स्पेस प्रोग्रामिंग की शुरुआत की है, जो एक प्रशिक्षण-मुक्त विधि है जहां एलएलएम एक जमे हुए जेनरेटर मॉडल के लेटेंट्स को संपादित करता है। लेखकों ने फिजिक्स-आईक्यू वेरिफाइड पर मिनीमैक्स-एच3 के 39.8% से बढ़कर 64.9% होने की रिपोर्ट दी है। एक फ्रंटियर एलएलएम कोड लिखता है जो मॉडल की आंतरिक स्थिति को बदल देता है, और वजन स्थिर रहता है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/cmu-s-latent-space-programming-lifts-minimax-h3.mp3", "audio_hi": "audio/2026-12-31/cmu-s-latent-space-programming-lifts-minimax-h3-hi.mp3"}, {"id": "reduce-block-storage-costs-with-amazon-ebs-adapt", "handle": "amazon", "category": "Industry", "text": "Amazon. Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes. Why it matters. This development from Amazon can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "अमेज़न। अमेज़ॅन ईबीएस एडेप्टिव वॉल्यूम और एडब्ल्यूएस ट्रांसफॉर्म अमेज़ॅन ईबीएस एडेप्टिव वॉल्यूम (जीपी 3 ए और आईओ 2 ए) के साथ ब्लॉक स्टोरेज लागत को आपके द्वारा संग्रहीत डेटा पर बिल स्टोरेज कम करें, न कि आपके द्वारा प्रावधानित क्षमता, ताकि माइग्रेट किए गए वॉल्यूम खाली स्थान के लिए भुगतान किए बिना अपने ऑन-प्रिमाइसेस आकार को रख सकें। एडब्ल्यूएस ट्रांसफॉर्म माइग्रेशन मूल्यांकन के दौरान प्रत्येक कार्यभार के लिए सही ईबीएस वॉल्यूम प्रकार की सिफारिश करता है और इसे अनुकूली वॉल्यूम पर माइग्रेट करता है। यह क्यों मायने रखती है। अमेज़ॅन का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/reduce-block-storage-costs-with-amazon-ebs-adapt.mp3", "audio_hi": "audio/2026-12-31/reduce-block-storage-costs-with-amazon-ebs-adapt-hi.mp3"}, {"id": "south-korea-plans-physical-ai-push-and-frontier", "handle": "aiupdates", "category": "Models", "text": "AI Industry. South Korea Plans Physical AI Push and Frontier AI Development South Korea plans to localize core physical AI technologies and expand demonstrations at industrial sites in 2027, with Deputy Prime Minister and Science and ICT Minister Bae Kyung-hoon setting a goal of making the country a world leader in the field. In a New Year’s address dated January 1, 2027, Bae also said the ministry would begin developing frontier AI intended to compete with leading global models. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। दक्षिण कोरिया ने भौतिक एआई पुश और फ्रंटियर एआई विकास की योजना बनाई है। दक्षिण कोरिया ने 2027 में मुख्य भौतिक एआई प्रौद्योगिकियों को स्थानीय बनाने और औद्योगिक स्थलों पर प्रदर्शनों का विस्तार करने की योजना बनाई है, जिसमें उप प्रधान मंत्री और विज्ञान और आईसीटी मंत्री बे क्यूंग-हून ने देश को इस क्षेत्र में विश्व नेता बनाने का लक्ष्य रखा है। 1 जनवरी, 2027 को नए साल के संबोधन में, बीए ने यह भी कहा कि मंत्रालय अग्रणी वैश्विक मॉडलों के साथ प्रतिस्पर्धा करने के इरादे से फ्रंटियर एआई विकसित करना शुरू करेगा। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/south-korea-plans-physical-ai-push-and-frontier.mp3", "audio_hi": "audio/2026-12-31/south-korea-plans-physical-ai-push-and-frontier-hi.mp3"}, {"id": "how-ai-and-quantum-fears-crashed-bitcoin-in-2026", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. How AI and Quantum Fears Crashed Bitcoin in 2026 In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next. For most of crypto's history, the threat that a computer could crack Bitcoin's cryptography was a problem for the 2030s. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। 2026 में एआई और क्वांटम भय ने बिटकॉइन को कैसे ध्वस्त कर दिया, दिसंबर में एक सप्ताह में, एक सरकारी चेतावनी और एआई प्रयोगशालाओं के अस्पष्ट खुलासे ने बिटकॉइन को 50,000 डॉलर से नीचे भेज दिया। यहां बताया गया है कि क्या हुआ, वास्तव में क्या खतरा है और आगे क्या होगा। क्रिप्टो के अधिकांश इतिहास के लिए, 2030 के दशक में यह खतरा एक समस्या थी कि एक कंप्यूटर बिटकॉइन की क्रिप्टोग्राफ़ी को क्रैक कर सकता है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/how-ai-and-quantum-fears-crashed-bitcoin-in-2026.mp3", "audio_hi": "audio/2026-12-31/how-ai-and-quantum-fears-crashed-bitcoin-in-2026-hi.mp3"}, {"id": "is-anthropomorphism-skewing-our-understanding-of", "handle": "aiupdates", "category": "Models", "text": "AI Industry. Is anthropomorphism skewing our understanding of AI risks? As large language models push the frontier of technical sophistication, they drive concerns about inherent dangers in the technology. Discussions of such risks from artificial intelligence have overwhelmed the blogosphere. Understanding our predilection for anthropomorphism – and how it so often leads our own reasoning astray – is an essential prerequisite for understanding and thus mitigating the true risks of AI. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। क्या मानवरूपता एआई जोखिमों के बारे में हमारी समझ को बिगाड़ रही है? जैसे-जैसे बड़े भाषा मॉडल तकनीकी परिष्कार की सीमा को आगे बढ़ाते हैं, वे प्रौद्योगिकी में अंतर्निहित खतरों के बारे में चिंता पैदा करते हैं। कृत्रिम बुद्धिमत्ता से होने वाले ऐसे खतरों की चर्चाओं ने ब्लॉग जगत को अभिभूत कर दिया है। मानवरूपता के प्रति हमारी प्रवृत्ति को समझना - और यह कैसे अक्सर हमारे अपने तर्क को भटका देता है - समझने और इस प्रकार एआई के वास्तविक जोखिमों को कम करने के लिए एक आवश्यक शर्त है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/is-anthropomorphism-skewing-our-understanding-of.mp3", "audio_hi": "audio/2026-12-31/is-anthropomorphism-skewing-our-understanding-of-hi.mp3"}, {"id": "ftse-100-ends-the-year-10-up-despite-war-and-ris", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. FTSE 100 ends the year 10% up despite war and rising interest rates The FTSE 100 has equalled its longest run of annual gains, rising by more than 10% in 2026 despite war, rising interest rates and growing uncertainty over the artificial intelligence boom buffeting global markets. Britain’s ‘Footsie’ share index of the 100 most valuable companies listed in London ended the year at 10,954 points, a gain of 10.3%. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। युद्ध और बढ़ती ब्याज दरों के बावजूद एफटीएसई 100 ने वर्ष 10% ऊपर समाप्त किया। एफटीएसई 100 ने वार्षिक लाभ के अपने सबसे लंबे समय तक चलने की बराबरी कर ली है, युद्ध के बावजूद 2026 में 10% से अधिक की वृद्धि, बढ़ती ब्याज दरें और वैश्विक बाजारों में आर्टिफिशियल इंटेलिजेंस बूम पर बढ़ती अनिश्चितता। लंदन में सूचीबद्ध 100 सबसे मूल्यवान कंपनियों में से ब्रिटेन का 'फूट्सी' शेयर सूचकांक वर्ष के अंत में 10.3% की बढ़त के साथ 10,954 अंक पर रहा। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/ftse-100-ends-the-year-10-up-despite-war-and-ris.mp3", "audio_hi": "audio/2026-12-31/ftse-100-ends-the-year-10-up-despite-war-and-ris-hi.mp3"}, {"id": "frontier-radar-6-thinking-in-the-age-of-its-tech", "handle": "anthropic", "category": "Models", "text": "Anthropic. Frontier Radar #6: Thinking in the age of its technological reproducibility Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "मानवशास्त्रीय। फ्रंटियर रडार #6: इसकी तकनीकी पुनरुत्पादकता के युग में विचार करते हुए मानवविज्ञानी गणितज्ञ लेवेंट एल्पोगे ने क्लाउड के साथ रीमैन परिकल्पना को साबित किया, फिर भी उन्होंने इस उपलब्धि को \"एक प्रमुख मार्गदर्शक प्रकाश की हानि\" के रूप में वर्णित किया है। कला और कोड के बाद, गणितीय प्रमाण अब बस कुछ ही दूरी पर हैं। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/frontier-radar-6-thinking-in-the-age-of-its-tech.mp3", "audio_hi": "audio/2026-12-31/frontier-radar-6-thinking-in-the-age-of-its-tech-hi.mp3"}, {"id": "rice-of-electronics-faces-mixed-fortunes-in-202", "handle": "aiupdates", "category": "Research", "text": "AI Industry. ‘Rice of electronics’ faces mixed fortunes in 2027 as AI server demand grows A tiny but essential component known as the “rice of the electronics industry” is set for a tale of two markets in 2027, as growing demand from AI servers offsets a decline in everyday gadgets, according to research firm TrendForce. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। एआई सर्वर की मांग बढ़ने के कारण 2027 में 'राइस ऑफ इलेक्ट्रॉनिक्स' को मिश्रित भाग्य का सामना करना पड़ेगा। अनुसंधान फर्म ट्रेंडफोर्स के अनुसार, \"इलेक्ट्रॉनिक्स उद्योग के चावल\" के रूप में जाना जाने वाला एक छोटा लेकिन आवश्यक घटक 2027 में दो बाजारों की कहानी के लिए तैयार है, क्योंकि एआई सर्वर की बढ़ती मांग रोजमर्रा के गैजेट्स में गिरावट की भरपाई करती है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/rice-of-electronics-faces-mixed-fortunes-in-202.mp3", "audio_hi": "audio/2026-12-31/rice-of-electronics-faces-mixed-fortunes-in-202-hi.mp3"}, {"id": "caredge-reports-buyer-savings-from-ai-led-dealer", "handle": "aiupdates", "category": "Tools", "text": "AI Industry. CarEdge Reports Buyer Savings From AI-Led Dealer Negotiations CarEdge says its AI buying agent has handled 184,146 dealer-outreach sessions since July 2025, generating $102.9 million in buyer savings under the company’s quoted-price methodology. Its impact report, updated December 31, 2026, covers activity through December 30, 2026, and shows automated software sustaining price negotiations while collecting data CarEdge reuses in dealer ratings. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। CarEdge ने AI-लेड डीलर वार्ता से क्रेता बचत की रिपोर्ट दी है CarEdge का कहना है कि उसके AI खरीद एजेंट ने जुलाई 2025 से 184,146 डीलर-आउटरीच सत्रों को संभाला है, जिससे कंपनी की उद्धृत-मूल्य पद्धति के तहत खरीदार बचत में $ 102.9 मिलियन उत्पन्न हुए हैं। 31 दिसंबर, 2026 को अपडेट की गई इसकी प्रभाव रिपोर्ट, 30 दिसंबर, 2026 तक की गतिविधि को कवर करती है, और डीलर रेटिंग में CarEdge द्वारा पुन: उपयोग किए गए डेटा को एकत्र करते समय मूल्य वार्ता को बनाए रखने वाले स्वचालित सॉफ़्टवेयर को दिखाती है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/caredge-reports-buyer-savings-from-ai-led-dealer.mp3", "audio_hi": "audio/2026-12-31/caredge-reports-buyer-savings-from-ai-led-dealer-hi.mp3"}, {"id": "ai-didn-t-just-shake-indian-it-stocks-in-2026-it", "handle": "anthropic", "category": "Tools", "text": "Anthropic. AI Didn’t Just Shake Indian IT Stocks in 2026—It Broke Its Business Model An IT stocks rout that began with the threat of new AI tools turned into a year-long argument over who gets to keep the savings when work is faster. Indian IT’s biggest scare of the year started with a few add-ons for office work. In January, Anthropic released 11 plug-ins for Claude Cowork, its agent for workplace tasks. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "मानवशास्त्रीय। एआई ने 2026 में भारतीय आईटी शेयरों को हिलाया ही नहीं, बल्कि इसके बिजनेस मॉडल को भी तोड़ दिया। नए एआई टूल के खतरे के साथ शुरू हुई आईटी शेयरों की गिरावट साल भर चली बहस में बदल गई कि काम तेज होने पर बचत कौन करेगा। भारतीय आईटी में साल का सबसे बड़ा डर कार्यालय के काम के लिए कुछ ऐड-ऑन के साथ शुरू हुआ। जनवरी में, एंथ्रोपिक ने कार्यस्थल कार्यों के लिए अपने एजेंट क्लाउड कोवर्क के लिए 11 प्लग-इन जारी किए। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/ai-didn-t-just-shake-indian-it-stocks-in-2026-it.mp3", "audio_hi": "audio/2026-12-31/ai-didn-t-just-shake-indian-it-stocks-in-2026-it-hi.mp3"}, {"id": "changing-one-word-flips-ai-detector-pangram-s-ve", "handle": "aiupdates", "category": "Models", "text": "AI Industry. Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. Pangram, a supposedly reliable AI text detector, reached opposite conclusions about who wrote two versions of the same post. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। एक शब्द बदलने से एआई डिटेक्टर पंग्राम का फैसला 100 प्रतिशत एआई से पूरी तरह से मानव हो जाता है। एक पोस्ट में \"क्लाउड\" को \"क्रोम\" से बदलने से एआई डिटेक्टर पंग्राम का फैसला 100 प्रतिशत एआई से 100 प्रतिशत मानव हो जाता है। सीईओ मैक्स स्पेरो का कहना है कि सुधार पर काम चल रहा है, लेकिन पंग्राम अपनी टीम के लिए भी ब्लैक बॉक्स बना हुआ है। पंग्राम, एक कथित रूप से विश्वसनीय एआई टेक्स्ट डिटेक्टर, एक ही पोस्ट के दो संस्करण किसने लिखे, इसके विपरीत निष्कर्ष पर पहुंचा। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/changing-one-word-flips-ai-detector-pangram-s-ve.mp3", "audio_hi": "audio/2026-12-31/changing-one-word-flips-ai-detector-pangram-s-ve-hi.mp3"}, {"id": "she-spent-30-years-rewilding-patagonia-can-kris", "handle": "aiupdates", "category": "Policy", "text": "AI Industry. She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion? The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape. The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। उन्होंने पैटागोनिया को फिर से जंगल बनाने में 30 साल बिताए। क्या क्रिस टोमकिन्स अपनी विरासत को एक बड़े तकनीकी आक्रमण से बचा सकती है? पेटागोनिया क्लोथिंग के पूर्व सीईओ और उनके दिवंगत पति डौग ने दक्षिण अमेरिकी क्षेत्र में 16 राष्ट्रीय उद्यान बनाने में लाखों खर्च किए। लेकिन एआई का युग और धुर दक्षिणपंथ का उदय परिदृश्य बदल रहा है। एंडीज़ की बर्फ़-सफ़ेद चोटियाँ छूने में काफ़ी नज़दीक लगती हैं, लेकिन छोटा झाड़ीदार विमान सीधे उनकी ओर बढ़ता है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/she-spent-30-years-rewilding-patagonia-can-kris.mp3", "audio_hi": "audio/2026-12-31/she-spent-30-years-rewilding-patagonia-can-kris-hi.mp3"}, {"id": "google-treated-consent-as-a-speed-bump-in-the-ai", "handle": "googledeepmind", "category": "Safety", "text": "Google. Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent. At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts to add safety features. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "गूगल। Google ने AI दौड़ में सहमति को 'स्पीड बम्प' के रूप में माना - $ 1 बिलियन की गलत गणना जेमिनी को दलित स्थिति से बाहर निकालने के अपने जल्दबाजी के प्रयास में, टेक दिग्गज ने उपयोगकर्ताओं की सहमति को स्टीमरोल किया। 2024 के अंत में, Google अधिकारी चिंतित थे कि कंपनी का AI सहायक, जेमिनी, पर्याप्त तेज़ी से विकसित नहीं हो रहा था। अधिकारी कथित तौर पर 13 वर्ष से कम उम्र के बच्चों के लिए जेमिनी के एक संस्करण के लॉन्च में तेजी लाएंगे, कुछ मामलों में सुरक्षा सुविधाओं को जोड़ने के कर्मचारियों के प्रयासों को स्पष्ट रूप से अस्वीकार कर दिया जाएगा। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/google-treated-consent-as-a-speed-bump-in-the-ai.mp3", "audio_hi": "audio/2026-12-31/google-treated-consent-as-a-speed-bump-in-the-ai-hi.mp3"}, {"id": "2026-s-biggest-power-play", "handle": "aiupdates", "category": "Hardware", "text": "AI Industry. 2026’s biggest power play At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। 2026 का सबसे बड़ा पावर प्ले वर्ष की शुरुआत में, ग्रामीण लुइसियाना में मेटा के नए एआई डेटा सेंटर से सालाना न्यू ऑरलियन्स शहर द्वारा उपयोग की जाने वाली बिजली की तीन गुना खपत की उम्मीद थी। स्थानीय उपयोगिता एंटरगी का इरादा 27 अरब डॉलर की परियोजना की ऊर्जा मांगों को पूरा करने के लिए तीन नए गैस संयंत्र बनाने का था। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/2026-s-biggest-power-play.mp3", "audio_hi": "audio/2026-12-31/2026-s-biggest-power-play-hi.mp3"}, {"id": "anthropic-fends-off-hackers-as-ceo-dario-amodei", "handle": "anthropic", "category": "Safety", "text": "Anthropic. Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year. Why it matters. Anthropic users and security teams should check exposure and rotate credentials if they used the affected product.", "text_hi": "मानवशास्त्रीय। एंथ्रोपिक ने हैकरों को दूर रखा क्योंकि सीईओ डारियो अमोदेई ने सुरक्षा को अपनी \"सर्वोच्च प्राथमिकता\" बनाने का वादा किया। Google के विपरीत, एंथ्रोपिक ने इस सप्ताह हैकरों को दूर रखा, लेकिन सीईओ डारियो अमोदेई का कहना है कि भाग्य एक बड़ी भूमिका निभा सकता है। कंपनी ने अपने कुछ सर्वश्रेष्ठ डेवलपर्स को सुरक्षा भूमिकाओं में स्थानांतरित कर दिया है और अगले वर्ष सुरक्षा को अपनी \"सर्वोच्च प्राथमिकता\" बनाएगी। अमोदेई ने कहा कि एंथ्रोपिक जनवरी में उन प्रयासों को आगे बढ़ाएगा, जिससे नए साल के लिए सुरक्षा उसकी \"सर्वोच्च प्राथमिकता\" बन जाएगी। यह क्यों मायने रखती है। एंथ्रोपिक उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।", "audio": "audio/2026-12-31/anthropic-fends-off-hackers-as-ceo-dario-amodei.mp3", "audio_hi": "audio/2026-12-31/anthropic-fends-off-hackers-as-ceo-dario-amodei-hi.mp3"}, {"id": "us-stock-market-amd-vs-nvidia-which-ai-chip-stoc", "handle": "nvidia", "category": "Hardware", "text": "NVIDIA. US stock market: AMD vs Nvidia - which AI chip stock is a better buy in 2027; comparison, analysis by experts US stock market: AMD shares have more than doubled in 2026, while Nvidia stock has slumped nearly 28 per cent. However, as investors look ahead to 2027, market experts favour Nvidia over AMD on a risk-reward basis. Vinit Bolinjkar, Head of Research at Ventura, prefers Nvidia over AMD for 2027, given the former's dominance in the AI infrastructure space. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.", "text_hi": "एनवीडिया। अमेरिकी शेयर बाजार: एएमडी बनाम एनवीडिया - 2027 में कौन सा एआई चिप स्टॉक खरीदना बेहतर है; तुलना, विशेषज्ञों द्वारा विश्लेषण अमेरिकी शेयर बाजार: 2026 में एएमडी शेयर दोगुने से अधिक हो गए हैं, जबकि एनवीडिया स्टॉक लगभग 28 प्रतिशत गिर गया है। हालाँकि, जैसा कि निवेशक 2027 की ओर देख रहे हैं, बाजार विशेषज्ञ जोखिम-इनाम के आधार पर एएमडी के मुकाबले एनवीडिया का पक्ष लेते हैं। वेंचुरा के शोध प्रमुख विनीत बोलिंजकर, एआई इंफ्रास्ट्रक्चर क्षेत्र में एनवीडिया के प्रभुत्व को देखते हुए, 2027 के लिए एएमडी की तुलना में एनवीडिया को प्राथमिकता देते हैं। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।", "audio": "audio/2026-12-31/us-stock-market-amd-vs-nvidia-which-ai-chip-stoc.mp3", "audio_hi": "audio/2026-12-31/us-stock-market-amd-vs-nvidia-which-ai-chip-stoc-hi.mp3"}, {"id": "spacex-tried-to-train-grok-on-1-mn-claude-coding", "handle": "anthropic", "category": "Tools", "text": "Anthropic. SpaceX Tried to Train Grok on 1 Mn Claude Coding Examples: Report SpaceX and Tesla disabled employee access to Anthropic’s artificial intelligence models in November after senior Anthropic executives complained that SpaceX engineers had used Claude outputs to train its Grok AI model, according to a report from The New York Times (NYT). Musk also characterised the Claude-generated coding examples as a microscopic fraction of Grok's approximately 130 trillion training tokens. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "मानवशास्त्रीय। स्पेसएक्स ने ग्रोक को 1 मिलियन क्लाउड कोडिंग उदाहरणों पर प्रशिक्षित करने का प्रयास किया: रिपोर्ट द न्यूयॉर्क टाइम्स (एनवाईटी) की एक रिपोर्ट के अनुसार, स्पेसएक्स और टेस्ला ने नवंबर में एंथ्रोपिक के कृत्रिम बुद्धिमत्ता मॉडल तक कर्मचारियों की पहुंच को अक्षम कर दिया था, क्योंकि वरिष्ठ एंथ्रोपिक अधिकारियों ने शिकायत की थी कि स्पेसएक्स इंजीनियरों ने अपने ग्रोक एआई मॉडल को प्रशिक्षित करने के लिए क्लाउड आउटपुट का उपयोग किया था। मस्क ने क्लाउड-जनरेटेड कोडिंग उदाहरणों को ग्रोक के लगभग 130 ट्रिलियन प्रशिक्षण टोकन के सूक्ष्म अंश के रूप में भी चित्रित किया। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/spacex-tried-to-train-grok-on-1-mn-claude-coding.mp3", "audio_hi": "audio/2026-12-31/spacex-tried-to-train-grok-on-1-mn-claude-coding-hi.mp3"}, {"id": "black-box-the-chatbots-life-raft-ep-4-podcast", "handle": "aiupdates", "category": "Industry", "text": "AI Industry. Black Box: The Chatbots | Life Raft | Ep 4 – podcast More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.", "text_hi": "एआई उद्योग। ब्लैक बॉक्स: चैटबॉट्स | जीवन बेड़ा | एपिसोड 4 - पॉडकास्ट एक अरब से अधिक लोग अचानक हमारे साथ जुड़ने के लिए डिज़ाइन किए गए एआई चैटबॉट्स से बात कर रहे हैं। हम उनके साथ अपने गहरे रहस्य साझा कर रहे हैं, अपनी भलाई के लिए उन पर भरोसा कर रहे हैं और उनकी सलाह पर काम कर रहे हैं। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।", "audio": "audio/2026-12-31/black-box-the-chatbots-life-raft-ep-4-podcast.mp3", "audio_hi": "audio/2026-12-31/black-box-the-chatbots-life-raft-ep-4-podcast-hi.mp3"}]};
+    const buttons = document.querySelectorAll('.filter');
+    const stories = document.querySelectorAll('.story');
+    const posts = document.querySelectorAll('.post');
+    const hero = document.querySelector('.hero');
+    const filters = document.querySelector('.filters');
+    const player = document.getElementById('player');
+    let category = 'All';
+    let handle = 'All';
+    let queue = [];
+    let playing = false;
+    let lang = 'en';
+    let session = 0;
+    let clip = 0;
+    let activeFinish = null;
+    let activeSpeech = null;
+
+    function applyFilters() {
+      posts.forEach(post => {
+        const categoryOk = category === 'All' || post.dataset.category === category;
+        const handleOk = handle === 'All' || post.dataset.handle === handle;
+        post.style.display = (categoryOk && handleOk) ? '' : 'none';
+      });
+      const companyView = handle !== 'All';
+      hero?.classList.toggle('hidden', companyView);
+      filters?.classList.toggle('hidden', companyView);
+    }
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      category = btn.dataset.filter;
+      applyFilters();
+    }));
+    stories.forEach(btn => btn.addEventListener('click', () => {
+      stories.forEach(s => s.classList.remove('active'));
+      btn.classList.add('active');
+      handle = btn.dataset.handle;
+      applyFilters();
+      stopListening();
+      if (handle !== 'All') {
+        const first = [...posts].find(post => post.style.display !== 'none');
+        first?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }));
+    function visibleStories() {
+      const byId = Object.fromEntries((NARRATION.stories || []).map(item => [item.id, item]));
+      return [...posts]
+        .filter(post => post.style.display !== 'none')
+        .map(post => byId[post.id] || {
+          id: post.id,
+          handle: post.dataset.handle,
+          text: post.querySelector('h2')?.textContent + '. ' + (post.querySelector('.caption')?.textContent || ''),
+          text_hi: '',
+          audio: '',
+          audio_hi: ''
+        });
+    }
+
+    function markSpeaking(id) {
+      posts.forEach(post => post.classList.toggle('speaking', post.id === id));
+    }
+
+    function haltPlayback() {
+      clip += 1;
+      if (activeFinish) {
+        const finish = activeFinish;
+        activeFinish = null;
+        finish('aborted');
+      }
+      if (activeSpeech) {
+        const finish = activeSpeech;
+        activeSpeech = null;
+        finish();
+      }
+      player.pause();
+      player.removeAttribute('src');
+      window.speechSynthesis?.cancel();
+    }
+
+    function stopListening() {
+      playing = false;
+      session += 1;
+      queue = [];
+      haltPlayback();
+      markSpeaking('');
+    }
+
+    function femaleVoice(wantHi) {
+      const voices = window.speechSynthesis?.getVoices?.() || [];
+      const langPrefix = wantHi ? 'hi' : 'en';
+      return voices.find(voice => voice.lang.toLowerCase().startsWith(langPrefix) && /female|neerja|swara|heera|zira|samantha|lekha/i.test(voice.name))
+        || voices.find(voice => voice.lang.toLowerCase().startsWith(langPrefix))
+        || null;
+    }
+
+    function speakFallback(text, wantHi, token) {
+      return new Promise(resolve => {
+        if (!window.speechSynthesis || !text || token !== session) {
+          resolve();
+          return;
+        }
+        const myClip = clip;
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          if (activeSpeech === finish) activeSpeech = null;
+          resolve();
+        };
+        activeSpeech = finish;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.rate = 1;
+        utter.pitch = 1.05;
+        const voice = femaleVoice(wantHi);
+        if (voice) utter.voice = voice;
+        utter.lang = wantHi ? 'hi-IN' : 'en-IN';
+        utter.onend = () => { if (myClip === clip) finish(); };
+        utter.onerror = () => { if (myClip === clip) finish(); };
+        window.speechSynthesis.speak(utter);
+      });
+    }
+
+    function playFile(src, token) {
+      return new Promise(resolve => {
+        if (!src || token !== session) {
+          resolve(false);
+          return;
+        }
+        if (activeFinish) {
+          const previous = activeFinish;
+          activeFinish = null;
+          previous('aborted');
+        }
+        clip += 1;
+        const myClip = clip;
+        let settled = false;
+        let started = false;
+        const finish = (result) => {
+          if (settled) return;
+          settled = true;
+          if (activeFinish === finish) activeFinish = null;
+          player.removeEventListener('ended', onDone);
+          player.removeEventListener('error', onError);
+          resolve(result);
+        };
+        const onDone = () => {
+          if (myClip === clip) finish(true);
+        };
+        const onError = () => {
+          if (myClip !== clip) return;
+          player.pause();
+          finish(started ? true : false);
+        };
+        activeFinish = finish;
+        player.addEventListener('ended', onDone);
+        player.addEventListener('error', onError);
+        player.src = src;
+        player.play().then(() => {
+          if (myClip === clip) started = true;
+        }).catch(() => {
+          if (myClip === clip) finish(false);
+        });
+      });
+    }
+
+    async function playNext(token) {
+      if (!playing || token !== session) return;
+      const item = queue.shift();
+      if (!item) {
+        stopListening();
+        return;
+      }
+      player.pause();
+      window.speechSynthesis?.cancel();
+      markSpeaking(item.id || '');
+      if (item.id) document.getElementById(item.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const wantHi = lang === 'hi';
+      const src = wantHi ? item.audio_hi : item.audio;
+      const played = await playFile(src, token);
+      if (!playing || token !== session || played === 'aborted') return;
+      if (!played) {
+        player.pause();
+        player.removeAttribute('src');
+        await speakFallback(wantHi ? (item.text_hi || item.text) : item.text, wantHi, token);
+      }
+      if (playing && token === session) playNext(token);
+    }
+
+    function startListening(wantHi) {
+      stopListening();
+      lang = wantHi ? 'hi' : 'en';
+      playing = true;
+      const token = session;
+      queue = visibleStories();
+      playNext(token);
+    }
+
+    const picker = document.getElementById('date-picker');
+    picker?.addEventListener('change', () => {
+      stopListening();
+      window.location.href = picker.value;
+    });
+    // Browsers can restore the old choice when coming back to this page.
+    window.addEventListener('pageshow', () => {
+      const current = picker?.querySelector('option[selected]');
+      if (current) picker.value = current.value;
+    });
+
+    document.getElementById('listen')?.addEventListener('click', () => startListening(false));
+    document.getElementById('listen-hi')?.addEventListener('click', () => startListening(true));
+    document.getElementById('stop-listen')?.addEventListener('click', stopListening);
+  </script>
+</body>
+</html>
