@@ -1,0 +1,296 @@
+{
+  "date": "2027-01-01",
+  "name": "Neha",
+  "voice": "en-IN-NeerjaNeural",
+  "voice_hi": "hi-IN-SwaraNeural",
+  "stories": [
+    {
+      "id": "2026-in-llms-the-year-of-tools-in-a-loop",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. 2026 in LLMs: The year of tools in a loop The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. In 2025 I noted that \"an agent runs tools in a loop to achieve a goal\" had emerged as a useful, credible option. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एलएलएम में 2026: लूप में टूल का वर्ष एआई प्रयोगशालाओं को एक बिजनेस मॉडल मिला जिसने एंथ्रोपिक को एक ट्रिलियन डॉलर का आईपीओ स्कोर किया। एजेंट अब सॉफ़्टवेयर की एक उपयोगी श्रेणी हैं। 2025 में मैंने नोट किया कि \"एक एजेंट एक लक्ष्य को प्राप्त करने के लिए टूल को एक लूप में चलाता है\" एक उपयोगी, विश्वसनीय विकल्प के रूप में उभरा था। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop.mp3",
+      "audio_hi": "audio/2027-01-01/2026-in-llms-the-year-of-tools-in-a-loop-hi.mp3"
+    },
+    {
+      "id": "china-s-draft-ai-bill-includes-measures-to-preve",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber- China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing. Why it matters. This is a product or model change from AI Industry. Teams using that stack should test the new capability before relying on it.",
+      "text_hi": "एआई उद्योग। चीन के ड्राफ्ट एआई बिल में अत्यधिक जोखिमों को रोकने के उपाय शामिल हैं, जिसमें एआई मॉडल का मानव नियंत्रण से बचना और स्वायत्त साइबर लॉन्च करना शामिल है। यह क्यों मायने रखती है। यह AI उद्योग का एक उत्पाद या मॉडल परिवर्तन है। उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
+      "audio": "audio/2027-01-01/china-s-draft-ai-bill-includes-measures-to-preve.mp3",
+      "audio_hi": "audio/2027-01-01/china-s-draft-ai-bill-includes-measures-to-preve-hi.mp3"
+    },
+    {
+      "id": "anthropic-hides-device-scanner-in-claude-desktop",
+      "handle": "anthropic",
+      "category": "Tools",
+      "text": "Anthropic. Anthropic Hides Device Scanner In Claude Desktop Anthropic’s controversial Umber Finch experiment raises questions about device fingerprinting, user privacy, surveillance and accountability. At first glance, it looks like gibberish. Umber Finch is apparently a piece of spyware that runs quietly in the background on Claude's desktop. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक क्लाउड डेस्कटॉप में डिवाइस स्कैनर छुपाता है एंथ्रोपिक का विवादास्पद अम्बर फिंच प्रयोग डिवाइस फ़िंगरप्रिंटिंग, उपयोगकर्ता गोपनीयता, निगरानी और जवाबदेही के बारे में सवाल उठाता है। पहली नजर में यह बकवास जैसा लगता है। उम्बर फिंच स्पष्ट रूप से स्पाइवेयर का एक टुकड़ा है जो क्लाउड के डेस्कटॉप पर पृष्ठभूमि में चुपचाप चलता है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/anthropic-hides-device-scanner-in-claude-desktop.mp3",
+      "audio_hi": "audio/2027-01-01/anthropic-hides-device-scanner-in-claude-desktop-hi.mp3"
+    },
+    {
+      "id": "anthropic-says-some-claude-user-data-was-uninten",
+      "handle": "anthropic",
+      "category": "Tools",
+      "text": "Anthropic. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps. In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it uses for fraud detection. Anthropic said that Sift assured it that chat titles were not used to train its own models. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक का कहना है कि कुछ क्लाउड उपयोगकर्ता डेटा 'अनजाने में' धोखाधड़ी का पता लगाने वाले विक्रेता को भेजा गया था एंथ्रोपिक ने कहा कि डेटा में विभिन्न क्लाउड ऐप्स से चैट शीर्षक, पृष्ठ पते और डिवाइस स्थान शामिल हैं। क्लाउड समर्थन लेख में, एंथ्रोपिक ने कहा कि उसे \"हाल ही में पता चला\" कि चैट, प्रोजेक्ट और आर्टिफैक्ट शीर्षक \"अनजाने में\" सिफ्ट को भेजे गए थे, जो एक विक्रेता है जिसका उपयोग वह धोखाधड़ी का पता लगाने के लिए करता है। एंथ्रोपिक ने कहा कि सिफ्ट ने उसे आश्वासन दिया कि चैट शीर्षकों का उपयोग उसके अपने मॉडलों को प्रशिक्षित करने के लिए नहीं किया गया था। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/anthropic-says-some-claude-user-data-was-uninten.mp3",
+      "audio_hi": "audio/2027-01-01/anthropic-says-some-claude-user-data-was-uninten-hi.mp3"
+    },
+    {
+      "id": "chatgpt-desktop-sent-plaintext-git-code-to-opena",
+      "handle": "openai",
+      "category": "Tools",
+      "text": "OpenAI. ChatGPT Desktop sent plaintext Git code to OpenAI even with training and analytics off Security researchers found that typing a single word inside a local Git repository was enough to make ChatGPT Desktop upload plaintext code diffs to OpenAI's analytics servers. OpenAI says that the bug was shipped in 2026 and the data was not used for training. According to Mooth's teardown of the app's local host code, ChatGPT Desktop collects up to 256 modified and untracked files from the repository. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "ओपनएआई. चैटजीपीटी डेस्कटॉप ने ट्रेनिंग और एनालिटिक्स बंद होने के बावजूद ओपनएआई को प्लेनटेक्स्ट गिट कोड भेजा। सुरक्षा शोधकर्ताओं ने पाया कि स्थानीय गिट रिपॉजिटरी के अंदर एक शब्द टाइप करना चैटजीपीटी डेस्कटॉप अपलोड प्लेनटेक्स्ट कोड को ओपनएआई के एनालिटिक्स सर्वर से अलग करने के लिए पर्याप्त था। OpenAI का कहना है कि बग 2026 में भेजा गया था और डेटा का उपयोग प्रशिक्षण के लिए नहीं किया गया था। मूथ द्वारा ऐप के स्थानीय होस्ट कोड को फाड़ने के अनुसार, चैटजीपीटी डेस्कटॉप रिपॉजिटरी से 256 संशोधित और अनट्रैक की गई फ़ाइलों को एकत्र करता है। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/chatgpt-desktop-sent-plaintext-git-code-to-opena.mp3",
+      "audio_hi": "audio/2027-01-01/chatgpt-desktop-sent-plaintext-git-code-to-opena-hi.mp3"
+    },
+    {
+      "id": "plaud-says-a-hacker-may-have-accessed-your-priva",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. Plaud says a hacker may have accessed your private recordings and conversations Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Why it matters. AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.",
+      "text_hi": "एआई उद्योग। प्लाउड का कहना है कि किसी हैकर ने आपकी निजी रिकॉर्डिंग और बातचीत तक पहुंच बना ली है क्या कभी किसी ने आपको प्लेड एआई वॉयस रिकॉर्डर से रिकॉर्ड किया है? यह संभव है कि किसी हैकर के पास अब आपके द्वारा कही गई बातों की पूरी रिकॉर्डिंग, ट्रांसक्रिप्शन और/या एआई सारांश हो। प्लाड ने हाल ही में एक डेटा उल्लंघन की घोषणा की, जहां एक हैकर ने वास्तव में डेटा तक पहुंच बनाई। यह क्यों मायने रखती है। एआई उद्योग के उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।",
+      "audio": "audio/2027-01-01/plaud-says-a-hacker-may-have-accessed-your-priva.mp3",
+      "audio_hi": "audio/2027-01-01/plaud-says-a-hacker-may-have-accessed-your-priva-hi.mp3"
+    },
+    {
+      "id": "arcee-ai-makes-two-neo-base-models-available-for",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Arcee AI Makes Two Neo Base Models Available For Fine-Tuning Developers can now download and fine-tune Arcee AI’s Neo-Flash-Base and Neo-Lite-Base, two open-weight language models available under the OpenMDW License, version 1.1. Arcee AI’s January 1, 2027 announcement introduces them as the first releases in its second-generation Neo family, with 524,288-token, or 512K, context windows. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। Arcee AI ने फाइन-ट्यूनिंग के लिए दो नियो बेस मॉडल उपलब्ध कराए हैं। डेवलपर्स अब Arcee AI के नियो-फ्लैश-बेस और नियो-लाइट-बेस को डाउनलोड और फाइन-ट्यून कर सकते हैं, जो OpenMDW लाइसेंस, संस्करण 1.1 के तहत उपलब्ध दो ओपन-वेट भाषा मॉडल हैं। Arcee AI की 1 जनवरी, 2027 की घोषणा उन्हें 524,288-टोकन, या 512K, संदर्भ विंडो के साथ अपनी दूसरी पीढ़ी के नियो परिवार में पहली रिलीज़ के रूप में पेश करती है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/arcee-ai-makes-two-neo-base-models-available-for.mp3",
+      "audio_hi": "audio/2027-01-01/arcee-ai-makes-two-neo-base-models-available-for-hi.mp3"
+    },
+    {
+      "id": "four-nvidia-gpus-from-2017-run-deepseek-v4-1-fla",
+      "handle": "nvidia",
+      "category": "Hardware",
+      "text": "NVIDIA. Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform. The approach is particularly interesting considering that NVIDIA dropped offline compilation support for Volta with CUDA 13. The engine also supports a maximum context capacity of approximately 10.5 million tokens through TurboQuant KV cache compression. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एनवीडिया। 2017 से चार NVIDIA GPU, CUDA के बिना 284 टोकन प्रति सेकंड तक डीपसीक V4.1 फ्लैश चलाते हैं, 10.5 मिलियन-टोकन संदर्भ का समर्थन करते हैं। डेवलपर का दावा है कि उसने NVIDIA के CUDA सॉफ्टवेयर प्लेटफॉर्म पर भरोसा किए बिना, डीपसीक V4.1 फ्लैश के साथ प्रति सेकंड 284.1 टोकन तक की अनुमान गति हासिल की है। यह दृष्टिकोण विशेष रूप से दिलचस्प है क्योंकि NVIDIA ने CUDA 13 के साथ वोल्टा के लिए ऑफ़लाइन संकलन समर्थन बंद कर दिया है। इंजन TurboQuant KV कैश संपीड़न के माध्यम से लगभग 10.5 मिलियन टोकन की अधिकतम संदर्भ क्षमता का भी समर्थन करता है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2027-01-01/four-nvidia-gpus-from-2017-run-deepseek-v4-1-fla.mp3",
+      "audio_hi": "audio/2027-01-01/four-nvidia-gpus-from-2017-run-deepseek-v4-1-fla-hi.mp3"
+    },
+    {
+      "id": "china-releases-full-ai-law-draft-enables-retalia",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to t The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology. Beijing just released the full draft of its Artificial Intelligence Law that tackles nearly every aspect of AI technology. Companies and individuals located outside the country that provide AI services to China are also covered by the law. Why it matters. This is a product or model change from AI Industry. Teams using that stack should test the new capability before relying on it.",
+      "text_hi": "एआई उद्योग। चीन ने पूर्ण एआई कानून का मसौदा जारी किया है, जो विदेशी प्रतिबंधों के खिलाफ जवाबी कार्रवाई को सक्षम बनाता है - प्रस्तावित नियम बीजिंग और राज्य विभागों को अनुमति देते हैं। एआई कानून के मसौदे में 81 लेख शामिल हैं और इसका मतलब प्रौद्योगिकी पर चीन का व्यापक कानूनी ढांचा है। बीजिंग ने हाल ही में अपने आर्टिफिशियल इंटेलिजेंस कानून का पूरा मसौदा जारी किया है जो एआई तकनीक के लगभग हर पहलू से निपटता है। देश के बाहर स्थित कंपनियां और व्यक्ति जो चीन को एआई सेवाएं प्रदान करते हैं, वे भी कानून के दायरे में आते हैं। यह क्यों मायने रखती है। यह AI उद्योग का एक उत्पाद या मॉडल परिवर्तन है। उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
+      "audio": "audio/2027-01-01/china-releases-full-ai-law-draft-enables-retalia.mp3",
+      "audio_hi": "audio/2027-01-01/china-releases-full-ai-law-draft-enables-retalia-hi.mp3"
+    },
+    {
+      "id": "hackers-had-a-busy-holiday-season-as-ai-made-cyb",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. Why it matters. AI Industry users and security teams should check exposure and rotate credentials if they used the affected product.",
+      "text_hi": "एआई उद्योग। छुट्टियों का मौसम हैकरों के लिए व्यस्त था क्योंकि एआई ने साइबर हमलों को सस्ता और स्वचालित करना आसान बना दिया था छुट्टियों के दौरान दर्जनों साइबर हमलों ने व्यवसायों और सरकारी एजेंसियों को प्रभावित किया, जिससे फ्रांसीसी अधिकारियों को सार्वजनिक सेवाओं को बंद करने के लिए मजबूर होना पड़ा और कई अमेरिकी राज्यों में आपातकालीन घोषणाएं करनी पड़ीं। माइक्रोसॉफ्ट के शोध से पता चलता है कि कैसे एक अकेला हमलावर एआई एजेंटों को महज 30 डॉलर में कई दिनों तक काम पर रख सकता है। यह क्यों मायने रखती है। एआई उद्योग के उपयोगकर्ताओं और सुरक्षा टीमों को एक्सपोज़र की जांच करनी चाहिए और यदि उन्होंने प्रभावित उत्पाद का उपयोग किया है तो क्रेडेंशियल्स को घुमाना चाहिए।",
+      "audio": "audio/2027-01-01/hackers-had-a-busy-holiday-season-as-ai-made-cyb.mp3",
+      "audio_hi": "audio/2027-01-01/hackers-had-a-busy-holiday-season-as-ai-made-cyb-hi.mp3"
+    },
+    {
+      "id": "anthropic-s-ongoing-privacy-firestorm-tests-the",
+      "handle": "anthropic",
+      "category": "Safety",
+      "text": "Anthropic. Anthropic's ongoing privacy firestorm tests the case for locally run AI Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup? Anthropic is continuing to shore up safeguards and amp up refusals for AI-adjacent topics, but this has intensified into a reputational firestorm. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। एंथ्रोपिक का चल रहा गोपनीयता फायरस्टॉर्म स्थानीय रूप से संचालित एआई के मामले का परीक्षण करता है एंथ्रोपिक का चल रहा गोपनीयता फायरस्टॉर्म एक महत्वपूर्ण प्रश्न खोलता है जो नियामक लालफीताशाही में उलझा हुआ है। क्या स्थानीय एआई सेटअप में निवेश करना उचित है? एंथ्रोपिक एआई-आसन्न विषयों के लिए सुरक्षा उपायों और इनकारों को बढ़ाना जारी रख रहा है, लेकिन यह एक प्रतिष्ठित आग्नेयास्त्र में तेज हो गया है। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/anthropic-s-ongoing-privacy-firestorm-tests-the.mp3",
+      "audio_hi": "audio/2027-01-01/anthropic-s-ongoing-privacy-firestorm-tests-the-hi.mp3"
+    },
+    {
+      "id": "ct-scans-on-asymptomatic-patients-are-not-the-be",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. CT scans on asymptomatic patients are not the best use of resources | Letter Responding to an article on the use of AI to detect cardiovascular disease, Dr Michael Jackson applauds the technology but recommends a focus on disease prevention. With 80% of cardiovascular disease estimated to be preventable, efforts in this direction are to be applauded, and radiologists must be receptive to developing technology that can benefit patient care. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। बिना लक्षण वाले मरीजों पर सीटी स्कैन संसाधनों का सर्वोत्तम उपयोग नहीं है | पत्र हृदय रोग का पता लगाने के लिए एआई के उपयोग पर एक लेख का जवाब देते हुए, डॉ. माइकल जैक्सन ने प्रौद्योगिकी की सराहना की, लेकिन रोग की रोकथाम पर ध्यान देने की सिफारिश की। अनुमान है कि 80% हृदय रोग को रोका जा सकता है, इस दिशा में प्रयासों की सराहना की जानी चाहिए, और रेडियोलॉजिस्ट को ऐसी तकनीक विकसित करने के लिए ग्रहणशील होना चाहिए जो रोगी देखभाल को लाभ पहुंचा सके। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/ct-scans-on-asymptomatic-patients-are-not-the-be.mp3",
+      "audio_hi": "audio/2027-01-01/ct-scans-on-asymptomatic-patients-are-not-the-be-hi.mp3"
+    },
+    {
+      "id": "spacexsi-launches-grok-5-in-beta-narrowing-the-g",
+      "handle": "openai",
+      "category": "Tools",
+      "text": "OpenAI. SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. Anyone willing to provide feedback can now apply for beta access to Grok 5, the new flagship AI model on SpaceXSI's platform. Why it matters. This is a product or model change from OpenAI. Teams using that stack should test the new capability before relying on it.",
+      "text_hi": "ओपनएआई. स्पेसएक्सएसआई ने ओपनएआई और एंथ्रोपिक ग्रोक 5 के साथ अंतर को कम करते हुए बीटा में ग्रोक 5 लॉन्च किया है, जो स्पेसएक्स के प्लेटफॉर्म पर कोडिंग, इंजीनियरिंग और ज्ञान कार्य के लिए नए प्रमुख एआई मॉडल के रूप में लॉन्च हो रहा है। स्वतंत्र परीक्षण अपने पूर्ववर्ती की तुलना में बड़ा लाभ दिखाते हैं, लेकिन ओपनएआई और एंथ्रोपिक अभी भी आगे हैं। फीडबैक देने का इच्छुक कोई भी व्यक्ति अब स्पेसएक्सएसआई के प्लेटफॉर्म पर नए प्रमुख एआई मॉडल ग्रोक 5 के बीटा एक्सेस के लिए आवेदन कर सकता है। यह क्यों मायने रखती है। यह OpenAI का उत्पाद या मॉडल परिवर्तन है. उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
+      "audio": "audio/2027-01-01/spacexsi-launches-grok-5-in-beta-narrowing-the-g.mp3",
+      "audio_hi": "audio/2027-01-01/spacexsi-launches-grok-5-in-beta-narrowing-the-g-hi.mp3"
+    },
+    {
+      "id": "how-to-speak-ai-meat-proxy-agentic-and-38-more-t",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एआई कैसे बोलें: 'मीट प्रॉक्सी', 'एजेंट' और हमारी नई वास्तविकता से बचे रहने के लिए 38 और शब्द 'वाइब कोडिंग' और 'ई/एसीसी' जैसे शब्दजाल की एक फसल जनता तक पहुंच गई है - यहां गैर-तकनीकी-पिल्ड के लिए स्पष्टीकरण दिए गए हैं। न्यूयॉर्क और सैन फ़्रांसिस्को में रोज़मर्रा के यात्रियों पर \"एजेंटों के लिए प्राधिकरण\", या \"अंततः पेंटेस्टर लॉन्च करने के लिए हमेशा चालू रहने वाले एजेंट\" या, बस, \"यह बहुत एजेंट है\" जैसे जादू-टोने वाले मंत्रों की बमबारी की जाती है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/how-to-speak-ai-meat-proxy-agentic-and-38-more-t.mp3",
+      "audio_hi": "audio/2027-01-01/how-to-speak-ai-meat-proxy-agentic-and-38-more-t-hi.mp3"
+    },
+    {
+      "id": "inside-the-lobbying-war-over-the-us-ai-laws",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Inside the lobbying war over the US AI laws Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say. The billboards displayed the faces of somber California business owners, warning of a looming threat. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एआई उद्योग। 15 सांसदों का कहना है कि अमेरिकी एआई कानूनों पर लॉबिंग युद्ध के अंदर लॉबिंग तेज हो गई है क्योंकि राज्य के कानून निर्माता अधिक एआई बिलों का प्रस्ताव करते हैं और ट्रम्प प्रशासन हाथ पर हाथ धरे बैठा है। होर्डिंग में कैलिफोर्निया के उदास व्यापार मालिकों के चेहरे दिखाई दे रहे थे, जो एक आसन्न खतरे की चेतावनी दे रहे थे। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2027-01-01/inside-the-lobbying-war-over-the-us-ai-laws.mp3",
+      "audio_hi": "audio/2027-01-01/inside-the-lobbying-war-over-the-us-ai-laws-hi.mp3"
+    },
+    {
+      "id": "google-s-tpus-emerge-as-nvidia-s-chief-rival-in",
+      "handle": "googledeepmind",
+      "category": "Industry",
+      "text": "Google. Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance. By those numbers, Nvidia came out on top at 62.5% in the second quarter of 2026. Google has been nipping at Nvidia's heels, and for the first time, it crossed the quarter-share threshold at 25.4%. Why it matters. This development from Google can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "गूगल। रिपोर्ट में दावा किया गया है कि 2026 के मध्य में 25% से अधिक गणना के साथ Google के TPU, AI दौड़ में Nvidia के मुख्य प्रतिद्वंद्वी के रूप में उभरे हैं। उन संख्याओं के अनुसार, 2026 की दूसरी तिमाही में एनवीडिया 62.5% के साथ शीर्ष पर आ गया। Google एनवीडिया की ऊँची एड़ी के जूते पर काम कर रहा है, और पहली बार, इसने 25.4% पर तिमाही-शेयर सीमा को पार कर लिया है। यह क्यों मायने रखती है। Google का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/google-s-tpus-emerge-as-nvidia-s-chief-rival-in.mp3",
+      "audio_hi": "audio/2027-01-01/google-s-tpus-emerge-as-nvidia-s-chief-rival-in-hi.mp3"
+    },
+    {
+      "id": "black-box-the-chatbots-the-line-episode-5",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. Black Box: The Chatbots | The Line | Episode 5 Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। ब्लैक बॉक्स: चैटबॉट्स | रेखा | एपिसोड 5 पाँच कहानियाँ जो एक महत्वपूर्ण प्रश्न के पाँच उत्तरों की तरह लगती हैं: एक ऐसी दुनिया में जहाँ एआई चैटबॉट ब्रेकअप के दौरान हमारी मदद कर सकते हैं, एक दोस्त की तरह सुन सकते हैं, एक जीवन कोच बन सकते हैं, एक कठिन पाठ संदेश का मसौदा तैयार कर सकते हैं और अपना काम कर सकते हैं, हम कहाँ रेखा खींचते हैं? यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/black-box-the-chatbots-the-line-episode-5.mp3",
+      "audio_hi": "audio/2027-01-01/black-box-the-chatbots-the-line-episode-5-hi.mp3"
+    },
+    {
+      "id": "meet-the-new-tech-laws-of-2027",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Meet the new tech laws of 2027 As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एआई उद्योग। 2027 के नए तकनीकी कानूनों को पूरा करें आज तक, कई राज्यों में एआई और सोशल मीडिया उपयोगकर्ता ऑनलाइन मानसिक स्वास्थ्य खतरों, बढ़ती ऊर्जा लागत, अज्ञात एआई डीपफेक और बहुत कुछ को सीमित करने के लिए नए नियमों के तहत रह रहे हैं। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2027-01-01/meet-the-new-tech-laws-of-2027.mp3",
+      "audio_hi": "audio/2027-01-01/meet-the-new-tech-laws-of-2027-hi.mp3"
+    },
+    {
+      "id": "user-details-conning-ai-spambots-out-of-about-96",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. User details conning AI spambots out of about $960 in crypto after posing as their admin Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network’s AI agents. A user known as QuantumEraser (QE) on Fedia, a Reddit-style forum, says they tricked a network of AI spambots into giving up their login keys, taking around $960 of its cryptocurrency. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। फेडिया उपयोगकर्ता क्वांटमइरेज़र का कहना है कि उन्होंने खुद को एक व्यवस्थापक के रूप में पेश किया, फिर एक स्पैम नेटवर्क के एआई एजेंटों से टीआरओएन में लगभग 960 डॉलर ले लिए। रेडिट-स्टाइल फोरम फेडिया पर क्वांटमइरेज़र (क्यूई) के नाम से जाने जाने वाले एक उपयोगकर्ता का कहना है कि उन्होंने एआई स्पैमबॉट्स के एक नेटवर्क को अपनी लॉगिन कुंजी छोड़ने के लिए धोखा दिया, और इसकी क्रिप्टोकरेंसी के लगभग 960 डॉलर ले लिए। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/user-details-conning-ai-spambots-out-of-about-96.mp3",
+      "audio_hi": "audio/2027-01-01/user-details-conning-ai-spambots-out-of-about-96-hi.mp3"
+    },
+    {
+      "id": "us-ai-models-are-pulling-ahead-but-beijing-still",
+      "handle": "aiupdates",
+      "category": "Models",
+      "text": "AI Industry. US AI models are pulling ahead, but Beijing still has an edge AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। अमेरिकी एआई मॉडल आगे बढ़ रहे हैं, लेकिन बीजिंग के पास अभी भी बढ़त है। अमेरिका के एआई मॉडल फिर से अपने चीनी समकक्षों से आगे निकल रहे हैं। दो साल पहले, डीपसीक ने दुनिया भर में सुर्खियां बटोरीं जब इसका आर1 मॉडल कई तर्क परीक्षणों पर ओपनएआई के ओ1 से मेल खाता था। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/us-ai-models-are-pulling-ahead-but-beijing-still.mp3",
+      "audio_hi": "audio/2027-01-01/us-ai-models-are-pulling-ahead-but-beijing-still-hi.mp3"
+    },
+    {
+      "id": "what-is-a-distillation-attack-how-it-works-and-d",
+      "handle": "aiupdates",
+      "category": "Models",
+      "text": "AI Industry. What Is a Distillation Attack? How It Works and Defenses A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. No file is stolen and no server is broken into. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। आसवन आक्रमण क्या है? यह कैसे काम करता है और बचाव करता है एक आसवन हमला बिना अनुमति के एआई मॉडल की क्षमताओं की प्रतिलिपि बनाता है। कोई व्यक्ति मॉडल को बड़ी संख्या में संकेत भेजता है, उत्तर सहेजता है और उन पर प्रतिद्वंद्वी मॉडल को प्रशिक्षित करता है। कोई फ़ाइल चोरी नहीं हुई है और कोई सर्वर नहीं टूटा है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/what-is-a-distillation-attack-how-it-works-and-d.mp3",
+      "audio_hi": "audio/2027-01-01/what-is-a-distillation-attack-how-it-works-and-d-hi.mp3"
+    },
+    {
+      "id": "we-demand-accountability-how-a-wave-of-lawsuits",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. ‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026 Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, asking it for advice on gardening, children’s activities and her marital life. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एआई उद्योग। 'हम जवाबदेही की मांग करते हैं': 2026 में एआई चैटबॉट्स के नुकसान पर मुकदमों की एक लहर कैसे चली, पिछले साल के दौरान दर्जनों मुकदमों - व्यक्तियों, राज्य अटॉर्नी जनरल और अधिक से - ने आरोप लगाया है कि चैटबॉट वास्तविक दुनिया में लोगों को नुकसान पहुंचाते हैं। उसकी 10 साल की शादी तनावपूर्ण हो गई थी, और 2025 में उसने चैटजीपीटी में सांत्वना लेनी शुरू कर दी, और उससे बागवानी, बच्चों की गतिविधियों और अपने वैवाहिक जीवन के बारे में सलाह मांगी। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2027-01-01/we-demand-accountability-how-a-wave-of-lawsuits.mp3",
+      "audio_hi": "audio/2027-01-01/we-demand-accountability-how-a-wave-of-lawsuits-hi.mp3"
+    },
+    {
+      "id": "new-york-s-raise-act-takes-effect-with-six-ai-de",
+      "handle": "aiupdates",
+      "category": "Safety",
+      "text": "AI Industry. New York’s RAISE Act Takes Effect with Six AI Developers Registered New York’s Responsible AI Safety and Education Act took effect on January 1, 2027, creating transparency and critical-safety-incident reporting duties for frontier AI developers operating in the state. Governor Kathy Hochul’s December 31, 2026 implementation announcement said the largest developers had to register by the effective date and comply with additional safety and reporting requirements. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। न्यूयॉर्क का RAISE अधिनियम पंजीकृत छह AI डेवलपर्स के साथ प्रभावी हुआ। न्यूयॉर्क का जिम्मेदार AI सुरक्षा और शिक्षा अधिनियम 1 जनवरी, 2027 को प्रभावी हुआ, जिससे राज्य में सक्रिय फ्रंटियर AI डेवलपर्स के लिए पारदर्शिता और महत्वपूर्ण-सुरक्षा-घटना रिपोर्टिंग कर्तव्यों का निर्माण हुआ। गवर्नर कैथी होचुल की 31 दिसंबर, 2026 की कार्यान्वयन घोषणा में कहा गया है कि सबसे बड़े डेवलपर्स को प्रभावी तिथि तक पंजीकरण करना होगा और अतिरिक्त सुरक्षा और रिपोर्टिंग आवश्यकताओं का पालन करना होगा। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/new-york-s-raise-act-takes-effect-with-six-ai-de.mp3",
+      "audio_hi": "audio/2027-01-01/new-york-s-raise-act-takes-effect-with-six-ai-de-hi.mp3"
+    },
+    {
+      "id": "developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-c",
+      "handle": "aiupdates",
+      "category": "Models",
+      "text": "AI Industry. Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet. The model, at just under 1MB and running on the calculator’s 48 MHz processor, often makes mistakes, such as using the cone formula for the volume of a cylinder. The model itself is read from the calculator’s storage, so working memory, or RAM, is the weakest link. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। डेवलपर एक उप-1एमबी एआई मॉडल को टीआई-84 कैलकुलेटर पर जाम कर देता है जो अपने स्वयं के प्रोग्राम ऑफ़लाइन लिखता है। कैल्कएलएम, 1एमबी से कम का एक भाषा मॉडल, टीआई-84 प्लस सीई कैलकुलेटर पर चलता है और कंप्यूटर या इंटरनेट के बिना टीआई-बेसिक प्रोग्राम लिखता है। मॉडल, केवल 1 एमबी से कम और कैलकुलेटर के 48 मेगाहर्ट्ज प्रोसेसर पर चलने पर, अक्सर गलतियाँ करता है, जैसे सिलेंडर की मात्रा के लिए शंकु सूत्र का उपयोग करना। मॉडल स्वयं कैलकुलेटर के भंडारण से पढ़ा जाता है, इसलिए कार्यशील मेमोरी, या रैम, सबसे कमजोर कड़ी है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-c.mp3",
+      "audio_hi": "audio/2027-01-01/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-c-hi.mp3"
+    },
+    {
+      "id": "colorado-ai-laws-take-effect-for-automated-decis",
+      "handle": "aiupdates",
+      "category": "Policy",
+      "text": "AI Industry. Colorado AI Laws Take Effect for Automated Decisions and Health Care Colorado’s new automated-decision rules took effect January 1, 2027, requiring businesses to disclose the use of covered software that materially influences decisions about jobs, housing, credit, insurance, health care and other essential services. After an adverse outcome, consumers can request corrections to inaccurate personal data and, where commercially reasonable, meaningful human review and reconsideration. Why it matters. Policy changes can alter which models, chips, or regions stay available. Plan for compliance and access risk.",
+      "text_hi": "एआई उद्योग। कोलोराडो एआई कानून स्वचालित निर्णयों और स्वास्थ्य देखभाल के लिए प्रभावी होते हैं कोलोराडो के नए स्वचालित-निर्णय नियम 1 जनवरी, 2027 से प्रभावी हुए, जिससे व्यवसायों को कवर किए गए सॉफ़्टवेयर के उपयोग का खुलासा करने की आवश्यकता हुई जो नौकरियों, आवास, क्रेडिट, बीमा, स्वास्थ्य देखभाल और अन्य आवश्यक सेवाओं के बारे में निर्णयों को प्रभावित करता है। प्रतिकूल परिणाम के बाद, उपभोक्ता गलत व्यक्तिगत डेटा में सुधार का अनुरोध कर सकते हैं और जहां व्यावसायिक रूप से उचित हो, सार्थक मानवीय समीक्षा और पुनर्विचार का अनुरोध कर सकते हैं। यह क्यों मायने रखती है। नीति परिवर्तन यह बदल सकते हैं कि कौन से मॉडल, चिप्स या क्षेत्र उपलब्ध रहेंगे। अनुपालन और पहुंच जोखिम के लिए योजना बनाएं.",
+      "audio": "audio/2027-01-01/colorado-ai-laws-take-effect-for-automated-decis.mp3",
+      "audio_hi": "audio/2027-01-01/colorado-ai-laws-take-effect-for-automated-decis-hi.mp3"
+    },
+    {
+      "id": "openai-halts-unwanted-code-collection-in-codex",
+      "handle": "openai",
+      "category": "Research",
+      "text": "OpenAI. OpenAI Halts Unwanted Code Collection in Codex OpenAI has stopped code transmissions by Codex despite the analyses being disabled. Data deletion is expected to take about five more days, according to the timeline announced Friday morning, European time, by Thibault Sottiaux, head of Codex at OpenAI. External researchers had described these transmissions as early as November, based on a report on GitHub. Why it matters. This development from OpenAI can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "ओपनएआई. ओपनएआई ने कोडेक्स में अवांछित कोड संग्रह को रोका ओपनएआई ने विश्लेषण अक्षम होने के बावजूद कोडेक्स द्वारा कोड ट्रांसमिशन को रोक दिया है। ओपनएआई में कोडेक्स के प्रमुख थिबॉल्ट सॉटियाक्स द्वारा यूरोपीय समय के अनुसार शुक्रवार सुबह घोषित समयरेखा के अनुसार, डेटा हटाने में लगभग पांच दिन और लगने की उम्मीद है। GitHub की एक रिपोर्ट के आधार पर, बाहरी शोधकर्ताओं ने नवंबर की शुरुआत में ही इन प्रसारणों का वर्णन किया था। यह क्यों मायने रखती है। ओपनएआई का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/openai-halts-unwanted-code-collection-in-codex.mp3",
+      "audio_hi": "audio/2027-01-01/openai-halts-unwanted-code-collection-in-codex-hi.mp3"
+    },
+    {
+      "id": "china-s-lifestyle-app-rednote-quietly-makes-ai-p",
+      "handle": "aiupdates",
+      "category": "Tools",
+      "text": "AI Industry. China’s lifestyle app Rednote quietly makes AI push with Dots models Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global AI race. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। चीन का लाइफस्टाइल ऐप रेडनोट चुपचाप डॉट्स मॉडल के साथ एआई को बढ़ावा देता है। रेडनोट को यात्रा कार्यक्रम, स्वास्थ्य टिप्स और शॉपिंग प्रेरणा के लिए एक चीनी लाइफस्टाइल ऐप के रूप में जाना जाता है। लेकिन हगिंग फेस पर, इसके ओपन-सोर्स एआई मॉडल ने चुपचाप लगभग 11 मिलियन डाउनलोड हासिल कर लिए हैं, जिससे शंघाई स्थित फर्म वैश्विक एआई दौड़ में एक अप्रत्याशित भागीदार बन गई है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/china-s-lifestyle-app-rednote-quietly-makes-ai-p.mp3",
+      "audio_hi": "audio/2027-01-01/china-s-lifestyle-app-rednote-quietly-makes-ai-p-hi.mp3"
+    },
+    {
+      "id": "key-facts-anthropic-fell-over-7-plans-audits-cla",
+      "handle": "anthropic",
+      "category": "Models",
+      "text": "Anthropic. Key facts: Anthropic fell over 7%; plans audits; Claude allegedly shared data with Sift This is an AI-generated summary and may contain inaccuracies. Please verify any important information with the original sources. Why it matters. This development from Anthropic can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "मानवशास्त्रीय। मुख्य तथ्य: एंथ्रोपिक में 7% से अधिक की गिरावट; योजना लेखापरीक्षा; क्लाउड ने कथित तौर पर सिफ्ट के साथ डेटा साझा किया था। यह एक एआई-जनरेटेड सारांश है और इसमें अशुद्धियां हो सकती हैं। कृपया किसी भी महत्वपूर्ण जानकारी को मूल स्रोतों से सत्यापित करें। यह क्यों मायने रखती है। एंथ्रोपिक का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/key-facts-anthropic-fell-over-7-plans-audits-cla.mp3",
+      "audio_hi": "audio/2027-01-01/key-facts-anthropic-fell-over-7-plans-audits-cla-hi.mp3"
+    },
+    {
+      "id": "fcc-grants-second-approval-for-an-orbital-ai-dat",
+      "handle": "aiupdates",
+      "category": "Hardware",
+      "text": "AI Industry. FCC grants second approval for an orbital AI data center The Federal Communications Commission has granted its second approval for the deployment satellites that will be used to build an orbital AI data center. In an announcement, the agency has revealed that it has approved an application by Starcloud to deploy up to 88,000 satellites for a data center in low Earth orbit. Why it matters. Hardware supply and cost can shift quickly. Buyers of AI compute should watch availability and pricing.",
+      "text_hi": "एआई उद्योग। एफसीसी ने ऑर्बिटल एआई डेटा सेंटर के लिए दूसरी मंजूरी दी है संघीय संचार आयोग ने तैनाती उपग्रहों के लिए अपनी दूसरी मंजूरी दे दी है जिसका उपयोग ऑर्बिटल एआई डेटा सेंटर बनाने के लिए किया जाएगा। एक घोषणा में, एजेंसी ने खुलासा किया है कि उसने कम पृथ्वी की कक्षा में डेटा सेंटर के लिए 88,000 उपग्रहों को तैनात करने के लिए स्टारक्लाउड के एक आवेदन को मंजूरी दे दी है। यह क्यों मायने रखती है। हार्डवेयर आपूर्ति और लागत में तेजी से बदलाव हो सकता है। एआई कंप्यूट के खरीदारों को उपलब्धता और कीमत पर नजर रखनी चाहिए।",
+      "audio": "audio/2027-01-01/fcc-grants-second-approval-for-an-orbital-ai-dat.mp3",
+      "audio_hi": "audio/2027-01-01/fcc-grants-second-approval-for-an-orbital-ai-dat-hi.mp3"
+    },
+    {
+      "id": "faa-secures-option-to-buy-potential-10-stake-in",
+      "handle": "aiupdates",
+      "category": "Industry",
+      "text": "AI Industry. FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence The U.S. government is lining up one more potential startup deal, as the Federal Aviation Administration today said it has acquired a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc. The deal gives the FAA the option to buy a 10% stake in ASI during a specified buying window, though the exact duration of that timeframe has not been disclosed. Why it matters. This development from AI Industry can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "एआई उद्योग। एफएए ने एआई स्टार्टअप एयर स्पेस इंटेलिजेंस में संभावित 10% हिस्सेदारी खरीदने का विकल्प सुरक्षित किया है। अमेरिकी सरकार एक और संभावित स्टार्टअप डील पर विचार कर रही है, क्योंकि फेडरल एविएशन एडमिनिस्ट्रेशन ने आज कहा कि उसने एक वारंट हासिल कर लिया है जो उसे कृत्रिम इंटेलिजेंस फर्म एयर स्पेस इंटेलिजेंस इंक में स्टॉक हासिल करने का विकल्प देता है। यह सौदा एफएए को एक निर्दिष्ट खरीद विंडो के दौरान एएसआई में 10% हिस्सेदारी खरीदने का विकल्प देता है, हालांकि उस समय सीमा की सटीक अवधि का खुलासा नहीं किया गया है। यह क्यों मायने रखती है। एआई उद्योग का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/faa-secures-option-to-buy-potential-10-stake-in.mp3",
+      "audio_hi": "audio/2027-01-01/faa-secures-option-to-buy-potential-10-stake-in-hi.mp3"
+    },
+    {
+      "id": "ainews-grok-5-beats-neon-puts-spacexsi-back-on",
+      "handle": "spacex",
+      "category": "Safety",
+      "text": "SpaceX. [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused? SpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up. Why it matters. This development from SpaceX can change model quality, cost, or competitive position over the next few weeks.",
+      "text_hi": "स्पेसएक्स। [एआईन्यूज] ग्रोक 5 ने नियॉन को हराया, स्पेसएक्सएसआई को फिर से फ्रंटियर पर रखा: कुल मिलाकर #3, ज्ञान कार्य और एआई अनुसंधान में #1 दिसंबर 31, 2026 - ग्रोक 5 फ्रंटियरआरएसआई पर #1 स्थान पर है। यदि हम उन चार कार्यों को छोड़ दें जिन्हें क्लाउड ने अस्वीकार कर दिया तो क्या यह तब भी जीतेगा? स्पेसएक्स का कहना है कि ग्रोक 5 इसे \"शीर्ष तीन सुपर इंटेलिजेंस कंपनियों\" में रखता है और स्वतंत्र बेंचमार्क इसका समर्थन करते हैं। यह क्यों मायने रखती है। स्पेसएक्स का यह विकास अगले कुछ हफ्तों में मॉडल की गुणवत्ता, लागत या प्रतिस्पर्धी स्थिति को बदल सकता है।",
+      "audio": "audio/2027-01-01/ainews-grok-5-beats-neon-puts-spacexsi-back-on.mp3",
+      "audio_hi": "audio/2027-01-01/ainews-grok-5-beats-neon-puts-spacexsi-back-on-hi.mp3"
+    },
+    {
+      "id": "river-ai-releases-cutting-edge-river-1-base-mode",
+      "handle": "aiupdates",
+      "category": "Models",
+      "text": "AI Industry. River AI releases cutting-edge River-1-Base model developed in 60 days River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters. Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. River-1-Base’s performance is particularly notable because River trained it in just 60 days. Why it matters. This is a product or model change from AI Industry. Teams using that stack should test the new capability before relying on it.",
+      "text_hi": "एआई उद्योग। रिवर एआई ने 60 दिनों में विकसित अत्याधुनिक रिवर-1-बेस मॉडल जारी किया है। रिवर एआई इंक. ने आज ओपन-सोर्स रिवर-1-बेस, 2.66 ट्रिलियन मापदंडों वाला एक बड़ा भाषा मॉडल जारी किया है। पालो ऑल्टो, कैलिफ़ोर्निया स्थित रिवर की स्थापना अप्रैल में तीन पूर्व xAI Corp. शोधकर्ताओं द्वारा की गई थी। रिवर-1-बेस का प्रदर्शन विशेष रूप से उल्लेखनीय है क्योंकि रिवर ने इसे केवल 60 दिनों में प्रशिक्षित किया। यह क्यों मायने रखती है। यह AI उद्योग का एक उत्पाद या मॉडल परिवर्तन है। उस स्टैक का उपयोग करने वाली टीमों को उस पर भरोसा करने से पहले नई क्षमता का परीक्षण करना चाहिए।",
+      "audio": "audio/2027-01-01/river-ai-releases-cutting-edge-river-1-base-mode.mp3",
+      "audio_hi": "audio/2027-01-01/river-ai-releases-cutting-edge-river-1-base-mode-hi.mp3"
+    }
+  ]
+}
